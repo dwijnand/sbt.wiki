@@ -54,3 +54,5 @@ configurations and the purpose of each.
 work on some of those
 
 5. API docs are much needed.
+
+6. Find useful answers or types/methods/values in the other docs, and pull references to them up into [[FAQ]] or [[Index]] so people can find the docs. In general the [[FAQ]] should feel a bit more like a bunch of pointers into the regular docs, rather than an alternative to the docs.
