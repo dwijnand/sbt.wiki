@@ -56,3 +56,5 @@ work on some of those
 5. API docs are much needed.
 
 6. Find useful answers or types/methods/values in the other docs, and pull references to them up into [[FAQ]] or [[Index]] so people can find the docs. In general the [[FAQ]] should feel a bit more like a bunch of pointers into the regular docs, rather than an alternative to the docs.
+
+7. A lot of the pages could probably have better names, and/or little 2-4 word blurbs to the right of them in the sidebar.
