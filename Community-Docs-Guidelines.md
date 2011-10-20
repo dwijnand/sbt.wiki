@@ -1,1 +1,0 @@
-# Guidelines when writing documentation
