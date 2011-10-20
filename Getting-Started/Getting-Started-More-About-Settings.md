@@ -354,7 +354,7 @@ _Bottom line:_ when converting a tuple of keys into an
 key on the left side of `<<=` is a `TaskKey[T]` rather than a
 `SettingKey[T]`.
 
-### Remember, aliases uses `<<=` not `:=`
+### Remember, aliases use `<<=` not `:=`
 
 If you want one key to be an alias for another, you might be tempted to
 use `:=` to create the following nonsense alias:
