@@ -150,7 +150,7 @@ or they may return a value related to the task, for example `package` is a
 Each time you start a task execution, for example by typing `compile` at the
 interactive sbt prompt, sbt will re-run any tasks involved exactly once.
 
-sbt's map describing the project can cache a string value for a setting such
+sbt's map describing the project can keep around a fixed string value for a setting such
 as `name`, but it has to keep around some executable code for a task such as
 `compile` -- even if that executable code eventually returns a string, it
 has to be re-run every time.
@@ -173,7 +173,7 @@ results in a `Setting[Task[T]]` while `settingKey := 42` results in a
 creates a value of type `T` when the task executes.
 
 The `T` vs. `Task[T]` type difference has this implication: a setting key
-can't depend on a task key, because a setting key is cached, and not
+can't depend on a task key, because a setting key is evaluated only once on project load, and not
 re-run. More on this in [[more about settings|Getting Started More About Settings]], coming up soon.
 
 ## Keys in sbt interactive mode
