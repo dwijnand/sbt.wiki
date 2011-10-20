@@ -54,7 +54,7 @@ task. Either way looks the same; if the task has no dependencies on other
 settings or tasks, use `:=` to associate some code with the task key:
 
 ```scala
-sampleStringTask := System.getProperty("user.home)
+sampleStringTask := System.getProperty("user.home")
 
 sampleIntTask := {
   val sum = 1 + 2
