@@ -140,7 +140,7 @@ It gets a little more useful if you set a key to a _different_ key. The keys
 must have identical value types, though.
 
 ```scala
-// name our organization after our project (both are Key[String])
+// name our organization after our project (both are SettingKey[String])
 organization <<= name
 ```
 
