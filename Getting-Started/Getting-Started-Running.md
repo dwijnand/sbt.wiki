@@ -65,9 +65,9 @@ Here are some of the most common sbt commands. For a more complete
 list, see [[Command Line Reference]].
 
 * `clean`
-  Deletes all generated files (the `target` directory).
+  Deletes all generated files (in the `target` directory).
 * `compile`
-  Compiles the main sources (in the `src/main/scala` directory).
+  Compiles the main sources (in `src/main/scala` and `src/main/java` directories).
 * `test`
   Compiles and runs all tests.
 * `console`
@@ -77,7 +77,7 @@ list, see [[Command Line Reference]].
 * `run <argument>*`
   Runs the main class for the project in the same virtual machine as `sbt`.
 * `package`
-  Creates a jar file containing the files in `src/main/resources` and the classes compiled from `src/main/scala`.
+  Creates a jar file containing the files in `src/main/resources` and the classes compiled from `src/main/scala` and `src/main/java`.
 * `help <command>`
   Displays detailed help for the specified command.  If no command is
   provided, displays brief descriptions of all commands.
