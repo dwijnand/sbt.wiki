@@ -174,7 +174,7 @@ libraryDependencies += "org.apache.felix" % "org.apache.felix.framework" % "1.8.
 
 ### Download Sources
 
-To have sbt download the dependency's sources, just add `withSources` to the dependendy:
+To have sbt download the dependency's sources, just add `withSources` to the dependency:
 
 ```scala
 libraryDependencies += "org.apache.felix" % "org.apache.felix.framework" % "1.8.0" withSources
