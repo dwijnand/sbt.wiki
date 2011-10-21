@@ -182,3 +182,17 @@ credentials += Credentials(Path.userHome / ".ivy2" / ".credentials")
 // Directly specify credentials for publishing.
 credentials += Credentials("Sonatype Nexus Repository Manager", "nexus.scala-tools.org", "admin", "admin123")
 ```
+
+
+libraryDependencies ++= Seq(
+  // your typical dependencies
+),
+// Dependencies with exclusions must be specified in ivyXML as of 0.11.0
+ivyXML :=
+  <dependencies>
+    <dependency org="log4j" name="log4j" rev="1.2.15">
+      <exclude org="com.sun.jdmk"/>
+      <exclude org="com.sun.jmx"/>
+      <exclude org="javax.jms"/>
+    </dependency>
+  </dependencies>
