@@ -172,6 +172,14 @@ By default, these declarations fetch all project dependencies, transitively. In 
 libraryDependencies += "org.apache.felix" % "org.apache.felix.framework" % "1.8.0" intransitive()
 ```
 
+### Download Sources
+
+To have sbt download the dependency's sources, just add `withSources` to the dependendy:
+
+```scala
+libraryDependencies += "org.apache.felix" % "org.apache.felix.framework" % "1.8.0" withSources
+```
+
 ### Classifiers
 
 You can specify the classifer for a dependency using the `classifier` method.  For example, to get the jdk15 version of TestNG:
