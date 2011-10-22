@@ -26,14 +26,12 @@ java -Xmx1536M -Xss1M -XX:+CMSClassUnloadingEnabled -XX:MaxPermSize=256m
 ## Boot directory
 
 `sbt-launch.jar` is just a bootstrap; the actual meat of sbt, and the Scala
-compiler and standard library, are downloaded to a directory `project/boot`
-in each project.
+compiler and standard library, are downloaded to the shared directory `$HOME/.sbt/boot/`.
 
-To avoid an extra copy of Scala and sbt in every project, you can set up
-a shared boot directory by adding an option in your `sbt` script, like this:
+To change the location of this directory, set the `sbt.boot.directory` system property in your `sbt` script.  A relative path will be resolved against the current working directory, which can be useful if you want to avoid sharing the boot directory between projects.  For example, the following uses the pre-0.11 style of putting the boot directory in `project/boot/`:
 
 ```text
-java -Dsbt.boot.directory=$HOME/.sbt/boot/
+java -Dsbt.boot.directory=project/boot/
 ```
 
 ## HTTP Proxy
