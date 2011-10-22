@@ -74,6 +74,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 ### Utility plugins
 
 * sbt-editsource (A poor man's *sed*(1), for SBT): http://software.clapper.org/sbt-editsource/
+* sbt-dirty-money (Cleans Ivy2 cache): https://github.com/eed3si9n/sbt-dirty-money
 
 ### Code coverage plugins
 
