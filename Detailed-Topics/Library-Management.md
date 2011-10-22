@@ -172,17 +172,6 @@ By default, these declarations fetch all project dependencies, transitively. In 
 libraryDependencies += "org.apache.felix" % "org.apache.felix.framework" % "1.8.0" intransitive()
 ```
 
-### Download Sources
-
-Downloading source and API documentation jars is usually handled by an IDE plugin.  These plugins use the `update-classifiers` and `update-sbt-classifiers` tasks, which produce an [[Update Report]] referencing these jars.
-
-To have sbt download the dependency's sources without using an IDE plugin, add `withSources()` to the dependency definition.  For API jars, add `withJavadocs()`.  For example:
-
-```scala
-libraryDependencies += 
-  "org.apache.felix" % "org.apache.felix.framework" % "1.8.0" withSources() withJavadocs()
-```
-
 ### Classifiers
 
 You can specify the classifer for a dependency using the `classifier` method.  For example, to get the jdk15 version of TestNG:
@@ -195,6 +184,17 @@ To obtain particular classifiers for all dependencies transitively, run the `upd
 
 ```scala
 transitiveClassifiers := Seq("sources")
+```
+
+### Download Sources
+
+Downloading source and API documentation jars is usually handled by an IDE plugin.  These plugins use the `update-classifiers` and `update-sbt-classifiers` tasks, which produce an [[Update Report]] referencing these jars.
+
+To have sbt download the dependency's sources without using an IDE plugin, add `withSources()` to the dependency definition.  For API jars, add `withJavadocs()`.  For example:
+
+```scala
+libraryDependencies += 
+  "org.apache.felix" % "org.apache.felix.framework" % "1.8.0" withSources() withJavadocs()
 ```
 
 ### Extra Attributes
