@@ -174,10 +174,13 @@ libraryDependencies += "org.apache.felix" % "org.apache.felix.framework" % "1.8.
 
 ### Download Sources
 
-To have sbt download the dependency's sources, just add `withSources` to the dependency:
+Downloading source and API documentation jars is usually handled by an IDE plugin.  These plugins use the `update-classifiers` and `update-sbt-classifiers` tasks, which produce an [[Update Report]] referencing these jars.
+
+To have sbt download the dependency's sources without using an IDE plugin, add `withSources()` to the dependency definition.  For API jars, add `withJavadocs()`.  For example:
 
 ```scala
-libraryDependencies += "org.apache.felix" % "org.apache.felix.framework" % "1.8.0" withSources
+libraryDependencies += 
+  "org.apache.felix" % "org.apache.felix.framework" % "1.8.0" withSources() withJavadocs()
 ```
 
 ### Classifiers
