@@ -149,6 +149,17 @@ If you omit part of the scoped key, it will be inferred as follows:
 
 For more details, see [[Inspecting Settings]].
 
+### Examples of scoped key notation
+
+ - `full-classpath`: just a key, so the default scopes are used: current project, a key-dependent configuration, and global task scope.
+ - `test:full-classpath`: specifies the configuration, so this is `full-classpath` in the `test` configuration, with defaults for the other two scope axes.
+ - `*:full-classpath`: specifies `Global` for the configuration, rather than the default configuration.
+ - `full-classpath(for doc)`: specifies the `full-classpath` key scoped to the `doc` task, with the defaults for the project and configuration axes.
+ - `{file:/home/hp/checkout/hello/}default-aea33a/test:full-classpath` specifies a project, `{file:/home/hp/checkout/hello/}default-aea33a`, where the project is identified with the build `{file:/home/hp/checkout/hello/}` and then a project id inside that build `default-aea33a`. Also specifies configuration `test`, but leaves the default task axis.
+ - `{file:/home/hp/checkout/hello/}/test:full-classpath` sets the project axis to "entire build" where the build is `{file:/home/hp/checkout/hello/}`
+ - `{.}/test:full-classpath` sets the project axis to "entire build" where the build is `{.}`. `{.}` can be written `ThisBuild` in Scala code.
+- `{file:/home/hp/checkout/hello/}/compile:full-classpath(for doc)` sets all three scope axes.
+
 ## Inspecting scopes
 
 In sbt's interactive mode, you can use the `inspect` command to understand
