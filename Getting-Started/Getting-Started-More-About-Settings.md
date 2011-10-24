@@ -207,7 +207,7 @@ could be keys, since all `SettingKey[T]` are also instances of `Initialize[T]`.
 Here's a simple example, in this case all three keys are strings:
 
 ```scala
-// a tuple of three Key[String], also a tuple of three Initialize[String]
+// a tuple of three SettingKey[String], also a tuple of three Initialize[String]
 (name, organization, version)
 ```
 
