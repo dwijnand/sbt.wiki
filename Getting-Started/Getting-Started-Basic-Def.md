@@ -140,7 +140,7 @@ There are three flavors of key:
    potentially creating side effects.
  - `InputKey[T]`: a task key which has command line arguments as
    input. The Getting Started Guide doesn't cover `InputKey`,
-   when you finish this guide, check out [[Input Tasks]] for more.
+   but when you finish this guide, check out [[Input Tasks]] for more.
 
 A `TaskKey[T]` is said to define a _task_. Tasks are operations such as
 `compile` or `package`. They may return `Unit` (`Unit` is Scala for `void`),
