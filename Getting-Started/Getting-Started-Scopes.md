@@ -132,7 +132,7 @@ scoped keys like this:
 {<build-uri>}<project-id>/config:key(for task-key)
 ```
 
- - `{<build-uri>}<project-id>` identifies the project axis. The <project-id>
+ - `{<build-uri>}<project-id>` identifies the project axis. The `<project-id>`
    part will be missing if the project axis has "entire build" scope.
  - `config` identifies the configuration axis.
  - `(for task-key)` identifies the task axis.
