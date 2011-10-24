@@ -158,7 +158,7 @@ For more details, see [[Inspecting Settings]].
  - `{file:/home/hp/checkout/hello/}default-aea33a/test:full-classpath` specifies a project, `{file:/home/hp/checkout/hello/}default-aea33a`, where the project is identified with the build `{file:/home/hp/checkout/hello/}` and then a project id inside that build `default-aea33a`. Also specifies configuration `test`, but leaves the default task axis.
  - `{file:/home/hp/checkout/hello/}/test:full-classpath` sets the project axis to "entire build" where the build is `{file:/home/hp/checkout/hello/}`
  - `{.}/test:full-classpath` sets the project axis to "entire build" where the build is `{.}`. `{.}` can be written `ThisBuild` in Scala code.
-- `{file:/home/hp/checkout/hello/}/compile:full-classpath(for doc)` sets all three scope axes.
+ - `{file:/home/hp/checkout/hello/}/compile:full-classpath(for doc)` sets all three scope axes.
 
 ## Inspecting scopes
 
