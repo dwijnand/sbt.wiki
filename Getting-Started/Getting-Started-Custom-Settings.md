@@ -43,7 +43,7 @@ interactive prompt or in batch mode).
 
 Keys may be defined in a `.scala` file (as described in
 [[.scala build definition|Getting Started Full Def]]), or in a plugin (as described in
-[[using plugins|Getting Started Using Plugins]]).
+[[using plugins|Getting Started Using Plugins]]). Any `val` found in a `Build` object in your `.scala` build definition files, or any `val` found in a `Plugin` object from a plugin, will be imported automatically into your `.sbt` files.
 
 ## Implementing a task
 
