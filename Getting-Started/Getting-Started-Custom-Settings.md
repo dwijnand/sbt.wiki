@@ -12,8 +12,7 @@ This page gets you started creating your own settings and tasks.
 To understand this page, be sure you've read earlier pages in the
 Getting Started Guide, especially
 [[build.sbt|Getting Started Basic Def]] and
-[[more about settings|Getting Started More About Settings]],
-before reading this page.
+[[more about settings|Getting Started More About Settings]].
 
 ## Defining a key
 
