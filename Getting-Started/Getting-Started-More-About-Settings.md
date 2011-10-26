@@ -194,7 +194,7 @@ In this way, all build dependencies in sbt are _automatic_ rather than
 explicitly declared. If you use a key's value in another computation, then
 the computation depends on that key. It just works!
 
-### Complex `Initialize[T]`: depending on muliple keys with `<<=`
+### Complex `Initialize[T]`: depending on multiple keys with `<<=`
 
 To support dependencies on multiple other keys, sbt adds `apply` and
 `identity` methods to tuples of `Initialize` objects. In Scala, you write a
