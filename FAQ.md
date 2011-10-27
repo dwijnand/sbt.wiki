@@ -204,6 +204,29 @@ To figure out an unknown type or method, have a look at the
 not. Also try the [[Index]] of commonly used methods, values, and
 types, the [API Documentation], and the [hyperlinked sources].
 
+### How can one key depend on multiple other keys?
+
+See [[More About Settings|Getting Started More About Settings]] in the Getting Started Guide,
+scroll down to the discussion of `<<=` with multiple keys.
+
+Briefly: You need to use a tuple rather than a single key by itself. Scala's syntax for a tuple is with parentheses, like `(a, b, c)`.
+
+If you're creating a value for a task key, then you'll use `map`:
+
+```scala
+packageBin in Compile <<= (name, organization, version) map { (n, o, v) => file(o + "-" + n + "-" + v + ".jar") }
+```
+
+If you're creating a value for a setting key, then you'll use `apply`:
+
+```scala
+name <<= (name, organization, version) apply { (n, o, v) => "project " + n + " from " + o + " version " + v }
+```
+
+Typing `apply` is optional in that code, since Scala treats any object with an `apply` method as a function. See [[More About Settings|Getting Started More About Settings]] for a longer explanation.
+
+To learn about task keys vs. setting keys, read [[.sbt build definition|Getting Started Basic Def]].
+
 ### How do I add files to a jar package?
 
 The files included in an artifact are configured by default by a task `mappings` that is scoped by the relevant package task.  The `mappings` task returns a sequence `Seq[(File,String)]` of mappings from the file to include to the path within the jar.  See [[Mapping Files]] for details on creating these mappings.
