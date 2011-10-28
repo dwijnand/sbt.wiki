@@ -47,7 +47,7 @@ Or [HomeBrew](http://mxcl.github.com/homebrew/):
 $ brew install sbt
 ```
 
-There is no need to download the sbt-launch.jar separately.
+There is no need to download the sbt-launch.jar separately with either approach.
 
 ## Windows
 
