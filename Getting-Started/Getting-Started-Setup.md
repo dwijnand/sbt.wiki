@@ -50,7 +50,7 @@ and put [sbt-launch.jar] in the same directory as the batch file.  Put `sbt.bat`
 
 If you have any trouble running `sbt`, see [[Setup Notes]] on terminal encodings, HTTP proxies, and JVM options.
 
-To install sbt, you could also use this fairly elaborated shell script: https://github.com/paulp/sbt-extras (see sbt file int the root dir). It knows all recent versions of sbt and it comes with a lot of useful command line options.
+To install sbt, you could also use this fairly elaborated shell script: https://github.com/paulp/sbt-extras (see sbt file int the root dir). It has the same purpose as the simple shell script above but it will install sbt if necessary. It knows all recent versions of sbt and it also comes with a lot of useful command line options.
 
 ## Next
 
