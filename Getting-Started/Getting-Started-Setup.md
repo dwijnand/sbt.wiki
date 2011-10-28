@@ -47,6 +47,8 @@ Or [HomeBrew](http://mxcl.github.com/homebrew/):
 $ brew install sbt
 ```
 
+There is no need to download the sbt-launch.jar separately.
+
 ## Windows
 
 Create a batch file `sbt.bat`:
