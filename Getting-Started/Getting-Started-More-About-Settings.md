@@ -225,7 +225,7 @@ val combined: Initialize[String] = tuple.apply({ (n, o, v) =>
 val setting: Setting[String] = name <<= combined
 ```
 
-So each key is already an `Initialize`; but you can combine any number of
+So each key is already an `Initialize`; but you can combine up to nine
 simple `Initialize` (such as keys) into one composite `Initialize` by
 placing them in tuples, and invoking the `apply` method.
 
