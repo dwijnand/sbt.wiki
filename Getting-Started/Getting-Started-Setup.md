@@ -35,6 +35,18 @@ Make the script executable:
 $ chmod u+x ~/bin/sbt
 ```
 
+## Mac
+
+Use either [MacPorts](http://macports.org/):
+```text
+$ sudo port install sbt
+```
+
+Or [HomeBrew](http://mxcl.github.com/homebrew/):
+```text
+$ brew install sbt
+```
+
 ## Windows
 
 Create a batch file `sbt.bat`:
