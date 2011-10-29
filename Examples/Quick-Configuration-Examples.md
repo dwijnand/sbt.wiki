@@ -58,7 +58,7 @@ initialCommands := """
   }
 """
 
-// set the initial commands when entering 'console' only
+// set the initial commands when entering 'console' or 'console-quick', but not 'console-project'
 initialCommands in console := "import myproject._"
 
 // set the main class for packaging the main jar
