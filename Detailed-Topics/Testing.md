@@ -274,8 +274,8 @@ object B extends Build
       .settings( inConfig(FunTest)(Defaults.testTasks) : _*)
       .settings(
          libraryDependencies += specs,
-         testOptions in Test := TestFilter(itFilter),
-         testOptions in FunTest := TestFilter(unitFilter)
+         testOptions in Test := Seq(Tests.Filter(itFilter)),
+         testOptions in FunTest := Seq(Tests.Filter(unitFilter))
 		 )
 
   def itFilter(name: String): Boolean = name endsWith "ITest"
