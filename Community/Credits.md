@@ -19,6 +19,7 @@ The following people have contributed ideas, documentation, or code to sbt:
 * Andrew O'Malley
 * Jorge Ortiz
 * Mikko Peltonen
+* Paul Phillips
 * Ray Racine
 * Indrajit Raychaudhuri
 * Stuart Roebuck
@@ -27,5 +28,6 @@ The following people have contributed ideas, documentation, or code to sbt:
 * Doug Tangren
 * Seth Tisue
 * Francisco Treacy
+* Aaron D. Valade
 * Vesa Vilhonen
 * Jason Zaugg 

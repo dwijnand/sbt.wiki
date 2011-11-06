@@ -183,18 +183,9 @@ credentials += Credentials(Path.userHome / ".ivy2" / ".credentials")
 credentials += Credentials("Sonatype Nexus Repository Manager", "nexus.scala-tools.org", "admin", "admin123")
 
 // Exclude transitive dependencies, e.g., include log4j without including logging via jdmk, jmx, or jms.
-libraryDependencies ++= Seq(
-  // Your typical dependencies. do not put log4j in here.
-),
-// Dependencies with exclusions must be specified in ivyXML as of 0.11.0
-ivyXML :=
-  <dependencies>
-    <dependency org="log4j" name="log4j" rev="1.2.15">
-      <exclude org="com.sun.jdmk"/>
-      <exclude org="com.sun.jmx"/>
-      <exclude org="javax.jms"/>
-    </dependency>
-  </dependencies>
-```
-
-
+libraryDependencies +=
+  "log4j" % "log4j" % "1.2.15" excludeAll(
+    ExclusionRule(organization = "com.sun.jdmk"),
+    ExclusionRule(organization = "com.sun.jmx"),
+    ExclusionRule(organization = "javax.jms")
+  )

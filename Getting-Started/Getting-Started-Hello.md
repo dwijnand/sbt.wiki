@@ -61,7 +61,7 @@ You can force a particular version of sbt by creating a file `hello/project/buil
 In this file, write:
 
 ```text
-sbt.version=0.11.0
+sbt.version=0.11.1
 ```
 
 From 0.10 onwards, sbt is 99% source compatible from release to release. Still,

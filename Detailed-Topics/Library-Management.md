@@ -2,6 +2,7 @@
 [Ivy revisions]: http://ant.apache.org/ivy/history/2.2.0/ivyfile/dependency.html#revision
 [Extra attributes]: http://ant.apache.org/ivy/history/2.2.0/concept.html#extra
 [through Ivy]: http://ant.apache.org/ivy/history/latest-milestone/concept.html#checksum
+[ModuleID]: http://harrah.github.com/xsbt/latest/api/sbt/ModuleID.html
 
 # Library Management
 
@@ -185,6 +186,28 @@ To obtain particular classifiers for all dependencies transitively, run the `upd
 ```scala
 transitiveClassifiers := Seq("sources")
 ```
+
+### Exclude Transitive Dependencies
+
+To exclude certain transitive dependencies of a dependency, use the `excludeAll` or `exclude` methods.  The `exclude` method should be used when a pom will be published for the project.  It requires the organization and module name to exclude.  For example,
+
+```scala
+libraryDependencies += 
+  "log4j" % "log4j" % "1.2.15" exclude("javax.jms", ??)
+```
+
+The `excludeAll` method is more flexible, but because it cannot be represented in a pom.xml, it should only be used when a pom doesn't need to be generated.  For example,
+
+```scala
+libraryDependencies +=
+  "log4j" % "log4j" % "1.2.15" excludeAll(
+    ExclusionRule(organization = "com.sun.jdmk"),
+    ExclusionRule(organization = "com.sun.jmx"),
+    ExclusionRule(organization = "javax.jms")
+  )
+```
+
+See [ModuleID] for API details.
 
 ### Download Sources
 

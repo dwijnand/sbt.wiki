@@ -43,7 +43,7 @@ configuration ::= scala app repositories boot log app-properties
   boot ::= '[' 'boot' ']' nl directory nl bootProperties nl search nl promptCreate nl promptFill nl quickOption nl
   log ::= '[' 'log' ']' nl logLevel nl
   app-properties ::= '[' 'app-properties' ']' nl property*
-  ivy ::= '[' 'ivy' ']' nl homeDirectory
+  ivy ::= '[' 'ivy' ']' nl homeDirectory nl checksums
 
     directory ::= 'directory' ':' path
     bootProperties ::= 'properties' ':' path
@@ -59,7 +59,8 @@ configuration ::= scala app repositories boot log app-properties
         fixedVersion ::= text
 
     classifiers ::= 'classifiers' ':' text (',' text)*
-    homeDirectory ::= ivy-home' ':' path
+    homeDirectory ::= 'ivy-home' ':' path
+    checksums ::= 'checksums' ':' checksum (',' checksum)*
 
     org ::= 'org' ':' text
     name ::= 'name' ':' text
@@ -79,7 +80,7 @@ configuration ::= scala app repositories boot log app-properties
         prompt ::= 'prompt'  '(' label ')' ('[' default ']')?
 
     boolean ::= 'true' | 'false'
-    path, propertyName, label, default ::= text
+    path, propertyName, label, default, checksum ::= text
 ```
 
 The default configuration file for sbt looks like:
@@ -91,7 +92,7 @@ The default configuration file for sbt looks like:
 [app]
   org: org.scala-tools.sbt
   name: sbt
-  version: read(sbt.version)[0.11.0]
+  version: read(sbt.version)[0.11.1]
   class: ${sbt.main.class-sbt.xMain}
   components: xsbti,extra
   cross-versioned: true
@@ -109,6 +110,7 @@ The default configuration file for sbt looks like:
 
 [ivy]
   ivy-home: ${sbt.ivy.home-${user.home}/.ivy2/}
+  checksums: ${sbt.checksums-sha1,md5}
 ```
 
 The `scala.version` property specifies the version of Scala used to run the application.  If specified, the `scala.classifiers`property defines classifers, such as 'sources', of extra Scala artifacts to retrieve.  The `app.org`, `app.name`, and `app.version` properties specify the organization, module ID, and version of the application, respectively.  These are used to resolve and retrieve the application from the repositories listed in `[repositories]`.  If `app.cross-versioned` is true, the resolved module ID is `{app.name+'_'+scala.version}`.  The paths given in `app.resources` are added to the application's classpath.  If the path is relative, it is resolved against the application's working directory.  If specified, the app.classifiers`property defines classifers, like 'sources', of extra artifacts to retrieve for the application.
@@ -151,7 +153,7 @@ The main class for the application is then instantiated.  It must be a public cl
 This section shows how to make an application that is launched by this launcher.  First, declare a dependency on the launcher-interface.  Do not declare a dependency on the launcher itself.  The launcher interface consists strictly of Java interfaces in order to avoid binary incompatibility between the version of Scala used to compile the launcher and the version used to compile your application.  The launcher interface class will be provided by the launcher, so it is only a compile-time dependency.  If you are building with sbt, your dependency definition would be:
 
 ```scala
-  libraryDependencies += "org.scala-tools.sbt" %% "launcher-interface" % "0.11.0" % "provided"
+  libraryDependencies += "org.scala-tools.sbt" %% "launcher-interface" % "0.11.1" % "provided"
 
   resolvers <+= sbtResolver
 ```
@@ -198,7 +200,7 @@ Next, define a configuration file for the launcher.  For the above class, it mig
 [app]
   org: org.scala-tools.sbt
   name: xsbt-test
-  version: 0.11.0
+  version: 0.11.1
   class: xsbt.test.Main
   cross-versioned: true
 [repositories]
