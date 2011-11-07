@@ -1,12 +1,15 @@
 ### 0.11.0 to 0.11.1
 
 Breaking change:
+
  * The scripted plugin is now in the `sbt` package so that it can be used from a named package
 
 Notable behavior change:
+
  * By default, there is more logging during update: one line per dependency resolved and two lines per dependency downloaded.  This is to address the appearance that sbt hangs on larger 'update's.
 
 Fixes and improvements:
+
  * Show help for a key with `help <key>`
  * [#21] Reduced memory and time overhead of incremental recompilation with signature hash based approach.
  * Rotate global log so that only output since last prompt is displayed for `last`
@@ -22,24 +25,32 @@ Fixes and improvements:
  * [#214] Better default behavior for classpathConfiguration for external Ivy files
  * [#212] Fix transitive plugin dependencies.
  * [#222] Generate <classifiers> section in make-pom. (Jan)
- * Build resolvers, loaders, and transformers: see [[Build Loaders]].
+ * Build resolvers, loaders, and transformers.
  * Allow project dependencies to be modified by a setting (buildDependencies) but with the restriction that new builds cannot be introduced.
  * [#174], [#196], [#201], [#204], [#207], [#208], [#226], [#224], [#253]
  
 [#253]: https://github.com/harrah/xsbt/issues/253
 [#246]: https://github.com/harrah/xsbt/issues/246
 [#235]: https://github.com/harrah/xsbt/issues/235
+[#229]: https://github.com/harrah/xsbt/issues/229
+[#228]: https://github.com/harrah/xsbt/issues/228
 [#226]: https://github.com/harrah/xsbt/issues/226
 [#224]: https://github.com/harrah/xsbt/issues/224
 [#222]: https://github.com/harrah/xsbt/issues/222
+[#220]: https://github.com/harrah/xsbt/issues/220
 [#219]: https://github.com/harrah/xsbt/issues/219
+[#214]: https://github.com/harrah/xsbt/issues/214
+[#212]: https://github.com/harrah/xsbt/issues/212
 [#208]: https://github.com/harrah/xsbt/issues/208
 [#207]: https://github.com/harrah/xsbt/issues/207
 [#204]: https://github.com/harrah/xsbt/issues/204
 [#201]: https://github.com/harrah/xsbt/issues/201
+[#196]: https://github.com/harrah/xsbt/issues/196
+[#174]: https://github.com/harrah/xsbt/issues/174
 [#169]: https://github.com/harrah/xsbt/issues/169
 [#138]: https://github.com/harrah/xsbt/issues/138
 [#46]: https://github.com/harrah/xsbt/issues/46
+[#21]: https://github.com/harrah/xsbt/issues/21
 
 [#114]: https://github.com/harrah/xsbt/issues/114
 [#115]: https://github.com/harrah/xsbt/issues/115
