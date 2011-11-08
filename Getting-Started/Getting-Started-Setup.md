@@ -17,7 +17,7 @@ To create an sbt project, you'll need to take these steps:
 
 # Installing sbt
 
-You need two files; [sbt-launch.jar] and a script to run it.
+You need two files; [sbt-launch.jar (0.11.1)] and a script to run it.
 
 ## Unix
 
