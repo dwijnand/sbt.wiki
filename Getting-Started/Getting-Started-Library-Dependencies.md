@@ -198,7 +198,7 @@ See [[Resolvers]] for details on defining other types of repositories.
 `resolvers` does not contain the default resolvers; only additional ones
 added by your build definition.
 
-`sbt` combines `resolvers` with some default repositories to from
+`sbt` combines `resolvers` with some default repositories to form
 `external-resolvers`.
 
 Therefore, to change or remove the default resolvers, you would need to
