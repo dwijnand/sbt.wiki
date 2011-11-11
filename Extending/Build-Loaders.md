@@ -78,11 +78,11 @@ object Demo extends Build
     if(info.uri.getScheme != "demo") 
       None
     else
-	 {
+    {
       // Use a subdirectory of the staging directory for the new local build.
       // The subdirectory name is derived from a hash of the URI,
-		//   and so identical URIs will resolve to the same directory (as desired).
-	 	val base = RetrieveUnit.temporary(info.staging, info.uri)
+      //   and so identical URIs will resolve to the same directory (as desired).
+      val base = RetrieveUnit.temporary(info.staging, info.uri)
 
       // Return a closure that will do the actual resolution when requested.
       Some(() => resolveDemo(base, info.uri.getSchemeSpecificPart))
@@ -148,36 +148,36 @@ This example demonstrates the structure of how a custom builder could read confi
 
 object Demo extends Build
 {
-	lazy val root = Project("root", file(".")) dependsOn( file("basic-pom-project") )
+  lazy val root = Project("root", file(".")) dependsOn( file("basic-pom-project") )
 
-	override def buildLoaders =
-		build(demoBuilder) ::
-		Nil
+  override def buildLoaders =
+    build(demoBuilder) ::
+    Nil
 
-	def demoBuilder: BuildInfo => Option[() => BuildUnit] = info =>
-		if(pomFile(info).exists)
-			Some(() => pomBuild(info))
-		else
-			None
+  def demoBuilder: BuildInfo => Option[() => BuildUnit] = info =>
+    if(pomFile(info).exists)
+      Some(() => pomBuild(info))
+    else
+      None
 
-	def pomBuild(info: BuildInfo): BuildUnit =
-	{
-		val pom = pomFile(info)
-		val model = readPom(pom)
+  def pomBuild(info: BuildInfo): BuildUnit =
+  {
+    val pom = pomFile(info)
+    val model = readPom(pom)
 
-		val n = StringUtilities.normalize(model.getName)
-		val base = Option(model.getProjectDirectory) getOrElse info.base
-		val root = Project(n, base) settings( pomSettings(model) : _*)
-		val build = new Build { override def projects = Seq(root) }
-		val loader = this.getClass.getClassLoader
-		val definitions = new LoadedDefinitions(info.base, Nil, loader, build :: Nil, Nil)
-		val plugins = new LoadedPlugins(info.base / "project", Nil, loader, Nil, Nil)
-		new BuildUnit(info.uri, info.base, definitions, plugins)
-	}
+    val n = StringUtilities.normalize(model.getName)
+    val base = Option(model.getProjectDirectory) getOrElse info.base
+    val root = Project(n, base) settings( pomSettings(model) : _*)
+    val build = new Build { override def projects = Seq(root) }
+    val loader = this.getClass.getClassLoader
+    val definitions = new LoadedDefinitions(info.base, Nil, loader, build :: Nil, Nil)
+    val plugins = new LoadedPlugins(info.base / "project", Nil, loader, Nil, Nil)
+    new BuildUnit(info.uri, info.base, definitions, plugins)
+  }
 	
-	def readPom(file: File): Model = ...
-	def pomSettings(m: Model): Seq[Setting[_]] = ...
-	def pomFile(info: BuildInfo): File = info.base / "pom.xml"
+  def readPom(file: File): Model = ...
+  def pomSettings(m: Model): Seq[Setting[_]] = ...
+  def pomFile(info: BuildInfo): File = info.base / "pom.xml"
 ```
 
 ## Custom Transformer
