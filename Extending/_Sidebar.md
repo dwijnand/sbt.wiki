@@ -7,6 +7,7 @@
 * [[Detailed Topics]] - deep dive docs
 * [[Extending sbt|Extending]] - internals docs
     * [[API Documentation|http://harrah.github.com/xsbt/latest/api/index.html]]
+    * [[Build Loaders]]
     * [[Commands]]
     * [[Input Tasks]]
     * [[Plugins Best Practices]]
