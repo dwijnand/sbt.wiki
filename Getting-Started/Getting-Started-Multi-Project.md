@@ -123,8 +123,8 @@ ordering.
 ## Classpath dependencies
 
 A project may depend on code in another project. This is done by adding a
-`dependsOn` method call. For example, if `hello-foo` needed the classpath from
-`hello-bar`, you would write in your `Build.scala`:
+`dependsOn` method call. For example, if `hello-foo` needed `hello-bar` on its classpath, 
+you would write in your `Build.scala`:
 
 ```scala
     lazy val foo = Project(id = "hello-foo",
