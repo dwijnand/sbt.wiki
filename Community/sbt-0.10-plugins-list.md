@@ -75,6 +75,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 
 ### Utility plugins
 
+* np (Dead simple new project directory generation): https://github.com/softprops/np
 * sbt-editsource (A poor man's *sed*(1), for SBT): http://software.clapper.org/sbt-editsource/
 * sbt-dirty-money (Cleans Ivy2 cache): https://github.com/eed3si9n/sbt-dirty-money
 * sbt-dependency-graph (Creates a graphml file of the dependency tree): https://github.com/jrudolph/sbt-dependency-graph
