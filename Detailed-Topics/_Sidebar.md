@@ -21,6 +21,7 @@
     * [[Local Scala]]
     * [[Mapping Files]]
     * [[Migrating to 0.10+|Migrating from SBT 0.7.x to 0.10.x]]
+    * [[Parallel Execution]]
     * [[Parsing Input]]
     * [[Paths]]
     * [[Process]]
