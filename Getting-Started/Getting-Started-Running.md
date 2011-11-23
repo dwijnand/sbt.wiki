@@ -32,13 +32,13 @@ To leave interactive mode, type `exit` or use Ctrl+D (Unix) or Ctrl+Z (Windows).
 ## Batch mode
 
 You can also run sbt in batch mode, specifying a space-separated list of
-sbt actions as arguments. For sbt commands that take arguments, pass the command and arguments as one argument to `sbt` by enclosing them in quotes. For example,
+sbt commands as arguments. For sbt commands that take arguments, pass the command and arguments as one argument to `sbt` by enclosing them in quotes. For example,
 
 ```text
 $ sbt clean compile "test-only TestA TestB"
 ```
 
-In this example, `test-only` has arguments, `TestA` and `TestB`. The actions will be
+In this example, `test-only` has arguments, `TestA` and `TestB`. The commands will be
 run in sequence (`clean`, `compile`, then `test-only`).
 
 ## Continuous build and test
@@ -46,8 +46,8 @@ run in sequence (`clean`, `compile`, then `test-only`).
 To speed up your edit-compile-test cycle, you can ask sbt to automatically
 recompile or run tests whenever you save a source file.
 
-Make an action run when one or more source files change by prefixing the
-action with `~`.  For example, in interactive mode try:
+Make a command run when one or more source files change by prefixing the
+command with `~`.  For example, in interactive mode try:
 
 ```text
 > ~ compile
@@ -59,7 +59,7 @@ You can use the `~` prefix with either interactive mode or batch mode.
 
 See [[Triggered Execution]] for more details.
 
-## Common actions
+## Common commands
 
 Here are some of the most common sbt commands. For a more complete
 list, see [[Command Line Reference]].
