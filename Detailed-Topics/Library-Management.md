@@ -193,7 +193,7 @@ To exclude certain transitive dependencies of a dependency, use the `excludeAll`
 
 ```scala
 libraryDependencies += 
-  "log4j" % "log4j" % "1.2.15" exclude("javax.jms", ??)
+  "log4j" % "log4j" % "1.2.15" exclude("javax.jms", "jms")
 ```
 
 The `excludeAll` method is more flexible, but because it cannot be represented in a pom.xml, it should only be used when a pom doesn't need to be generated.  For example,
