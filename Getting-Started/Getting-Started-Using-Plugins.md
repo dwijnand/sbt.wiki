@@ -154,9 +154,8 @@ com.typesafe.sbteclipse.SbtEclipsePlugin
 extends `sbt.Plugin`. The `sbt.Plugin` trait is very simple:
 
 ```scala
-trait Plugin
-{
-        def settings: Seq[Setting[_]] = Nil
+trait Plugin {
+  def settings: Seq[Setting[_]] = Nil
 }
 ```
 
