@@ -112,7 +112,9 @@ have to clean up.)
 
 ```scala
 def addSbtPlugin(dependency: ModuleID): Setting[Seq[ModuleID]] =
-                libraryDependencies <+= (sbtVersion in update,scalaVersion) { (sbtV, scalaV) => sbtPluginExtra(dependency, sbtV, scalaV) }
+  libraryDependencies <+= (sbtVersion in update,scalaVersion) { (sbtV, scalaV) =>
+    sbtPluginExtra(dependency, sbtV, scalaV)
+  }
 ```
 
 Remember from [[more about settings|Getting Started More About Settings]] that `<+=` combines `<<=` and `+=`, so
