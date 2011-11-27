@@ -14,4 +14,4 @@ Related to the third point, remember that an `sbt.version` setting in `<build-ba
 
 A nightly launcher jar should be able to launch previous stable 0.11.x versions of sbt (it is a bug otherwise).
 
-However, to reduce problems, it is recommended to not use a launcher jar for one nightly version to launch a different nightly version of sbt.  That is, if you have launcher `0.11.2-20110828-110226`, only specify `0.11.0`, `0.11.1`, and `0.11.2-20110828-110226` in a `project/build.properties` file.
+However, to reduce problems, it is recommended to not use a launcher jar for one nightly version to launch a different nightly version of sbt.  That is, if you have launcher `0.11.3-20110828-110226`, only specify `0.11.0`, `0.11.1`, `0.11.2`, and `0.11.3-20110828-110226` in a `project/build.properties` file.

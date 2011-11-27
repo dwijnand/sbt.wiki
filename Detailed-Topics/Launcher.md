@@ -92,14 +92,13 @@ The default configuration file for sbt looks like:
 [app]
   org: org.scala-tools.sbt
   name: sbt
-  version: read(sbt.version)[0.11.1]
+  version: read(sbt.version)[0.11.2]
   class: ${sbt.main.class-sbt.xMain}
   components: xsbti,extra
   cross-versioned: true
 
 [repositories]
   local
-  maven-local
   typesafe-ivy-releases: http://repo.typesafe.com/typesafe/ivy-releases/, [organization]/[module]/[revision]/[type]s/[artifact](-[classifier]).[ext]
   maven-central
   scala-tools-releases
@@ -200,12 +199,11 @@ Next, define a configuration file for the launcher.  For the above class, it mig
 [app]
   org: org.scala-tools.sbt
   name: xsbt-test
-  version: 0.11.1
+  version: 0.11.2
   class: xsbt.test.Main
   cross-versioned: true
 [repositories]
   local
-  maven-local
   maven-central
   scala-tools-releases
 #  scala-tools-snapshots

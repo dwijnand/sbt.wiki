@@ -1,3 +1,26 @@
+### 0.11.1 to 0.11.2
+ 
+Notable behavior change:
+
+ * The local Maven repository has been removed from the launcher's list of default repositories, which is used for obtaining sbt and Scala dependencies.  This is motivated by the high probability that including this repository was causing the various problems some users have with the launcher not finding some dependencies ([#217]).
+
+Fixes:
+
+ * [#257] Fix invalid classifiers in pom generationx (Indrajit)
+ * [#255] Fix scripted plugin descriptor (Artyom)
+ * Fix forking git on windows (Stefan, Josh)
+ * [#261] Fix whitespace handling for semicolon-separated commands
+ * [#263] Fix handling of dependencies with an explicit URL
+ * [#272] Show deprecation message for `project/plugins/`
+
+[#217]: https://github.com/harrah/xsbt/issues/217
+[#255]: https://github.com/harrah/xsbt/issues/255
+[#257]: https://github.com/harrah/xsbt/issues/257
+[#263]: https://github.com/harrah/xsbt/issues/263
+[#261]: https://github.com/harrah/xsbt/issues/261
+[#272]: https://github.com/harrah/xsbt/issues/272
+
+
 ### 0.11.0 to 0.11.1
 
 Breaking change:
