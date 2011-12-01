@@ -38,4 +38,4 @@ This wiki applies to sbt 0.10 and later.
 
 The mailing list is at <http://groups.google.com/group/simple-build-tool/topics>. Please use it for questions and comments!
 
-This wiki is editable if you have a github account.  Feel free to make corrections and add documentation.  Use the mailing list if you have questions or comments.
+This wiki is editable if you have a GitHub account.  Feel free to make corrections and add documentation.  Use the mailing list if you have questions or comments.
