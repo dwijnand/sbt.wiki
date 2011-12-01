@@ -58,7 +58,7 @@ One approach, which is the recommended approach and the approach used by sbt's d
 
 A build product (or by-product) should be written exactly once by only one task.
 The task should then, at a minimum, provide the Files created as its result.
-Another task that wants to use Files should map the task, simulateously obtaining the File reference and ensuring that the task has run (and thus the file is constructed).
+Another task that wants to use Files should map the task, simultaneously obtaining the File reference and ensuring that the task has run (and thus the file is constructed).
 Obviously you cannot do much about the user or other processes modifying the files, but you can make the I/O that is under the build's control more predictable by treating file contents as immutable at the level of Tasks.
 
 For example:
