@@ -68,6 +68,8 @@ Summary: _A build definition defines a list of `Setting[T]`, where a
 
 ## How `build.sbt` defines settings
 
+`build.sbt` defines a `Seq[Setting[_]]`; it's a list of Scala expressions, separated by blank lines, where each one becomes one element in the sequence. If you put `Seq(` in front of the `.sbt` file and `)` at the end and replace the blank lines with commas, you'd be looking at the equivalent `.scala` code.
+
 Here's an example:
 
 ```scala
