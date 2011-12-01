@@ -18,7 +18,7 @@ Below is a running list of potential areas of contribution.  This list may becom
     * Tasks are a combination of static and dynamic graphs and it would be useful to view the graph of a run
     * Settings are a static graph and there is code to generate the dot files, but isn't hooked up anywhere.
 2. If you really like testing and bigger projects, a long term, involved project is a more [advanced test interface and runner] that can handle testing JNI code and forking tests.
-3. There is support for dependencies on external projects, like on github.  To be more useful, this probably needs to support being able to update the dependencies.  It is also easy to extend this to svn or other ways of retrieving projects.
+3. There is support for dependencies on external projects, like on GitHub.  To be more useful, this probably needs to support being able to update the dependencies.  It is also easy to extend this to svn or other ways of retrieving projects.
 4. Dependency management is a general area.  Working on Apache Ivy itself is another way to help.  For example, I'm pretty sure Ivy is fundamentally single threaded.  Either a) it's not and you can fix sbt to take advantage of this or b) make Ivy multi-threaded and faster at resolving dependencies.
 5. If you like parsers, sbt commands and input tasks are written using custom parser combinators that provide tab completion and error handling.  Among other things, the efficiency could be improved.
 6. The javap task hasn't been reintegrated
