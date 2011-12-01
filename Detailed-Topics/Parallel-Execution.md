@@ -162,7 +162,7 @@ The built-in semantic tags are:
 The built-in resource tags are:
 
  * `Network` - describes a task's network utilization.
- * `Disk` - describes a task's filesystem utilitization.
+ * `Disk` - describes a task's filesystem utilization.
  * `CPU` - describes a task's computational utilization.
 
 The tasks that are currently tagged by default are:
