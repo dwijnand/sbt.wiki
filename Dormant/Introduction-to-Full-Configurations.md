@@ -81,7 +81,7 @@ object MyProjectBuild extends Build {
 }
 ```
 
-Note that we have to explicity declare the build and project and we have to explicitly append our settings to the default settings.  All of this work is done for us when we use a "light" build file.
+Note that we have to explicitly declare the build and project and we have to explicitly append our settings to the default settings.  All of this work is done for us when we use a "light" build file.
 
 To understand what is really going on you may find it helpful to see this `Build.scala` without the imports and associated implicit conversions:
 
