@@ -59,7 +59,7 @@ historyPath <<= (baseDirectory in ThisBuild)(t => Some(t / ".history")),
 
 A `PathFinder` computes a `Seq[File]` on demand.  It is a way to build a sequence of files.  There are several methods that augment `File` and `Seq[File]` to construct a `PathFinder`.  Ultimately, call `get` on the resulting `PathFinder` to evaluate it and get back a `Seq[File]`.
 
-### Selecting descendents
+### Selecting descendants
 
 The `**` method accepts a `java.io.FileFilter` and selects all files matching that filter.  
 
