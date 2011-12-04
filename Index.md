@@ -1,7 +1,7 @@
 [Initialize]: http://harrah.github.com/xsbt/latest/api/sbt/Init$Initialize.html
 [dependency]: http://harrah.github.com/xsbt/latest/api/sbt/ModuleID.html
 [Process]: http://harrah.github.com/xsbt/latest/api/sbt/Process.html
-[Process companion object]: http://harrah.github.com/xsbt/latest/api/sbt/Project$.html
+[Process companion object]: http://harrah.github.com/xsbt/latest/api/sbt/Process$.html
 [ProcessBuilder]: http://harrah.github.com/xsbt/latest/api/sbt/ProcessBuilder.html
 [Parser]: http://harrah.github.com/xsbt/latest/api/sbt/complete/Parser.html
 [Keys]: http://harrah.github.com/xsbt/latest/api/sbt/Keys$.html
