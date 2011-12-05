@@ -181,6 +181,13 @@ You can specify the classifier for a dependency using the `classifier` method.  
 libraryDependencies += "org.testng" % "testng" % "5.7" classifier "jdk15"
 ```
 
+For multiple classifiers, use multiple `classifier` calls:
+
+```scala
+libraryDependencies += 
+  "org.lwjgl.lwjgl" % "lwjgl-platform" % lwjglVersion classifier "natives-windows" classifier "natives-linux" classifier "natives-osx"
+```
+
 To obtain particular classifiers for all dependencies transitively, run the `update-classifiers` task.  By default, this resolves all artifacts with the `sources` or `javadoc` classifier.  Select the classifiers to obtain by configuring the `transitive-classifiers` setting.  For example, to only retrieve sources:
 
 ```scala
