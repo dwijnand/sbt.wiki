@@ -14,7 +14,7 @@ object Hi {
 }
 ```
 
-Now run sbt and type `run` at the sbt interactive console. On Linux or OS X the commands might look like this:
+Now from inside the `hello` directory, start sbt and type `run` at the sbt interactive console. On Linux or OS X the commands might look like this:
 
 ```text
   $ mkdir hello
