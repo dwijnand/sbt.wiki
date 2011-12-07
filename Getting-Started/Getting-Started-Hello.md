@@ -1,4 +1,3 @@
-
 # Hello, World
 
 [[Previous|Getting Started Setup]] _Getting Started Guide page 3 of 14._ [[Next|Getting Started Directories]]
@@ -7,7 +6,15 @@ This page assumes you've [[installed sbt|Getting Started Setup]].
 
 ## Create a project directory with source code
 
-A valid sbt project can be a directory containing a single source file. You could create it and run it like this:
+A valid sbt project can be a directory containing a single source file. Try creating a directory `hello` with a file `hw.scala`, containing the following:
+
+```scala
+object Hi {
+    def main(args: Array[String]) = println("Hi!")
+}
+```
+
+Now run sbt and type `run` at the sbt interactive console. On Linux or OS X the commands might look like this:
 
 ```text
   $ mkdir hello
