@@ -10,7 +10,7 @@ A valid sbt project can be a directory containing a single source file. Try crea
 
 ```scala
 object Hi {
-    def main(args: Array[String]) = println("Hi!")
+  def main(args: Array[String]) = println("Hi!")
 }
 ```
 
