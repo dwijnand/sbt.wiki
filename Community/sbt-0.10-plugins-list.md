@@ -70,6 +70,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 * xsbt-reflect (Generate Scala source code for project name and version): https://github.com/ritschwumm/xsbt-reflect
 * lifty (Brings scaffolding to SBT): https://github.com/lifty/lifty
 * sbt-thrift (Thrift Code Generation): https://github.com/bigtoast/sbt-thrift
+* xsbt-hginfo (Generate Scala source code for Mercurial repository information): https://bitbucket.org/lukas_pustina/xsbt-hginfo
 
 ### Database plugins
 * sbt-liquibase (Liquibase RDBMS database migrations): https://github.com/bigtoast/sbt-liquibase
