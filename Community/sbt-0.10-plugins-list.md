@@ -32,7 +32,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 
 ### One jar plugins
 
-* sbt-assembly: https://github.com/eed3si9n/sbt-assembly
+* sbt-assembly: https://github.com/sbt/sbt-assembly
 * xsbt-proguard-plugin: https://github.com/siasia/xsbt-proguard-plugin
 * sbt-deploy: https://github.com/reaktor/sbt-deploy
 
@@ -84,7 +84,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 * ls-sbt (An sbt interface for ls.implicit.ly): https://github.com/softprops/ls
 * np (Dead simple new project directory generation): https://github.com/softprops/np
 * sbt-editsource (A poor man's *sed*(1), for SBT): http://software.clapper.org/sbt-editsource/
-* sbt-dirty-money (Cleans Ivy2 cache): https://github.com/eed3si9n/sbt-dirty-money
+* sbt-dirty-money (Cleans Ivy2 cache): https://github.com/sbt/sbt-dirty-money
 * sbt-dependency-graph (Creates a graphml file of the dependency tree): https://github.com/jrudolph/sbt-dependency-graph
 * sbt-inspectr (Displays settings dependency tree): https://github.com/eed3si9n/sbt-inspectr
 
