@@ -21,6 +21,13 @@ To publish to a local repository:
  publishTo := Some(Resolver.file("file",  new File( "path/to/my/maven-repo/releases" )) )
 ```
 
+Publishing to the users local maven repository:
+
+```scala
+
+ publishTo := Some(Resolver.file("file",  new File(Path.userHome.absolutePath+"/.m2/repository")))
+```
+
 
 If you're using Maven repositories you will also have to select the right repository depending on your artifacts: SNAPSHOT versions go to the /snapshot repository while other versions go to the /releases repository. Doing this selection can be done by using the value of the `version` SettingKey:
 
