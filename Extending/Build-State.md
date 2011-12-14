@@ -180,7 +180,7 @@ val eval: State => State = (state: State) => {
 	result match
 	{
 		case None => // Key wasn't defined.
-		case Some(Inc(inc)) => // error detail- inc is of type Incomplete.  use Incomplete.show(inc) to get an error message
+		case Some(Inc(inc)) => // error detail, inc is of type Incomplete, use Incomplete.show(inc.tpe) to get an error message
 		case Some(Value(v)) => // do something with v: inc.Analysis
 	}
 }
