@@ -87,6 +87,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 * sbt-dirty-money (Cleans Ivy2 cache): https://github.com/sbt/sbt-dirty-money
 * sbt-dependency-graph (Creates a graphml file of the dependency tree): https://github.com/jrudolph/sbt-dependency-graph
 * sbt-inspectr (Displays settings dependency tree): https://github.com/eed3si9n/sbt-inspectr
+* sbt-revolver (Triggered restart, hot reloading): https://github.com/spray/sbt-revolver
 
 ### Code coverage plugins
 
