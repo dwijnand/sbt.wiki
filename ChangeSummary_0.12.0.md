@@ -1,6 +1,6 @@
 # Plan for 0.12.0
 
-These are the main proposed changes for 0.12.0.  Please use the mailing list for discussion, preferrably using a separate thread for each change.
+These are the main proposed changes for 0.12.0.  Please use the mailing list for discussion.
 
 Because of the changes involved, the 0.12.0 release requires a full release cycle, starting with a beta release.  An RC out for two weeks without regressions will become 0.12.0.  In addition to whether any of the listed changes should be modified or excluded altogether, an important decision is whether to release 0.12.0 against 2.9 or wait for 2.10.  Please see the discussion on cross building for details.
 
