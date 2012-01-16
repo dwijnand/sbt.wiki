@@ -82,6 +82,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 
 ### Utility plugins
 
+* jot (Write down your ideas lest you forget them) https://github.com/softprops/jot
 * ls-sbt (An sbt interface for ls.implicit.ly): https://github.com/softprops/ls
 * np (Dead simple new project directory generation): https://github.com/softprops/np
 * sbt-editsource (A poor man's *sed*(1), for SBT): http://software.clapper.org/sbt-editsource/
