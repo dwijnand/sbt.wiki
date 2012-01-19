@@ -64,7 +64,7 @@ There are two parts to these restrictions.
 
 The system is thus dependent on proper tagging of tasks and then on a good set of rules.
 
-### Defining Tags
+### Tagging Tasks
 
 In general, a tag is associated with a weight that represents the task's relative utilization of the resource represented by the tag.
 Currently, this weight is an integer, but it may be a floating point in the future.
@@ -85,7 +85,7 @@ download <<= downloadImpl.tagw(Tags.Network -> 3)
 
 ### Defining Restrictions
 
-Once tags are defined, the `concurrentRestrictions` setting sets restrictions on the tasks that may be concurrently executed based on the weighted tags of those tasks.
+Once tasks are tagged, the `concurrentRestrictions` setting sets restrictions on the tasks that may be concurrently executed based on the weighted tags of those tasks.
 For example,
 
 ```scala
@@ -188,6 +188,23 @@ To restrict the number of concurrently executing tests in all projects, use:
 
 ```scala
 concurrentRestrictions += Tags.limit(Tags.Test, 1)
+```
+
+## Custom Tags
+
+To define a new tag, pass a String to the `Tags.Tag` method.  For example:
+
+```scala
+val Custom = Tags.Tag("custom")
+```
+
+Then, use this tag as any other tag.  For example:
+
+```scala
+aCustomTask <<= aCustomTask.tag(Custom)
+
+concurrentRestrictions += 
+  Tags.limit(Custom, 1)
 ```
 
 ## Future work
