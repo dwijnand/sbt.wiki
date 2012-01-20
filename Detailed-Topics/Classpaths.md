@@ -105,6 +105,8 @@ For resources
 
 Use the [[inspect command|Inspecting Settings]] for more details.
 
+See also a related [StackOverflow answer](http://stackoverflow.com/a/7862872/850196).
+
 ## Example
 
 You have a standalone project which uses a library that loads xxx.properties from classpath at run time. You put xxx.properties inside directory "config". When you run "sbt run", you want the directory to be in classpath.
