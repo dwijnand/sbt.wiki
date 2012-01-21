@@ -65,6 +65,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 
 * sbt-scalaxb (XSD and WSDL binding): https://github.com/eed3si9n/scalaxb
 * sbt-protobuf (Google Protocol Buffers): https://github.com/gseitz/sbt-protobuf
+* sbt-avro (Apache Avro): https://github.com/cavorite/sbt-avro
 * sbt-xjc (XSD binding, using [JAXB XJC](http://download.oracle.com/javase/6/docs/technotes/tools/share/xjc.html)): https://github.com/retronym/sbt-xjc
 * xsbt-scalate-generate (Generate/Precompile Scalate Templates): https://github.com/mojolly/xsbt-scalate-generate
 * sbt-antlr (Generate Java source code based on ANTLR3 grammars): https://github.com/stefri/sbt-antlr
