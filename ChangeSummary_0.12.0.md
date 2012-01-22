@@ -4,14 +4,6 @@ These are the main proposed changes for 0.12.0.  Please use the mailing list for
 
 Because of the changes involved, the 0.12.0 release requires a full release cycle, starting with a beta release.  An RC out for two weeks without regressions will become 0.12.0.  In addition to whether any of the listed changes should be modified or excluded altogether, an important decision is whether to release 0.12.0 against 2.9 or wait for 2.10.  Please see the discussion on cross building for details.
 
-## Cross building
-
-The cross version suffix is shortened to only include the major and minor version for Scala versions starting with the 2.10 series and for sbt versions starting with the 0.12 series.  For example, `sbinary_2.10` for a normal library or `sbt-plugin_2.10_0.12` for an sbt plugin.  This requires forward and backward binary compatibility across incremental releases for both Scala and sbt.
-
-  1. This change has been a long time coming, but it requires everyone publishing an open source project to switch to 0.12 to publish for 2.10 or adjust the cross versioned prefix in their builds appropriately.
-  2. Obviously, using 0.12 to publish a library for 2.10 requires 0.12.0 to be released before projects publish for 2.10.
-  3. At the same time, sbt 0.12.0 itself should be published against 2.10.0 or else it will be stuck in 2.9.x for the 0.12.x series.
-
 ## Plugin configuration directory
 
 In 0.11.0, plugin configuration moved from `project/plugins/` to just `project/`, with `project/plugins/` being deprecated.  Only 0.11.2 had a deprecation message, but in all of 0.11.x, the presence of the old style `project/plugins/` directory took precedence over the new style.  In 0.12.0, the new style takes precedence.  Support for the old style won't be removed until 0.13.0.
@@ -61,3 +53,63 @@ Fine control over parallel execution is supported as described here: https://git
   1. The default behavior should be the same as before, including the `parallelExecution` settings.
   2. The new capabilities of the system should otherwise be considered experimental.
   3. Therefore, `parallelExecution` won't be deprecated at this time.
+
+## Cross building
+
+The cross version suffix is shortened to only include the major and minor version for Scala versions starting with the 2.10 series and for sbt versions starting with the 0.12 series.  For example, `sbinary_2.10` for a normal library or `sbt-plugin_2.10_0.12` for an sbt plugin.  This requires forward and backward binary compatibility across incremental releases for both Scala and sbt.
+
+  1. This change has been a long time coming, but it requires everyone publishing an open source project to switch to 0.12 to publish for 2.10 or adjust the cross versioned prefix in their builds appropriately.
+  2. Obviously, using 0.12 to publish a library for 2.10 requires 0.12.0 to be released before projects publish for 2.10.
+  3. At the same time, sbt 0.12.0 itself should be published against 2.10.0 or else it will be stuck in 2.9.x for the 0.12.x series.
+
+### Pending revision
+
+1. There is now the concept of a binary version.  This is a subset of the full version string that represents binary compatibility.  That is, equal binary versions implies binary compatibility.  All Scala versions prior to 2.10 use the full version for the binary version to reflect previous sbt behavior.  For 2.10 and later, the binary version is `<major>.<minor>`.
+
+2. The cross version behavior for published artifacts is configured by the crossVersion setting.  It can be configured for dependencies by using the `ModuleID.cross` method or by the traditional %% dependency construction variant.  By default, a dependency has cross versioning disabled when constructed with a single % and uses the binary Scala version when constructed with %%.
+
+3. For snapshot/milestone versions of Scala (as determined by the presence of a '-' in the full Scala version), dependencies use the binary Scala version by default, but any published artifacts use the full version.  The purpose here is to ensure that versions published against a snapshot or milestone do not accidentally pollute the compatible universe.  Note that this means that declaring a dependency on a version published against a milestone requires an explicit change to the dependency definition.
+
+4. The artifactName function now accepts a type ScalaVersion as its first argument instead of a String.  The full type is now `(ScalaVersion, ModuleID, Artifact) => String`.  ScalaVersion contains both the full Scala version (such as 2.10.0) as well as the binary Scala version (such as 2.10).
+
+5. The flexible version mapping added by Indrajit has been merged into the `cross` method and the %% variants accepting more than one argument have been deprecated.  Some examples:
+
+These are equivalent:
+
+```scala
+"a" % "b" % "1.0"
+"a" % "b" % "1.0" cross CrossVersion.Disabled
+```
+
+These are equivalent:
+
+```scala
+"a" %% "b" % "1.0"
+"a" % "b" % "1.0" cross CrossVersion.binary
+```
+
+This uses the full Scala version instead of the binary Scala version:
+
+```scala
+"a" % "b" % "1.0 cross CrossVersion.full
+```
+
+This uses a custom function to determine the Scala version to use based on the binary Scala version:
+
+```scala
+"a" % "b" % "1.0 cross CrossVersion.binaryMapped {
+  case "2.9.1" => "2.9.0" // remember that pre-2.10, binary=full
+  case x => x
+}
+```
+
+This uses a custom function to determine the Scala version to use based on the full Scala version:
+
+```scala
+"a" % "b" % "1.0 cross CrossVersion.fullMapped {
+  case "2.9.1" => "2.9.0"
+  case x => x
+}
+```
+
+Using a custom function is used when cross-building and a dependency isn't available for all Scala versions.  This feature should be less necessary with the move to using a binary version.
