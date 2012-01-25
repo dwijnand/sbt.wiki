@@ -91,6 +91,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 * sbt-dependency-graph (Creates a graphml file of the dependency tree): https://github.com/jrudolph/sbt-dependency-graph
 * sbt-inspectr (Displays settings dependency tree): https://github.com/eed3si9n/sbt-inspectr
 * sbt-revolver (Triggered restart, hot reloading): https://github.com/spray/sbt-revolver
+* sbt-scalaedit (Open and upgrade ScalaEdit (text editor)): https://github.com/kjellwinblad/sbt-scalaedit-plugin
 
 ### Code coverage plugins
 
