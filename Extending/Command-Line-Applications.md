@@ -11,7 +11,7 @@ As described on the [[launcher page|Launcher]], a launched application implement
 To use the command system, an application sets up a [[State|Build State]] instance that provides [[command implementations|Commands]] and the initial commands to run.
 A minimal hello world example is given below.
 
-## Hello World Example
+# Hello World Example
 
 There are three files in this example:
 
@@ -27,9 +27,9 @@ To try out this example:
 
 Like for sbt itself, you can specify commands from the command line (batch mode) or run them at an prompt (interactive mode).
 
-### `build.sbt`
+### Build Definition: build.sbt
 
-The build.sbt file should define the standard settings: name, version, and organization.  To use the sbt command system, a dependency on the 'command' module is needed.  To use the task system, add a dependency on the 'task-system' module as well.
+The build.sbt file should define the standard settings: name, version, and organization.  To use the sbt command system, a dependency on the `command` module is needed.  To use the task system, add a dependency on the `task-system` module as well.
 
 ```scala
 organization := "org.example"
@@ -52,46 +52,47 @@ The application itself is defined by implementing [xsbti.AppMain].  The basic st
 ```scala
 package org.example
 
-	import sbt._
-	import java.io.{File, PrintWriter}
+   import sbt._
+   import java.io.{File, PrintWriter}
 
 final class Main extends xsbti.AppMain
 {
-	/** Defines the entry point for the application.
-	* The call to `initialState` sets up the application.
-	* The call to runLogged starts command processing. */
-	def run(configuration: xsbti.AppConfiguration): xsbti.MainResult =
-		MainLoop.runLogged( initialState(configuration) )
+   /** Defines the entry point for the application.
+   * The call to `initialState` sets up the application.
+   * The call to runLogged starts command processing. */
+   def run(configuration: xsbti.AppConfiguration): xsbti.MainResult =
+      MainLoop.runLogged( initialState(configuration) )
 
-	/** Sets up the application by constructing an initial State instance with the supported commands and initial commands to run.
-	* See the State API for details. */
-	def initialState(configuration: xsbti.AppConfiguration): State =
-	{
-		val commandDefinitions = hello +: BasicCommands.allBasicCommands
-		val commandsToRun = Hello +: "iflast shell" +: configuration.arguments.map(_.trim)
-		State( configuration, commandDefinitions, Set.empty, None, commandsToRun, State.newHistory, AttributeMap.empty, initialGlobalLogging, State.Continue )
-	}
+   /** Sets up the application by constructing an initial State instance with the supported commands
+   * and initial commands to run.  See the State API documentation for details. */
+   def initialState(configuration: xsbti.AppConfiguration): State =
+   {
+      val commandDefinitions = hello +: BasicCommands.allBasicCommands
+      val commandsToRun = Hello +: "iflast shell" +: configuration.arguments.map(_.trim)
+      State( configuration, commandDefinitions, Set.empty, None, commandsToRun, State.newHistory,
+         AttributeMap.empty, initialGlobalLogging, State.Continue )
+   }
 
-	// defines an example command.  see the Commands page for details.
-	val Hello = "hello"
-	val hello = Command.command(Hello) { s =>
-		s.log.info("Hello!")
-		s
-	}
+   // defines an example command.  see the Commands page for details.
+   val Hello = "hello"
+   val hello = Command.command(Hello) { s =>
+      s.log.info("Hello!")
+      s
+   }
 		
-	/** Configures logging to log to a temporary backing file as well as to the console. 
-	* An application would need to do more here to customize the logging level and provide access to the backing file
-	* (like sbt's last command and logLevel setting).*/
-	def initialGlobalLogging: GlobalLogging =
-		GlobalLogging.initial(MainLogging.globalDefault _, File.createTempFile("hello", "log"))
+   /** Configures logging to log to a temporary backing file as well as to the console. 
+   * An application would need to do more here to customize the logging level and
+   * provide access to the backing file (like sbt's last command and logLevel setting).*/
+   def initialGlobalLogging: GlobalLogging =
+      GlobalLogging.initial(MainLogging.globalDefault _, File.createTempFile("hello", "log"))
 }
 ```
 
-### Launcher configuration file
+### Launcher configuration file: hello.build.properties
 
 The launcher needs a configuration file in order to retrieve and run an application.
 
-hello.build.properties
+`hello.build.properties`
 
 ```
 [scala]
