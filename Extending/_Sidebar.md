@@ -13,4 +13,5 @@
     * [[Plugins Best Practices]]
     * [[Plugins]]
     * [[Settings engine|Settings Core]]
+    * [[Command Line Applications]]
     * [[State objects|Build State]]
