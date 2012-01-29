@@ -5,10 +5,10 @@
 *Note:* This page applies to sbt 0.12.0 and later.
 
 There are several components of sbt that may be used to create a command line application.
-The [[Launcher|launcher]] and the [[Commands|command system]] are the two main ones illustrated here.
+The [[launcher|Launcher]] and the [[command system|Commands]] are the two main ones illustrated here.
 
-As described on the [[Launcher|launcher page]], a launched application implements the xsbti.AppMain interface and defines a brief configuration file that users pass to the launcher to run the application.
-To use the command system, an application sets up a [[Build State|State]] instance that provides [[Commands|command implementations]] and the initial commands to run.
+As described on the [[launcher page|Launcher]], a launched application implements the xsbti.AppMain interface and defines a brief configuration file that users pass to the launcher to run the application.
+To use the command system, an application sets up a [[State|Build State]] instance that provides [[command implementations|Commands]] and the initial commands to run.
 A minimal hello world example is given below.
 
 ## Hello World Example
