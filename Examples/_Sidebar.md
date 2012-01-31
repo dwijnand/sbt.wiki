@@ -6,6 +6,7 @@
 * [[Examples]]
     * [[.scala examples|Full Configuration Example]]
     * [[.sbt examples|Quick Configuration Examples]]
+    * [[Simple project using plugins]]
     * [[Advanced Command Example]]
     * [[Advanced Configurations Example]]
 * [[Detailed Topics]] - deep dive docs
