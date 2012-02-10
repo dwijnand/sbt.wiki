@@ -9,5 +9,6 @@
     * [[Simple project using plugins]]
     * [[Advanced Command Example]]
     * [[Advanced Configurations Example]]
+    * [[Community Examples]]
 * [[Detailed Topics]] - deep dive docs
 * [[Extending sbt|Extending]] - internals docs
