@@ -13,6 +13,7 @@
     * [[Nightly Builds]]
     * [[Plugins list|sbt-0.10-plugins-list]]
     * [[Resources]]
+    * [[Examples|Community-Examples]]
 * [[Examples]]
 * [[Detailed Topics]] - deep dive docs
 * [[Extending sbt|Extending]] - internals docs
