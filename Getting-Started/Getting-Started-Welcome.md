@@ -30,4 +30,4 @@ The guide begins with [[Setup|Getting Started Setup]].
 Thanks for trying out sbt and _have fun_!
 
 ### Translations to other languages
-- [Japanese 日本語](http://eed3si9n.github.com/sbt-getting-started-guide-ja/)
+- [Japanese 日本語](http://scalajp.github.com/sbt-getting-started-guide-ja/)
