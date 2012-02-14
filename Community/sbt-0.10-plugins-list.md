@@ -63,6 +63,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 
 ### Code generator plugins
 
+* xsbt-fmpp-plugin (FreeMarker Scala/Java Templating): https://github.com/aloiscochard/xsbt-fmpp-plugin
 * sbt-scalaxb (XSD and WSDL binding): https://github.com/eed3si9n/scalaxb
 * sbt-protobuf (Google Protocol Buffers): https://github.com/gseitz/sbt-protobuf
 * sbt-avro (Apache Avro): https://github.com/cavorite/sbt-avro
