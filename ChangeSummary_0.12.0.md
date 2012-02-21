@@ -19,7 +19,6 @@ Move to jline 1.0.  This is a (relatively) recent release that fixes several out
   1. Properly closes streams when forking stty on unix.
   2. Delete key works on linux.  Please check that this works for your environment as well.
   3. Line wrapping seems correct.
-  4. These fixes should apply to both the sbt prompt as well as the Scala REPL.
 
 ## Parsing task axis
 
@@ -54,6 +53,19 @@ Fine control over parallel execution is supported as described here: https://git
   2. The new capabilities of the system should otherwise be considered experimental.
   3. Therefore, `parallelExecution` won't be deprecated at this time.
 
+## Source dependencies
+
+A fix for issue [#329](https://github.com/harrah/xsbt/issues/329) is included.  This fix ensures that only one version of a plugin is loaded across all projects.  There are two parts to this.
+
+  1. The version of a plugin is fixed by the first build to load it.  In particular, the plugin version used in the root build (the one in which sbt is started in) always overrides the version used in dependencies.
+  2. Plugins from all builds are loaded in the same class loader.
+
+Additionally, Sanjin's patches to add support for hg and svn URIs are included.
+
+  1. sbt uses subversion to retrieve URIs beginning with `svn` or `svn+ssh`.  An optional fragment identifies a specific revision to checkout.
+  2. Because a URI for mercurial doesn't have a mercurial-specific scheme, sbt requires the URI to be prefixed with `hg:` to identify it as a mercurial repository.
+  3. Also, URIs that end with `.git` are now handled properly.
+
 ## Cross building
 
 The cross version suffix is shortened to only include the major and minor version for Scala versions starting with the 2.10 series and for sbt versions starting with the 0.12 series.  For example, `sbinary_2.10` for a normal library or `sbt-plugin_2.10_0.12` for an sbt plugin.  This requires forward and backward binary compatibility across incremental releases for both Scala and sbt.
@@ -61,18 +73,11 @@ The cross version suffix is shortened to only include the major and minor versio
   1. This change has been a long time coming, but it requires everyone publishing an open source project to switch to 0.12 to publish for 2.10 or adjust the cross versioned prefix in their builds appropriately.
   2. Obviously, using 0.12 to publish a library for 2.10 requires 0.12.0 to be released before projects publish for 2.10.
   3. At the same time, sbt 0.12.0 itself should be published against 2.10.0 or else it will be stuck in 2.9.x for the 0.12.x series.
-
-### Pending revision
-
-1. There is now the concept of a binary version.  This is a subset of the full version string that represents binary compatibility.  That is, equal binary versions implies binary compatibility.  All Scala versions prior to 2.10 use the full version for the binary version to reflect previous sbt behavior.  For 2.10 and later, the binary version is `<major>.<minor>`.
-
-2. The cross version behavior for published artifacts is configured by the crossVersion setting.  It can be configured for dependencies by using the `ModuleID.cross` method or by the traditional %% dependency construction variant.  By default, a dependency has cross versioning disabled when constructed with a single % and uses the binary Scala version when constructed with %%.
-
-3. For snapshot/milestone versions of Scala (as determined by the presence of a '-' in the full Scala version), dependencies use the binary Scala version by default, but any published artifacts use the full version.  The purpose here is to ensure that versions published against a snapshot or milestone do not accidentally pollute the compatible universe.  Note that this means that declaring a dependency on a version published against a milestone requires an explicit change to the dependency definition.
-
-4. The artifactName function now accepts a type ScalaVersion as its first argument instead of a String.  The full type is now `(ScalaVersion, ModuleID, Artifact) => String`.  ScalaVersion contains both the full Scala version (such as 2.10.0) as well as the binary Scala version (such as 2.10).
-
-5. The flexible version mapping added by Indrajit has been merged into the `cross` method and the %% variants accepting more than one argument have been deprecated.  Some examples:
+  4. There is now the concept of a binary version.  This is a subset of the full version string that represents binary compatibility.  That is, equal binary versions implies binary compatibility.  All Scala versions prior to 2.10 use the full version for the binary version to reflect previous sbt behavior.  For 2.10 and later, the binary version is `<major>.<minor>`.
+  5. The cross version behavior for published artifacts is configured by the crossVersion setting.  It can be configured for dependencies by using the `cross` method on `ModuleID` or by the traditional %% dependency construction variant.  By default, a dependency has cross versioning disabled when constructed with a single % and uses the binary Scala version when constructed with %%.
+  6. For snapshot/milestone versions of Scala or sbt (as determined by the presence of a '-' in the full version), dependencies use the binary Scala version by default, but any published artifacts use the full version.  The purpose here is to ensure that versions published against a snapshot or milestone do not accidentally pollute the compatible universe.  Note that this means that declaring a dependency on a version published against a milestone requires an explicit change to the dependency definition.
+  7. The artifactName function now accepts a type ScalaVersion as its first argument instead of a String.  The full type is now `(ScalaVersion, ModuleID, Artifact) => String`.  ScalaVersion contains both the full Scala version (such as 2.10.0) as well as the binary Scala version (such as 2.10).
+  8. The flexible version mapping added by Indrajit has been merged into the `cross` method and the %% variants accepting more than one argument have been deprecated.  Some examples follow.
 
 These are equivalent:
 
