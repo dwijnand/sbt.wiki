@@ -96,13 +96,13 @@ These are equivalent:
 This uses the full Scala version instead of the binary Scala version:
 
 ```scala
-"a" % "b" % "1.0 cross CrossVersion.full
+"a" % "b" % "1.0" cross CrossVersion.full
 ```
 
 This uses a custom function to determine the Scala version to use based on the binary Scala version:
 
 ```scala
-"a" % "b" % "1.0 cross CrossVersion.binaryMapped {
+"a" % "b" % "1.0" cross CrossVersion.binaryMapped {
   case "2.9.1" => "2.9.0" // remember that pre-2.10, binary=full
   case x => x
 }
@@ -111,7 +111,7 @@ This uses a custom function to determine the Scala version to use based on the b
 This uses a custom function to determine the Scala version to use based on the full Scala version:
 
 ```scala
-"a" % "b" % "1.0 cross CrossVersion.fullMapped {
+"a" % "b" % "1.0" cross CrossVersion.fullMapped {
   case "2.9.1" => "2.9.0"
   case x => x
 }
