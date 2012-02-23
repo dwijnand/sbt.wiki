@@ -15,7 +15,7 @@ Some example usages are described below.
 The original use-case was continuous compilation:
 
 ```scala
-> ~ test-compile
+> ~ test:compile
 
 > ~ compile
 ```
@@ -29,14 +29,3 @@ The following will poll for changes to your source code (main or test) and run `
 ```scala
 > ~ test-only example.TestA
 ```
-
-## Web Applications
-
-If you use `jetty-run` from the [web plugin], you can automatically build and reload your web application on changes to your source:
-
-```scala
-> jetty-run
-> ~ prepare-webapp
-```
-
-This will first start Jetty and then trigger execution of the action that builds the web application provided to Jetty.  The `jetty-run` action will pick up changes and redeploy.
