@@ -46,13 +46,13 @@ If you wanted to also compile source code in a directory called `source`
 (since you just have to be nonstandard), you could add that directory:
 
 ```scala
-scalaSource in Compile += new File("source")
+sourceDirectories in Compile += new File("source")
 ```
 
 Or, using the `file()` function from the sbt package for convenience:
 
 ```scala
-scalaSource in Compile += file("source")
+sourceDirectories in Compile += file("source")
 ```
 
 (`file()` just creates a new `File`.)
@@ -60,7 +60,7 @@ scalaSource in Compile += file("source")
 You could use `++=` to add more than one directory at a time:
 
 ```scala
-scalaSource in Compile ++= Seq(file("sources1"), file("sources2"))
+sourceDirectories in Compile ++= Seq(file("sources1"), file("sources2"))
 ```
 
 Where `Seq(a, b, c, ...)` is standard Scala syntax to construct a sequence.
@@ -69,7 +69,7 @@ To replace the default source directories entirely, you use `:=` of
 course:
 
 ```scala
-scalaSource in Compile := Seq(file("sources1"), file("sources2"))
+sourceDirectories in Compile := Seq(file("sources1"), file("sources2"))
 ```
 
 ## Transforming a value: `~=`
@@ -86,7 +86,7 @@ To modify `sourceDirectories in Compile`, you could use `~=` as follows:
 
 ```scala
 // filter out src/main/scala
-scalaSource in Compile ~= { srcDirs => srcDirs filter(!_.getAbsolutePath.endsWith("src/main/scala")) }
+sourceDirectories in Compile ~= { srcDirs => srcDirs filter(!_.getAbsolutePath.endsWith("src/main/scala")) }
 ```
 
 Here, `srcDirs` is a parameter to an anonymous function, and the old value
