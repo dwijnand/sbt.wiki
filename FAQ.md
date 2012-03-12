@@ -717,6 +717,15 @@ checksums in update := Nil
 
 See [[Library Management]] for details.
 
+### I've added a plugin, and now my cross-compilations fail!
+
+This problem crops up frequently. Plugins are only published for the Scala version that SBT uses (currently, 2.9.1). You can still _use_ plugins during cross-compilation, because SBT only looks for a 2.9.1 version of the plugin.
+
+**... unless you specify the plugin in the wrong place!**
+
+A typical mistake is to put global plugin definitions in `~/.sbt/plugins.sbt`. **THIS IS WRONG.** `.sbt` files in `~/.sbt` are loaded for _each_ build--that is, for _each_ cross-compilation. So, if you build for Scala 2.9.0, SBT will try to find a version of the plugin that's compiled for 2.9.0--and it usually won't. That's because it doesn't _know_ the dependency is a plugin.
+
+To tell SBT that the dependency is an SBT plugin, make sure you define your global plugins in a `.sbt` file in `~/.sbt/plugins/`.  SBT knows that files in `~/.sbt/plugins` are only to be used by SBT itself, not as part of the general build definition. If you define your plugins in a file under _that_ directory, they won't foul up your cross-compilations. Any file name ending in `.sbt` will do, but most people use `~/.sbt/plugins/build.sbt` or `~/.sbt/plugins/plugins.sbt`.
 ## Miscellaneous
 
 ### How do I use the Scala interpreter in my code?
