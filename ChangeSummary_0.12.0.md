@@ -1,5 +1,24 @@
 # Plan for 0.12.0
 
+## Changes from 0.12.0-M1 to M2
+
+ * `test-quick` (#393) runs the tests specified as arguments (or all tests if no arguments are given) that:
+  1. have not been run yet OR
+  2. failed the last time they were run
+  3. had any transitive dependencies recompiled since the last successful run OR
+ * Argument quoting (#396)
+  * `> command "arg with spaces,\n escapes interpreted"`
+  * `> command """arg with spaces,\n escapes not interpreted"""` 
+  *  For the first variant, note that paths on Windows use backslashes and need to be escaped (`\\`).  Alternatively, use the second variant, which does not interpret escapes.
+  * For using either variant in batch mode, note that a shell will generally require the double quotes themselves to be escaped.
+ * The `help` command now accepts a regular expression to use to search the help.  See `help help` for details.
+ * The sbt plugins repository is added by default for plugins and plugin definitions. #380
+ * Properly resets JLine after being stopped by Ctrl+z (unix only). #394
+ * `session save` overwrites settings in `build.sbt` (when appropriate). #369
+ * other fixes/improvements: #368, #377, #378, #386, #387, #388, #389
+
+## Main changes from 0.11.2 to 0.120
+
 These are the main proposed changes for 0.12.0.  Please use the mailing list for discussion.
 
 Because of the changes involved, the 0.12.0 release requires a full release cycle, starting with a beta release.  An RC out for two weeks without regressions will become 0.12.0.  In addition to whether any of the listed changes should be modified or excluded altogether, an important decision is whether to release 0.12.0 against 2.9 or wait for 2.10.  Please see the discussion on cross building for details.
