@@ -24,10 +24,12 @@ The following people have contributed ideas, documentation, or code to sbt:
 * Indrajit Raychaudhuri
 * Stuart Roebuck
 * Harshad RJ
+* Sanjin Šehić
 * Tony Sloane
 * Doug Tangren
 * Seth Tisue
 * Francisco Treacy
 * Aaron D. Valade
+* Eugene Vigdorchik
 * Vesa Vilhonen
 * Jason Zaugg 
