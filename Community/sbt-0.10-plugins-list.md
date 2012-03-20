@@ -103,3 +103,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 ### Android plugin
 
 * android-plugin: https://github.com/jberkel/android-plugin
+
+### Build interoperability plugins
+
+* ant4sbt: https://bitbucket.org/jmhofer/ant4sbt
