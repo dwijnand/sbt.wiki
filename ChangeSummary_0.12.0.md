@@ -30,11 +30,18 @@
  * `session save` overwrites settings in `build.sbt` (when appropriate). [#369]
  * other fixes/improvements: [#368], [#377], [#378], [#386], [#387], [#388], [#389]
 
-## Main changes from 0.11.2 to 0.120
+## Changes from 0.11.2 to 0.12.0-M1
 
-These are the main proposed changes for 0.12.0.  Please use the mailing list for discussion.
+ * Plugin configuration directory precedence (see details below)
+ * JLine 1.0 (details below)
+ * Fixed source dependencies (details below)
+ * Enhanced control over parallel execution (details below)
+ * The cross building convention has changed for sbt 0.12 and Scala 2.10 and later (details below)
+ * Aggregation has changed to be more flexible (details below)
+ * Task axis syntax has changed from key(for task) to task::key (details below)
+ * The organization for sbt has to changed to `org.scala-sbt` (was: org.scala-tools.sbt).  This affects users of the scripted plugin in particular.
 
-Because of the changes involved, the 0.12.0 release requires a full release cycle, starting with a beta release.  An RC out for two weeks without regressions will become 0.12.0.  In addition to whether any of the listed changes should be modified or excluded altogether, an important decision is whether to release 0.12.0 against 2.9 or wait for 2.10.  Please see the discussion on cross building for details.
+## Details of major changes from 0.11.2 to 0.12.0
 
 ## Plugin configuration directory
 
