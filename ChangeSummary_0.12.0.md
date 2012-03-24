@@ -30,6 +30,30 @@
  * `session save` overwrites settings in `build.sbt` (when appropriate). [#369]
  * other fixes/improvements: [#368], [#377], [#378], [#386], [#387], [#388], [#389]
 
+### Binary sbt plugin dependency declarations in 0.12.0-M2
+
+Declaring sbt plugin dependencies, as declared in sbt 0.11.2, will not work 0.12.0-M2. Instead of declaring a binary sbt plugin dependency within your plugin definition with:
+
+```scala
+  addSbtPlugin("a" % "b" % "1.0")
+```
+
+You instead want to declare that binary plugin dependency with:
+
+```scala
+libraryDependencies +=
+  Defaults.sbtPluginExtra("a" % "b" % "1.0, "0.12.0-M2", "2.9.1")
+```
+
+This will only be an issue with binary plugin dependencies published for milestone releases of sbt going forward.
+
+For convenience in future releases, a variant of `addSbtPlugin` will be added to support a specific sbt version with
+
+```scala
+  addSbtPlugin("a" % "b" % "1.0", sbtVersion = "0.12.0-M2")
+```
+
+
 ## Changes from 0.11.2 to 0.12.0-M1
 
  * Plugin configuration directory precedence (see details below)
