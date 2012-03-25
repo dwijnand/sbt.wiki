@@ -54,7 +54,7 @@ Here's an illustration.
 _Don't worry!_ Most of the time you are not going to need all that. But
 understanding the principle can be helpful.
 
-By the way: any files ending in `.scala` or `.sbt` are used, naming them
+By the way: any time files ending in `.scala` or `.sbt` are used, naming them
 `build.sbt` and `Build.scala` are conventions only. This also means that
 multiple files are allowed.
 
