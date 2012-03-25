@@ -36,7 +36,7 @@ Duplicate your standard `sbt` script, which was set up according to [[Setup|Gett
 java -Dsbt.main.class=sbt.ScriptMain -Dsbt.boot.directory=/home/user/.sbt/boot -jar sbt-launch.jar "$@"
 ```
 
-For the REPL runner, use sbt.ConsoleMain for the main class:
+For the REPL runner `screpl`, use sbt.ConsoleMain for the main class:
 
 ```scala
 java -Dsbt.main.class=sbt.ConsoleMain -Dsbt.boot.directory=/home/user/.sbt/boot -jar sbt-launch.jar "$@"
@@ -98,20 +98,28 @@ An argument may be either a jar to include on the classpath, a dependency defini
 
 A dependency definition looks like:
 
-```
+```text
 organization%module%revision
 ```
 
 Or, for a cross-built dependency:
 
-```
+```text
 organization%%module%revision
 ```
 
 A repository argument looks like:
 
-```
+```text
 "id at url"
+```
+
+### Example:
+
+To add the Sonatype snapshots repository and add Scalaz 7.0-SNAPSHOT to REPL classpath:
+
+```text
+screpl "sonatype-releases at https://oss.sonatype.org/content/repositories/snapshots/" "org.scalaz%%scalaz-core%7.0-SNAPSHOT"
 ```
 
 This syntax was a quick hack.  Feel free to improve it.  The relevant class is [IvyConsole].
