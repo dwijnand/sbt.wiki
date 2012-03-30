@@ -41,6 +41,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 * coffeescripted-sbt: https://github.com/softprops/coffeescripted-sbt
 * less-sbt: https://github.com/softprops/less-sbt
 * sbt-emberjs: https://github.com/stefri/sbt-emberjs
+* sbt-closure: https://github.com/eltimn/sbt-closure
 
 ### LWJGL (Light Weight Java Game Library) Plugin
 
