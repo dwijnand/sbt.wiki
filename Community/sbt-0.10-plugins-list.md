@@ -108,3 +108,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 ### Build interoperability plugins
 
 * ant4sbt: https://bitbucket.org/jmhofer/ant4sbt
+
+### OSGi plugin
+
+* sbtosgi: https://github.com/typesafehub/sbtosgi
