@@ -116,7 +116,7 @@ Configuration-level tasks are tasks associated with a configuration.  For exampl
 
 ## Command Line Options
 
-System properties can be provided either as JVM options, or as SBT arguments, in both cases as `-Dprop=value`. The following properties influence SBT execution.
+System properties can be provided either as JVM options, or as SBT arguments, in both cases as `-Dprop=value`. The following properties influence SBT execution. Also see [[Launcher]]
 
 <table>
   <thead>
@@ -146,6 +146,35 @@ System properties can be provided either as JVM options, or as SBT arguments, in
       <td>`~/.ivy2`</td>
       <td>The directory containing the local Ivy repository and artifact cache</td>
     </tr>
+    <tr>
+      <td>`sbt.boot.directory`</td>
+      <td>Directory</td>
+      <td>`~/.sbt/boot`</td>
+      <td>Path to shared boot directory</td>
+    </tr>
+    <tr>
+      <td>`sbt.main.class`</td>
+      <td>String</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>`xsbt.inc.debug`</td>
+      <td>Boolean</td>
+      <td>false</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>`sbt.version`</td>
+      <td>Version</td>
+      <td>0.11.2</td>
+      <td>sbt version to use, usually taken from project/build.properties</td>
+    </tr>
+    <tr>
+      <td>`sbt.boot.properties`</td>
+      <td>File</td>
+      <td></td>
+      <td></td>
+    </tr>
   </tbody>
-
 
