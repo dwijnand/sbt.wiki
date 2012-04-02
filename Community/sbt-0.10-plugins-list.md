@@ -76,6 +76,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 * lifty (Brings scaffolding to SBT): https://github.com/lifty/lifty
 * sbt-thrift (Thrift Code Generation): https://github.com/bigtoast/sbt-thrift
 * xsbt-hginfo (Generate Scala source code for Mercurial repository information): https://bitbucket.org/pustina/xsbt-hginfo
+* sbt-scalashim (Generate Scala shim like `sys.error`): https://github.com/sbt/sbt-scalashim
 
 ### Database plugins
 * sbt-liquibase (Liquibase RDBMS database migrations): https://github.com/bigtoast/sbt-liquibase
