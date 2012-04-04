@@ -105,6 +105,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 ### Android plugin
 
 * android-plugin: https://github.com/jberkel/android-plugin
+* android-sdk-plugin: https://github.com/pfn/android-sdk-plugin
 
 ### Build interoperability plugins
 
