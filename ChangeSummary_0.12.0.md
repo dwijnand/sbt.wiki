@@ -1,3 +1,6 @@
+[#304]: https://github.com/harrah/xsbt/issues/304
+[#315]: https://github.com/harrah/xsbt/issues/315
+[#335]: https://github.com/harrah/xsbt/issues/335
 [#393]: https://github.com/harrah/xsbt/issues/393
 [#396]: https://github.com/harrah/xsbt/issues/396
 [#380]: https://github.com/harrah/xsbt/issues/380
@@ -10,8 +13,25 @@
 [#368]: https://github.com/harrah/xsbt/issues/368
 [#394]: https://github.com/harrah/xsbt/issues/394
 [#369]: https://github.com/harrah/xsbt/issues/369
+[#403]: https://github.com/harrah/xsbt/issues/403
+[#412]: https://github.com/harrah/xsbt/issues/412
+[#415]: https://github.com/harrah/xsbt/issues/415
+[#420]: https://github.com/harrah/xsbt/issues/420
 
 # Plan for 0.12.0
+
+## Changes from 0.12.0-M2 to 0.12.0-Beta1 (unpublished)
+
+ * Support for forking tests ([#415])
+ * force 'update' to run when invoked directly ([#335])
+ * `projects add/remove <URI>` for temporarily working with other builds
+ * added `print-warnings` task that will print unchecked and deprecation warnings from the previous compilation without needing to recompile (Scala 2.10+ only)
+ * various improvements to `help` and `tasks` commands as well as new `settings` command ([#315])
+ * fix detection of ancestors for java sources
+ * fix the resolvers used for `update-sbt-classifiers` ([#304])
+ * fix auto-imports of plugins ([#412]) 
+ * poms for most artifacts available via a virtual repository on repo.typesafe.com ([#420])
+ * bump jsch version to 0.1.46. ([#403])
 
 ## Changes from 0.12.0-M1 to M2
 
