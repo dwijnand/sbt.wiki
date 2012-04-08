@@ -97,6 +97,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 * sbt-inspectr (Displays settings dependency tree): https://github.com/eed3si9n/sbt-inspectr
 * sbt-revolver (Triggered restart, hot reloading): https://github.com/spray/sbt-revolver
 * sbt-scalaedit (Open and upgrade ScalaEdit (text editor)): https://github.com/kjellwinblad/sbt-scalaedit-plugin
+* sbt-man (Looks up scaladoc): https://github.com/sbt/sbt-man
 
 ### Code coverage plugins
 
