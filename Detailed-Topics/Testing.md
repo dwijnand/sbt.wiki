@@ -48,6 +48,13 @@ It supports wildcards as well:
 ```text
 > test-only org.example.*Slow org.example.MyTest1
 ```
+## test-quick
+
+The `test-quick` task, like `test-only`, allows to filter the tests to run to specific tests or wildcards using the same syntax to indicate the filters. In addition to the explicit filter, only the tests that satisfy one of the following conditions are run:
+
+* The tests that failed in the previous run
+* The tests that were not run before
+* The tests that have one or more transitive dependencies, maybe in a different project, recompiled.
 
 ### Tab completion
 
