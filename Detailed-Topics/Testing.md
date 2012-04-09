@@ -158,14 +158,13 @@ testGrouping <<= definedTests in Test map groupByFirst
 
 ...
 
-def groupByFirst(tests: Seq[TestDefinition]) = {
+def groupByFirst(tests: Seq[TestDefinition]) =
   tests groupBy (_.name(0)) map {
     case (letter, tests) => new Group(letter.toString, tests, SubProcess(Seq("-Dfirst.letter"+letter)))
   } toSeq
-}
 ```
 
-The tests in a single group are run sequentially. Controlling the number of forked JVMs allowed to run at the same time is through setting the limit on `Tags.ForkedTestGroup` tag. `Setup` and `Cleanup` actions are not supported when a group is forked.
+The tests in a single group are run sequentially. Controlling the number of forked JVMs allowed to run at the same time is through setting the limit on `Tags.ForkedTestGroup` tag which has 1 as a default value. `Setup` and `Cleanup` actions are not supported when a group is forked.
 
 # Additional test configurations
 
