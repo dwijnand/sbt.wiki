@@ -140,6 +140,33 @@ If you want to only run test classes whose name ends with "Test", use `Tests.Fil
 testOptions in Test := Seq(Tests.Filter(s => s.endsWith("Test")))
 ```
 
+## Forking tests
+In version 0.12 the facility to run tests in a separate JVM is added. The setting
+
+```scala
+fork in Test := true
+```
+now specifies all tests to be executed in a single external JVM. More control over how tests are assigned to JVMs and what options to pass to those is available with `testGrouping` key. For example:
+
+```scala
+import sbt._
+import Tests._
+
+...
+
+testGrouping <<= definedTests in Test map groupByFirst
+
+...
+
+def groupByFirst(tests: Seq[TestDefinition]) = {
+  tests groupBy (_.name(0)) map {
+    case (letter, tests) => new Group(letter.toString, tests, SubProcess(Seq("-Dfirst.letter"+letter)))
+  } toSeq
+}
+```
+
+The tests in a single group are run sequentially. Controlling the number of forked JVMs allowed to run at the same time is through setting the limit on `Tags.ForkedTestGroup` tag. `Setup` and `Cleanup` actions are not supported when a group is forked.
+
 # Additional test configurations
 
 You can add an additional test configuration to have a separate set of test sources and associated compilation, packaging, and testing tasks and settings.
