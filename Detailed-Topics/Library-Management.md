@@ -316,6 +316,12 @@ or
 externalIvySettings(baseDirectory(_ / "custom-settings-name.xml"))
 ```
 
+or **(sbt 0.12.0 or later only)**
+
+```scala
+externalIvySettings(url("your_url_here"))
+```
+
 ### Ivy file (dependency configuration)
 
 ```scala
