@@ -32,6 +32,7 @@
  * fix auto-imports of plugins ([#412]) 
  * poms for most artifacts available via a virtual repository on repo.typesafe.com ([#420])
  * bump jsch version to 0.1.46. ([#403])
+ * Added support for loading an ivy settings file from a URL.
 
 ## Changes from 0.12.0-M1 to M2
 
