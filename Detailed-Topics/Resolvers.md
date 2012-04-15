@@ -43,6 +43,14 @@ For example, to use the `java.net` repository, use the following setting in your
 resolvers += JavaNet1Repository
 ```
 
+Predefined repositories will go under Resolver going forward so they are in one place:
+
+```scala
+Resolver.sonatypeRepo("releases")  // Or "snapshots"
+```
+
+See: https://github.com/harrah/xsbt/blob/e9bfcdfc5895a8fbde89179289430d4ffccfb7ed/ivy/IvyInterface.scala#L209
+
 ## Custom
 
 sbt provides an interface to the repository types available in Ivy: file, URL, SSH, and SFTP.  A key feature of repositories in Ivy is using [patterns] to configure repositories.
