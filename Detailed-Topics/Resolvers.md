@@ -49,7 +49,7 @@ Predefined repositories will go under Resolver going forward so they are in one 
 Resolver.sonatypeRepo("releases")  // Or "snapshots"
 ```
 
-See: https://github.com/harrah/xsbt/blob/e9bfcdfc5895a8fbde89179289430d4ffccfb7ed/ivy/IvyInterface.scala#L209
+See: [[https://github.com/harrah/xsbt/blob/e9bfcdfc5895a8fbde89179289430d4ffccfb7ed/ivy/IvyInterface.scala#L209]]
 
 ## Custom
 
