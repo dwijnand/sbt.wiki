@@ -42,7 +42,7 @@ For the REPL runner `screpl`, use `sbt.ConsoleMain` as the main class:
 java -Dsbt.main.class=sbt.ConsoleMain -Dsbt.boot.directory=/home/user/.sbt/boot -jar sbt-launch.jar "$@"
 ```
 
-In each case, `/home/user/.sbt/boot` should be replaced with wherever you want sbt's boot directory to be.
+In each case, `/home/user/.sbt/boot` should be replaced with wherever you want sbt's boot directory to be; you might also need to give more memory to the JVM via `-Xms512M -Xmx1536M` or similar options, just like shown in [[Setup|Getting Started Setup]].
 
 # Usage
 
