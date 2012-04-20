@@ -30,13 +30,13 @@ This will create two scripts: `screpl` and `scalas`.
 
 Duplicate your standard `sbt` script, which was set up according to [[Setup|Getting Started Setup]], as `scalas` and `screpl` (or whatever names you like).
 
-`scalas` is the script runner and its command line should look like:
+`scalas` is the script runner and should use `sbt.ConsoleMain` as the main class, by adding the `-Dsbt.main.class=sbt.ScriptMain` parameter to the `java` command. Its command line should look like:
 
 ```scala
 java -Dsbt.main.class=sbt.ScriptMain -Dsbt.boot.directory=/home/user/.sbt/boot -jar sbt-launch.jar "$@"
 ```
 
-For the REPL runner `screpl`, use sbt.ConsoleMain for the main class:
+For the REPL runner `screpl`, use `sbt.ConsoleMain` as the main class:
 
 ```scala
 java -Dsbt.main.class=sbt.ConsoleMain -Dsbt.boot.directory=/home/user/.sbt/boot -jar sbt-launch.jar "$@"
