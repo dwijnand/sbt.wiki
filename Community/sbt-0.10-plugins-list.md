@@ -62,6 +62,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 * sbt-sh (executes shell commands): https://github.com/steppenwells/sbt-sh
 * cronish-sbt (interval sbt / shell command execution): https://github.com/philcali/cronish-sbt
 * git (executes git commands):  https://github.com/sbt/sbt-git-plugin
+* svn (execute svn commands): https://github.com/xuwei-k/sbtsvn
 
 ### Code generator plugins
 
@@ -78,6 +79,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 * sbt-thrift (Thrift Code Generation): https://github.com/bigtoast/sbt-thrift
 * xsbt-hginfo (Generate Scala source code for Mercurial repository information): https://bitbucket.org/pustina/xsbt-hginfo
 * sbt-scalashim (Generate Scala shim like `sys.error`): https://github.com/sbt/sbt-scalashim
+* sbtend (Generate Java source code from [xtend](http://www.eclipse.org/xtend/) ): https://github.com/xuwei-k/sbtend
 
 ### Database plugins
 * sbt-liquibase (Liquibase RDBMS database migrations): https://github.com/bigtoast/sbt-liquibase
