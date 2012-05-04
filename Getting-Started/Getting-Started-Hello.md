@@ -57,7 +57,7 @@ version := "1.0"
 scalaVersion := "2.9.1"
 ```
 
-In [[.sbt build definition|Getting Started Basic Def]] you'll learn more about how to write a `build.sbt` file.
+Notice the blank line between every item.  This isn't just for show; they're actually required in order to separate each item.  In [[.sbt build definition|Getting Started Basic Def]] you'll learn more about how to write a `build.sbt` file.
 
 If you plan to package your project in a jar, you will want to set at least
 the name and version in a `build.sbt`.
