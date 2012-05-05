@@ -10,13 +10,13 @@ Dropping scala-tools.org:
 Other fixes:
 
  * Compiler interface works with 2.10
- * maxErrors is no longer ignored
+ * `maxErrors` setting is no longer ignored
  * Correct test count [#372] (Eugene)
- * Fix file descriptor leak. (Daniel)
- * Buffer url input stream returned by Using.  fixes [#437]
- * Jsch version bumped to 0.1.46. fixes [#403]
+ * Fix file descriptor leak in process library (Daniel)
+ * Buffer url input stream returned by Using [#437]
+ * Jsch version bumped to 0.1.46 [#403]
  * JUnit test detection handles ancestors properly (Indrajit)
- * Avoid unnecessarily re-resolving plugins  [#368]
+ * Avoid unnecessarily re-resolving plugins [#368]
  * Substitute variables in explicit version strings and custom repository definitions in launcher configuration
  * Support setting sbt.version from system property, which overrides setting in a properties file [#354]
  * Minor improvements to command/key suggestions
