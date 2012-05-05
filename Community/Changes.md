@@ -4,7 +4,7 @@ Dropping scala-tools.org:
 
  * The sbt group ID is changed to `org.scala-sbt` (from org.scala-tools.sbt).  This means you must use a 0.11.3 launcher to launch 0.11.3.
  * The convenience objects `ScalaToolsReleases` and `ScalaToolsSnapshots` now point to `https://oss.sonatype.org/content/repositories/releases`  and `.../snapshots`
- * The launcher no longer includes `scala-tools.org` releases by default and instead uses the Sonatype OSS snapshots repository for Scala snapshots.
+ * The launcher no longer includes `scala-tools.org` repositories by default and instead uses the Sonatype OSS snapshots repository for Scala snapshots.
  * The `scala-tools.org` releases repository is no longer included as an application repository by default.  The Sonatype OSS repository is _not_ included by default in its place.
 
 Other fixes:
