@@ -15,7 +15,7 @@ sbt 0.11's many new capabilities can be a bit overwhelming, but this page should
 Reading the [[Getting Started Guide|Getting Started Welcome]] will
 probably save you a lot of confusion.
 
-# Step 2: Install sbt 0.11.2
+# Step 2: Install sbt 0.11.3
 
 Download sbt 0.11 as described on [[the setup page|Getting Started Setup]].
 
@@ -75,7 +75,7 @@ scalaVersion := "2.9.1"
 Currently, a `project/build.properties` is still needed to explicitly select the sbt version.  For example:
 
 ```text
-sbt.version=0.11.2
+sbt.version=0.11.3
 ```
 
 ## Run sbt 0.11

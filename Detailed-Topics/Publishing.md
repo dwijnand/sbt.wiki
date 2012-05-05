@@ -11,7 +11,7 @@ The `publish-local`  action is used to publish your project to a local Ivy repos
 To specify the repository, assign a repository to `publish-to` and optionally set the publishing style.  For example, to upload to Nexus:
 
 ```scala
-publishTo := Some("Scala Tools Nexus" at "http://nexus.scala-tools.org/content/repositories/releases/")
+publishTo := Some("Sonatype Snapshots Nexus" at "https://oss.sonatype.org/content/repositories/snapshots")
 ```
 
 To publish to a local repository:
@@ -32,17 +32,12 @@ Publishing to the users local maven repository:
 If you're using Maven repositories you will also have to select the right repository depending on your artifacts: SNAPSHOT versions go to the /snapshot repository while other versions go to the /releases repository. Doing this selection can be done by using the value of the `version` SettingKey:
 
 ```scala
-publishTo <<= (version) { version: String =>
-  val nexus = "http://nexus.scala-tools.org/content/repositories/"
-  if (version.trim.endsWith("SNAPSHOT")) Some("snapshots" at nexus + "snapshots/") 
-  else                                   Some("releases"  at nexus + "releases/")
-}
-```
-```scala
-publishTo <<= (version) { version: String =>
-      Some(Resolver.file("file", new File("path/to/my/maven-repo") / {
-        if  (version.trim.endsWith("SNAPSHOT"))  "snapshots"
-        else                                     "releases/" }    ))
+publishTo <<= version { (v: String) =>
+  val nexus = "https://oss.sonatype.org/"
+  if (v.trim.endsWith("SNAPSHOT")) 
+    Some("snapshots" at nexus + "content/repositories/snapshots") 
+  else
+    Some("releases"  at nexus + "service/local/staging/deploy/maven2")
 }
 ```
 

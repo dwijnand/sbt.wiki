@@ -64,7 +64,7 @@ As an example, we'll add the Grizzled Scala library as a plugin.  Although this 
 
 ### 1a) Manually managed
 
-1. Download the jar manually from [[http://www.scala-tools.org/repo-releases/org/clapper/grizzled-scala_2.8.1/1.0.4/grizzled-scala_2.8.1-1.0.4.jar]]
+1. Download the jar manually from [[https://oss.sonatype.org/content/repositories/releases/org/clapper/grizzled-scala_2.8.1/1.0.4/grizzled-scala_2.8.1-1.0.4.jar]]
 2. Put it in `project/lib/`
 
 ### 1b) Automatically managed: direct editing approach

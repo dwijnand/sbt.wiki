@@ -70,7 +70,7 @@ configuration ::= scala app repositories boot log app-properties
     resources ::= 'resources' ':' path (',' path)*
 
     repository ::= ( predefinedRepository | customRepository ) nl
-      predefinedRepository ::= 'local' | 'maven-local' | 'maven-central' | 'scala-tools-releases' | 'scala-tools-snapshots'
+      predefinedRepository ::= 'local' | 'maven-local' | 'maven-central'
       customRepository ::= label ':' url [ [',' ivy-pattern] ',' artifact-pattern]
 
     property ::= label ':' propertyDefinition (',' propertyDefinition)* nl
@@ -87,25 +87,24 @@ The default configuration file for sbt looks like:
 
 ```
 [scala]
-  version: 2.8.1
+  version: 2.9.1
 
 [app]
-  org: org.scala-tools.sbt
+  org: ${sbt.organization-org.scala-sbt}
   name: sbt
-  version: read(sbt.version)[0.11.2]
+  version: ${sbt.version-read(sbt.version)[0.11.3]}
   class: ${sbt.main.class-sbt.xMain}
   components: xsbti,extra
-  cross-versioned: true
+  cross-versioned: ${sbt.cross.versioned-true}
 
 [repositories]
   local
   typesafe-ivy-releases: http://repo.typesafe.com/typesafe/ivy-releases/, [organization]/[module]/[revision]/[type]s/[artifact](-[classifier]).[ext]
   maven-central
-  scala-tools-releases
-  scala-tools-snapshots
+  sonatype-snapshots: https://oss.sonatype.org/content/repositories/snapshots
 
 [boot]
- directory: ${sbt.boot.directory-project/boot/}
+ directory: ${sbt.boot.directory-${sbt.global.base-${user.home}/.sbt}/boot/}
 
 [ivy]
   ivy-home: ${sbt.ivy.home-${user.home}/.ivy2/}
@@ -152,7 +151,7 @@ The main class for the application is then instantiated.  It must be a public cl
 This section shows how to make an application that is launched by this launcher.  First, declare a dependency on the launcher-interface.  Do not declare a dependency on the launcher itself.  The launcher interface consists strictly of Java interfaces in order to avoid binary incompatibility between the version of Scala used to compile the launcher and the version used to compile your application.  The launcher interface class will be provided by the launcher, so it is only a compile-time dependency.  If you are building with sbt, your dependency definition would be:
 
 ```scala
-  libraryDependencies += "org.scala-tools.sbt" %% "launcher-interface" % "0.11.1" % "provided"
+  libraryDependencies += "org.scala-sbt" %% "launcher-interface" % "0.11.3" % "provided"
 
   resolvers <+= sbtResolver
 ```
@@ -197,16 +196,14 @@ Next, define a configuration file for the launcher.  For the above class, it mig
 [scala]
   version: 2.9.1
 [app]
-  org: org.scala-tools.sbt
+  org: org.scala-sbt
   name: xsbt-test
-  version: 0.11.2
+  version: 0.11.3
   class: xsbt.test.Main
   cross-versioned: true
 [repositories]
   local
   maven-central
-  scala-tools-releases
-#  scala-tools-snapshots
 [boot]
  directory: boot
 ```

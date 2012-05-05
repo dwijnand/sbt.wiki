@@ -15,7 +15,7 @@ The documentation is comprised of two parts.  The first part shows an example se
 To run this example, first create a new project with the following build.sbt file:
 
 ```scala
-libraryDependencies <+= sbtVersion("org.scala-tools.sbt" %% "collections" % _)
+libraryDependencies <+= sbtVersion("org.scala-sbt" %% "collections" % _)
 
 resolvers <+= sbtResolver
 ```

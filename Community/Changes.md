@@ -1,3 +1,33 @@
+### 0.11.2 to 0.11.3
+
+Dropping scala-tools.org:
+
+ * The sbt group ID is changed to `org.scala-sbt` (from org.scala-tools.sbt).  This means you must use a 0.11.3 launcher to launch 0.11.3.
+ * The convenience objects `ScalaToolsReleases` and `ScalaToolsSnapshots` now point to `https://oss.sonatype.org/content/repositories/releases`  and `.../snapshots`
+ * The launcher no longer includes `scala-tools.org` releases by default and instead uses the Sonatype OSS snapshots repository for Scala snapshots.
+ * The `scala-tools.org` releases repository is no longer included as an application repository by default.  The Sonatype OSS repository is _not_ included by default in its place.
+
+Other fixes:
+
+ * Compiler interface works with 2.10
+ * maxErrors is no longer ignored
+ * Correct test count [#372] (Eugene)
+ * Fix file descriptor leak. (Daniel)
+ * Buffer url input stream returned by Using.  fixes [#437]
+ * Jsch version bumped to 0.1.46. fixes [#403]
+ * JUnit test detection handles ancestors properly (Indrajit)
+ * Avoid unnecessarily re-resolving plugins  [#368]
+ * Substitute variables in explicit version strings and custom repository definitions in launcher configuration
+ * Support setting sbt.version from system property, which overrides setting in a properties file [#354]
+ * Minor improvements to command/key suggestions
+
+[#437]: https://github.com/harrah/xsbt/issues/437
+[#403]: https://github.com/harrah/xsbt/issues/403
+[#372]: https://github.com/harrah/xsbt/issues/372
+[#368]: https://github.com/harrah/xsbt/issues/368
+[#354]: https://github.com/harrah/xsbt/issues/354
+
+
 ### 0.11.1 to 0.11.2
  
 Notable behavior change:
@@ -6,7 +36,7 @@ Notable behavior change:
 
 Fixes:
 
- * [#257] Fix invalid classifiers in pom generationx (Indrajit)
+ * [#257] Fix invalid classifiers in pom generation (Indrajit)
  * [#255] Fix scripted plugin descriptor (Artyom)
  * Fix forking git on windows (Stefan, Josh)
  * [#261] Fix whitespace handling for semicolon-separated commands

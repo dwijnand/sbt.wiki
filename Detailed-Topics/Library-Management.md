@@ -102,7 +102,7 @@ Ivy can select the latest revision of a module according to constraints you spec
 
 ### Resolvers
  
-sbt uses the standard Maven2 repository and the Scala Tools Releases (<http://scala-tools.org/repo-releases>) repositories by default.
+sbt uses the standard Maven2 repository by default.
 
 Declare additional repositories with the form:
 
@@ -118,13 +118,7 @@ libraryDependencies ++= Seq(
 	"org.specs" % "specs" % "1.6.1"
 )
 
-resolvers += "Scala-Tools Maven2 Snapshots Repository" at "http://scala-tools.org/repo-snapshots"
-```
-
-The scala-tools.org snapshots repository can be referenced a bit more conveniently:
-
-```scala
-resolvers += ScalaToolsSnapshots
+resolvers += "Sonatype OSS Snapshots" at "https://oss.sonatype.org/content/repositories/snapshots"
 ```
 
 sbt can search your local Maven repository if you add it as a repository:
@@ -137,19 +131,19 @@ See [[Resolvers]] for details on defining other types of repositories.
 
 ### Override default resolvers
 
-`resolvers` configures additional, inline user resolvers.  By default, `sbt` combines these resolvers with default repositories (Maven Central, Scala Tools, and the local Ivy repository) to form `external-resolvers`.  To have more control over repositories, set `external-resolvers` directly.  To only specify repositories in addition to the usual defaults, configure `resolvers`.
+`resolvers` configures additional, inline user resolvers.  By default, `sbt` combines these resolvers with default repositories (Maven Central and the local Ivy repository) to form `external-resolvers`.  To have more control over repositories, set `external-resolvers` directly.  To only specify repositories in addition to the usual defaults, configure `resolvers`.
 
-For example, to use the Scala Tools snapshots repository in addition to the default repositories,
+For example, to use the Sonatype OSS Snapshots repository in addition to the default repositories,
 
 ```scala
-resolvers += ScalaToolsSnapshots
+resolvers += "Sonatype OSS Snapshots" at "https://oss.sonatype.org/content/repositories/snapshots"
 ```
 
-To use the local and Maven Central repositories, but not the Scala Tools releases repository:
+To use the local repository, but not the Maven Central repository:
 
 ```scala
 externalResolvers <<= resolvers map { rs =>
-  Resolver.withDefaultResolvers(rs, mavenCentral = true, scalaTools = false)
+  Resolver.withDefaultResolvers(rs, mavenCentral = false)
 }
 ```
 

@@ -160,10 +160,8 @@ according to constraints you specify.  Instead of a fixed revision like
 ### Resolvers
 
 Not all packages live on the same server; sbt uses the standard Maven2
-repository and the Scala Tools Releases
-(<http://scala-tools.org/repo-releases>) repositories by default. If your
-dependency isn't on one of the default repositories, you'll have to add a
-_resolver_ to help Ivy find it.
+repository by default. If your dependency isn't on one of the default
+repositories, you'll have to add a _resolver_ to help Ivy find it.
 
 To add an additional repository, use
 
@@ -174,7 +172,7 @@ resolvers += name at location
 For example:
 
 ```scala
-resolvers += "Scala-Tools Maven2 Snapshots Repository" at "http://scala-tools.org/repo-snapshots"
+resolvers += "Sonatype OSS Snapshots" at "https://oss.sonatype.org/content/repositories/snapshots"
 ```
 
 The `resolvers` key is defined in [Keys] like this:

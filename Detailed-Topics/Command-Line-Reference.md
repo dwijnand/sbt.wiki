@@ -167,7 +167,7 @@ System properties can be provided either as JVM options, or as SBT arguments, in
     <tr>
       <td>`sbt.version`</td>
       <td>Version</td>
-      <td>0.11.2</td>
+      <td>0.11.3</td>
       <td>sbt version to use, usually taken from project/build.properties</td>
     </tr>
     <tr>

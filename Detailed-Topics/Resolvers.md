@@ -20,7 +20,7 @@
 Resolvers for Maven2 repositories are added as follows:
 
 ```scala
-resolvers += "Scala-Tools Maven2 Snapshots Repository" at "http://scala-tools.org/repo-snapshots"
+resolvers += "Sonatype OSS Snapshots" at "https://oss.sonatype.org/content/repositories/snapshots"
 ```
 This is the most common kind of user-defined resolvers. The rest of this page describes how to define other types of repositories. 
 
@@ -30,10 +30,6 @@ A few predefined repositories are available and are listed below
 
 * `DefaultMavenRepository`
  This is the main Maven repository at [[http://repo1.maven.org/maven2/]] and is included by default
-* `ScalaToolsReleases`
- This is the releases repository at [[http://scala-tools.org/repo-releases/]] and is included by default
-* `ScalaToolsSnapshots`
- This is the snapshots repository at [[http://scala-tools.org/repo-snapshots/]]
 * `JavaNet1Repository`
  This is the Maven 1 repository at [[http://download.java.net/maven/1/]]
 
