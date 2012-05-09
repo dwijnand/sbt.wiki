@@ -19,21 +19,27 @@ To create an sbt project, you'll need to take these steps:
 
 You need two files; [sbt-launch.jar] and a script to run it.
 
-## Unix
+*Note: Relevant information is moving to the [download page](http://www.scala-sbt.org/download.html)*
 
-Download [sbt-launch.jar] and place it in `~/bin`.
+## Yum
 
-Create a script to run the jar, by placing this in a file called `sbt` in your `~/bin` directory:
-
+The sbt package is available from the [Typesafe Yum Repository](http://rpm.typesafe.com). Please install [this rpm](http://rpm.typesafe.com/typesafe-repo-2.0.0-1.noarch.rpm) to add the typesafe yum repository to your list of approved sources. Then run:
 ```text
-java -Xms512M -Xmx1536M -Xss1M -XX:+CMSClassUnloadingEnabled -XX:MaxPermSize=384M -jar `dirname $0`/sbt-launch.jar "$@"
+yum install sbt
 ```
+to grab the latest release of sbt.
 
-Make the script executable:
+*Note: please make sure to report any issues you may find [here](https://github.com/sbt/sbt-launcher-package/issues).
 
+## Apt
+
+The sbt package is available from the [Typesafe Debian Repository](http://apt.typesafe.com). Please install [this deb](http://apt.typesafe.com/repo-deb-build-0002.deb) to add the typesafe debian repository to your list of approved sources. Then run:
 ```text
-$ chmod u+x ~/bin/sbt
+apt-get install sbt
 ```
+to grab the latest release of sbt.
+
+*Note: please make sure to report any issues you may find [here](https://github.com/sbt/sbt-launcher-package/issues).
 
 ## Mac
 
@@ -51,6 +57,10 @@ There is no need to download the sbt-launch.jar separately with either approach.
 
 ## Windows
 
+You can download the [msi](http://scalasbt.artifactoryonline.com/scalasbt/sbt-native-packages/org/scala-sbt/sbt-launcher/0.11.3/sbt.msi) 
+
+*or*
+
 Create a batch file `sbt.bat`:
 
 ```text
@@ -59,6 +69,22 @@ java -Xmx512M -jar "%SCRIPT_DIR%sbt-launch.jar" %*
 ```
 
 and put [sbt-launch.jar] in the same directory as the batch file.  Put `sbt.bat` on your path so that you can launch `sbt` in any directory by typing `sbt` at the command prompt.
+
+## Unix
+
+Download [sbt-launch.jar] and place it in `~/bin`.
+
+Create a script to run the jar, by placing this in a file called `sbt` in your `~/bin` directory:
+
+```text
+java -Xms512M -Xmx1536M -Xss1M -XX:+CMSClassUnloadingEnabled -XX:MaxPermSize=384M -jar `dirname $0`/sbt-launch.jar "$@"
+```
+
+Make the script executable:
+
+```text
+$ chmod u+x ~/bin/sbt
+```
 
 ## Tips and Notes
 
