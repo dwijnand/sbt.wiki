@@ -14,11 +14,13 @@ With other build management tools (especially for Java, like ant), when a develo
 
 By organizing your source code appropriately, you can minimize the amount of code affected by a change. SBT cannot determine precisely which dependencies have to be recompiled; the goal is to compute a conservative approximation, so that whenever a file must be recompiled, it will, even though we might recompile extra files.
 
-The basic idea is that for each class, SBT tracks classes which depend on it directly; if the **interface** of a class changes, all dependencies are recompiled. In particular, this currently includes all transitive dependencies, that is, also dependencies of dependencies, dependencies of these and so on to arbitrary depth. This applies not only to classes but also to objects and traits.
+## SBT heuristics
+SBT tracks dependencies at the granularity of classes. For each class, SBT tracks classes which depend on it directly; if the **interface** of a class changes, all dependencies are recompiled. In particular, this currently includes all transitive dependencies, that is, also dependencies of dependencies, dependencies of these and so on to arbitrary depth. This applies not only to classes but also to objects and traits.
 
 Different sources are moreover recompiled together; hence a compile error in one source implies that no bytecode is generated for any of those. When a lot of files need to be recompiled and the compile fix is not clear, it might be best to comment out the offending location (if possible) to allow other sources to be compiled, and then try to figure out how to fix the offending location&mdash;this way, trying out possible solutions to the compile error will take less time, say 5 seconds instead of 2 minutes.
 
-The heuristics used by SBT imply the following user-visible consequences.
+## How to take advantage of SBT heuristics
+The heuristics used by SBT imply the following consequences, which are user-visible they determine whether a change to a class affects
 
 XXX Please note that this part of the documentation is a first draft; part of the strategy might be unsound, part of it might be not yet implemented.
 
