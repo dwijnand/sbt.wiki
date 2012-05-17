@@ -28,7 +28,7 @@ XXX Please note that this part of the documentation is a first draft; part of th
 2. Modifying the interface of a non-private method requires recompiling all clients, even if the method is not used.
 3. Modifying one class does not require recompiling dependencies of other classes defined in the same file (XXX does it not?).
 4. Adding a method which did not exist requires recompiling all clients, counterintuitively, due to complex scenarios with implicit conversions. Hence in some cases you might want to start implementing a new method in a separate, new class, complete the implementation, and then cut-n-paste the complete implementation back into the original source.
-5. Changing the implementation of a method should _not_ affect its clients, unless the return type is inferred, and the new implementation leads to a slightly different type being inferred. Hence, annotating the return type of a non-private method explicitly, if it is more general than the type actually returned, can reduce the code to be recompiled when the implementation of such a method changes.
+5. Changing the implementation of a method should _not_ affect its clients, unless the return type is inferred, and the new implementation leads to a slightly different type being inferred. Hence, annotating the return type of a non-private method explicitly, if it is more general than the type actually returned, can reduce the code to be recompiled when the implementation of such a method changes. (Explicitly annotating return types of a public API is a good practice in general.)
 
 All the above discussion about methods also applies to fields and members in general; similarly, references to classes also extend to objects and traits.
 
