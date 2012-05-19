@@ -189,3 +189,4 @@ libraryDependencies +=
     ExclusionRule(organization = "com.sun.jmx"),
     ExclusionRule(organization = "javax.jms")
   )
+```
