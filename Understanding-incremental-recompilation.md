@@ -46,8 +46,52 @@ XXX Please note that this part of the documentation is a first draft; part of th
 All the above discussion about methods also applies to fields and members in general; similarly, references to classes also extend to objects and traits.
 
 ### Why changing the implementation of a method might affect clients, and why type annotations help ###
-Changing the return type of a method might be source-compatible, for instance if the new type is more specific, or if it is less specific, but still more specific than the type required by clients (note however that making the type more specific might still invalidate clients in non-trivial scenarios involving for instance type inference or implicit conversions&mdash;for a more specific type, too many implicit conversions might be available, leading to ambiguity); however, the bytecode for a method call includes the return type of the invoked method, hence the code needs to be recompiled.
-Suppose for instance that the implementation of method `A.openFiles` returns `List[java.io.FileWriter]`; suppose however that intended stable interface, however, is probably that `A.openFiles` returns `Seq[java.io.Writer]`. You can have the choice to make that explicit through a return type annotation - it might be a good idea, simply to hide from clients of `A.openFiles` some implementation details&mdash;that is, the specific implementation chosen for `Seq` and `java.io.Writer`. Suppose now that you indeed later modify these implementation details&mdash;by changing return type to `Vector[java.io.BufferedWriter]`. If the return type of `A.openFiles` was not annotated explicitly, this change modifies the binary interface and requires clients to be recompiled.
+This section explains why relying on type inference for return types of public methods is not always appropriate. However this is an important design issue, so we cannot give fixed rules. Moreover, this change is often invasive, and reducing compilation times is not often a good enough motivation. That is why we discuss also some of the implications from the point of view of binary compatibility and software engineering.
+
+Consider the following source file `A.scala`:
+```scala
+import java.io._
+object A {
+  def openFiles(list: List[File]) = list.map(name => new FileWriter(name))
+}
+```
+Let us now consider the public interface of trait `A`. Note that the return type of method `openFiles` is not specified explicitly, but computed by type inference to be `List[FileWriter]`.
+Suppose that after writing this source code, we introduce client code and then modify `A.scala` as follows:
+```scala
+import java.io._
+object A {
+  def openFiles(list: List[File]) = Vector(list.map(name => new BufferedWriter(new FileWriter(name))): _*)
+}
+```
+Type inference will now compute as result type `Vector[BufferedWriter]`; in other words, changing the implementation lead to a change of the public interface, with two undesirable consequences:
+
+1. Concerning our topic, client code needs to be recompiled, since changing the return type of a method, in the JVM, is a binary-incompatible interface change.
+2. If our component is a released library, using our new version requires recompiling all client code, changing the version number, and so on. Often not good, if you distribute a library where binary compatibility becomes an issue.
+3. More in general, client code might now even be invalid. The following code will for instance become invalid after the change:
+
+```scala
+val res: List[FileWriter] = A.openFiles(List(new File("foo.input")))
+```
+
+Also the following code will break:
+```scala
+val a: Seq[Writer] = new BufferedWriter(new FileWriter("bar.input")) :: A.openFiles(List(new File("foo.input")))
+```
+
+How can we avoid these problems?
+
+Of course, we cannot solve them in general: if we want to alter the interface of a module, breakage might result. However, often we can remove _implementation details_ from the interface of a module. In the example above, for instance, it might well be that the intended return type is more general - namely `Seq[Writer]`. It might also not be the case - this is a design choice to be decided on a case-by-case basis. In this example I will assume however that the designer chooses `Seq[Writer]`, since it is a reasonable choice both in the above simplified example and in a real-world extension of the above code.
+
+The client snippets above will now become
+```scala
+val res: Seq[Writer] = A.openFiles(List(new File("foo.input")))
+
+val a: Seq[Writer] = new BufferedWriter(new FileWriter("bar.input")) +: A.openFiles(List(new File("foo.input")))
+```
+
+XXX the rest of the section must be reintegrated or dropped:
+In general, changing the return type of a method might be source-compatible, for instance if the new type is more specific, or if it is less specific, but still more specific than the type required by clients (note however that making the type more specific might still invalidate clients in non-trivial scenarios involving for instance type inference or implicit conversions&mdash;for a more specific type, too many implicit conversions might be available, leading to ambiguity); however, the bytecode for a method call includes the return type of the invoked method, hence the client code needs to be recompiled.
+
 Hence, adding explicit return types on classes with many dependencies might reduce the occasions where client code needs to be recompiled. Moreover, this is in general a good development practice when interface between different modules become important&mdash;specifying such interface documents the intended behavior and helps ensuring binary compatibility, which is especially important when the exposed interface is used by other software component.
 
 ### Why adding a member requires recompiling existing clients
