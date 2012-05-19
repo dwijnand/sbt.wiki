@@ -15,18 +15,29 @@ With other build management tools (especially for Java, like ant), when a develo
 By organizing your source code appropriately, you can minimize the amount of code affected by a change. SBT cannot determine precisely which dependencies have to be recompiled; the goal is to compute a conservative approximation, so that whenever a file must be recompiled, it will, even though we might recompile extra files.
 
 ## SBT heuristics
-SBT tracks dependencies at the granularity of classes. For each class, SBT tracks classes which depend on it directly; if the **interface** of a class changes, all dependencies are recompiled. In particular, this currently includes all transitive dependencies, that is, also dependencies of dependencies, dependencies of these and so on to arbitrary depth. This applies not only to classes but also to objects and traits.
+SBT tracks source dependencies at the granularity of source files. For each source file, SBT tracks files which depend on it directly; if the **interface** of classes, objects or traits in a file changes, all files dependent on that source must be recompiled. In particular, this currently includes all transitive dependencies, that is, also dependencies of dependencies, dependencies of these and so on to arbitrary depth. This applies not only to classes but also to objects and traits.
+
+SBT does instead not track dependencies at the granularity of classes.
 
 Different sources are moreover recompiled together; hence a compile error in one source implies that no bytecode is generated for any of those. When a lot of files need to be recompiled and the compile fix is not clear, it might be best to comment out the offending location (if possible) to allow other sources to be compiled, and then try to figure out how to fix the offending location&mdash;this way, trying out possible solutions to the compile error will take less time, say 5 seconds instead of 2 minutes.
 
+## What is included in the interface of a Scala class
+It is surprisingly hard to understand which changes to a class require recompiling its clients. The rules valid for Java are much simpler (even if they include some subtle points as well).
+A few surprising points, just to illustrate the ideas:
+
+1. Since Scala supports named arguments in method invocations, the name of method arguments are part of its interface.
+2. Adding a method to a trait requires recompiling all implementing classes.
+2. Calls to `super.methodName` in traits are resolved to calls to an abstract method called `fullyQualifiedTraitName$$super$methodName`; such methods only exist if they are used. Hence, adding the first call to `super.methodName` for a specific `methodName` changes the interface. At present, this is not yet handled&mdash;see [issue #466](https://github.com/harrah/xsbt/issues/466).
+3. `sealed` hierarchies of case classes allow to check exhaustiveness of pattern matching. Hence pattern matches using case classes must depend on the complete list of 
+
 ## How to take advantage of SBT heuristics
-The heuristics used by SBT imply the following consequences, which are user-visible they determine whether a change to a class affects
+The heuristics used by SBT imply the following user-visible consequences, which determine whether a change to a class affects other classes.
 
 XXX Please note that this part of the documentation is a first draft; part of the strategy might be unsound, part of it might be not yet implemented.
 
 1. Adding, removing, modifying `private` methods does not require recompilation of client classes. Therefore, suppose you add a method to a class with a lot of dependencies, and that this method is only used in the declaring class; marking it `private` will prevent recompilation of clients. However, this only applies to methods which are not accessible to other classes, hence methods marked with `private` or `private[this]`; methods which are private to a package, marked with `private[name]`, are part of the API. 
 2. Modifying the interface of a non-private method requires recompiling all clients, even if the method is not used.
-3. Modifying one class does not require recompiling dependencies of other classes defined in the same file (XXX does it not?).
+3. Modifying one class does require recompiling dependencies of other classes defined in the same file (unlike said in a previous version of this guide). Hence separating different classes in different source files might reduce recompilations.
 4. Adding a method which did not exist requires recompiling all clients, counterintuitively, due to complex scenarios with implicit conversions. Hence in some cases you might want to start implementing a new method in a separate, new class, complete the implementation, and then cut-n-paste the complete implementation back into the original source.
 5. Changing the implementation of a method should _not_ affect its clients, unless the return type is inferred, and the new implementation leads to a slightly different type being inferred. Hence, annotating the return type of a non-private method explicitly, if it is more general than the type actually returned, can reduce the code to be recompiled when the implementation of such a method changes. (Explicitly annotating return types of a public API is a good practice in general.)
 
