@@ -40,9 +40,9 @@ Note that in an incremental compilation setting, it is not practical to ensure c
 By default, sbt includes `src/main/scala` and `src/main/java` in its list of unmanaged source directories.  For Java-only projects, the unnecessary Scala directories can be ignored by modifying `unmanagedSourceDirectories`:
 
 ```scala
-// Include only src/main/java in Java compile configuration
+// Include only src/main/java in the compile configuration
 unmanagedSourceDirectories in Compile <<= Seq(javaSource in Compile).join
 
-// Include only src/test/java in Java compile configuration
+// Include only src/test/java in the test configuration
 unmanagedSourceDirectories in Test    <<= Seq(javaSource in Test).join
 ```
