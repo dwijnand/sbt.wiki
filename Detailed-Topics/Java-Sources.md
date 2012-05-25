@@ -36,3 +36,13 @@ compileOrder in Test := CompileOrder.Mixed
 ```
 
 Note that in an incremental compilation setting, it is not practical to ensure complete isolation between Java sources and Scala sources because they share the same output directory.  So, previously compiled classes not involved in the current recompilation may be picked up.  A clean compile will always provide full checking, however.
+
+By default, sbt includes `src/main/scala` and `src/main/java` in its list of unmanaged source directories.  For Java-only projects, the unnecessary Scala directories can be ignored by modifying `unmanagedSourceDirectories`:
+
+```scala
+// Include only src/main/java in Java compile configuration
+unmanagedSourceDirectories in Compile <<= Seq(javaSource in Compile).join
+
+// Include only src/test/java in Java compile configuration
+unmanagedSourceDirectories in Test    <<= Seq(javaSource in Test).join
+```
