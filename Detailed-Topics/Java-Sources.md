@@ -44,5 +44,5 @@ By default, sbt includes `src/main/scala` and `src/main/java` in its list of unm
 unmanagedSourceDirectories in Compile <<= Seq(javaSource in Compile).join
 
 // Include only src/test/java in the test configuration
-unmanagedSourceDirectories in Test    <<= Seq(javaSource in Test).join
+unmanagedSourceDirectories in Test <<= Seq(javaSource in Test).join
 ```
