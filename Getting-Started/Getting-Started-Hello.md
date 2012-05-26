@@ -71,6 +71,8 @@ In this file, write:
 sbt.version=0.11.3
 ```
 
+Unlike normal properties files, the `project/build.properties` file cannot have spaces around the `=` symbol.
+
 From 0.10 onwards, sbt is 99% source compatible from release to release. Still,
 setting the sbt version in `project/build.properties` avoids any potential
 confusion.
