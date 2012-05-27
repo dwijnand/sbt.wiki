@@ -19,7 +19,7 @@ Now from inside the `hello` directory, start sbt and type `run` at the sbt inter
 ```text
   $ mkdir hello
   $ cd hello
-  $ echo 'object Hi { def main(args: Array[String]) = println("Hi!") }' > src/main/scala/hw.scala
+  $ echo 'object Hi { def main(args: Array[String]) = println("Hi!") }' > hw.scala
   $ sbt
   ...
   > run
