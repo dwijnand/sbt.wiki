@@ -39,7 +39,7 @@ apt-get install sbt
 ```
 to grab the latest release of sbt.
 
-If sbt cannot be found, dont forget to update your list of repositories
+If sbt cannot be found, dont forget to update your list of repositories. This can be accomplished by running:
 ```text
 apt-get update
 ```
