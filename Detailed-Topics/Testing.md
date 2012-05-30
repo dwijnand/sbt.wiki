@@ -296,11 +296,10 @@ In this approach, the sources are compiled together using the same classpath and
 However, different tests are run depending on the configuration.
 
 ```scala
-  import sbt._
-  import Keys._
+import sbt._
+import Keys._
 
-object B extends Build
-{
+object B extends Build {
   lazy val root =
     Project("root", file("."))
       .configs( FunTest )
