@@ -39,6 +39,11 @@ apt-get install sbt
 ```
 to grab the latest release of sbt.
 
+If sbt cannot be found, dont forget to update your list of repositories
+```text
+apt-get update
+```
+
 *Note: please make sure to report any issues you may find [here](https://github.com/sbt/sbt-launcher-package/issues).
 
 ## Mac
