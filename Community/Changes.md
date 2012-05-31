@@ -11,7 +11,7 @@ Other fixes:
 
  * Compiler interface works with 2.10
  * `maxErrors` setting is no longer ignored
- * Correct test count [#372] (Eugene)
+ * Correct test count [#372] \(Eugene)
  * Fix file descriptor leak in process library (Daniel)
  * Buffer url input stream returned by Using [#437]
  * Jsch version bumped to 0.1.46 [#403]
