@@ -3,9 +3,9 @@
 [Ivy revisions]: http://ant.apache.org/ivy/history/2.2.0/ivyfile/dependency.html#revision
 [Extra attributes]: http://ant.apache.org/ivy/history/2.2.0/concept.html#extra
 [through Ivy]: http://ant.apache.org/ivy/history/latest-milestone/concept.html#checksum
-[ScalaCheck]: http://code.google.com/p/scalacheck/
+[ScalaCheck]: https://github.com/rickynils/scalacheck
 [specs]: http://code.google.com/p/specs/
-[ScalaTest]: http://www.artima.com/scalatest/
+[ScalaTest]: http://www.scalatest.org/
 
 # Library Dependencies
 
