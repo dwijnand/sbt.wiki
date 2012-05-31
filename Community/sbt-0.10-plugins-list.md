@@ -39,7 +39,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 ### Frontend development plugins
 
 * coffeescripted-sbt: https://github.com/softprops/coffeescripted-sbt
-* less-sbt: https://github.com/softprops/less-sbt
+* less-sbt (for less-1.3.0): https://github.com/softprops/less-sbt
 * sbt-less-plugin (it uses less-1.3.0): https://github.com/btd/sbt-less-plugin 
 * sbt-emberjs: https://github.com/stefri/sbt-emberjs
 * sbt-closure: https://github.com/eltimn/sbt-closure
