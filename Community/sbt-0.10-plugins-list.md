@@ -56,6 +56,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 * sbt-ghpages-plugin (publishes generated site and api): https://github.com/jsuereth/xsbt-ghpages-plugin
 * sbt-gpg-plugin (PGP signing plugin, can generate keys too): https://github.com/sbt/xsbt-gpg-plugin
 * sbt-release (customizable release process): https://github.com/gseitz/sbt-release
+* sbt-unique-version (emulates unique snapshots): https://github.com/sbt/sbt-unique-version
 
 ### System plugins
 
