@@ -26,27 +26,24 @@
 
 ## Changes from 0.12.0-Beta2 to 0.12.0-RC1
 
- * Support globally overriding repositories ([#472]).  Define the repositories to use by putting a `[repositories]` section (see the [Launcher] page) in `~/.sbt/repositories` and pass `-Dsbt.override.build.repos=true` to sbt.  Only the repositories in that file will be used by the launcher for retrieving sbt and Scala and by sbt when retrieving project dependencies.  (@jsuereth)
+ * Support globally overriding repositories ([#472]).  Define the repositories to use by putting a standalone `[repositories]` section (see the [Launcher] page) in `~/.sbt/repositories` and pass `-Dsbt.override.build.repos=true` to sbt.  Only the repositories in that file will be used by the launcher for retrieving sbt and Scala and by sbt when retrieving project dependencies.  (@jsuereth)
 
-* The launcher can launch all released sbt versions back to 0.7.0.
+ * The launcher can launch all released sbt versions back to 0.7.0.
 
-* A more refined hint to run 'last' is given when a stack trace is suppressed.
+ * A more refined hint to run 'last' is given when a stack trace is suppressed.
 
-* Use java 7 Redirect.INHERIT to inherit input stream of subprocess ([#462],[#327]).  This should fix issues when forking interactive programs. (@vigdorchik)
+ * Use java 7 Redirect.INHERIT to inherit input stream of subprocess ([#462],[#327]).  This should fix issues when forking interactive programs. (@vigdorchik)
 
-* Delete a symlink and not its contents when recursively deleting a directory.
+ * Delete a symlink and not its contents when recursively deleting a directory.
 
-* The [Howto pages](http://www.scala-sbt.org/howto.html) on the [new site](http://www.scala-sbt.org) are at least readable now.  There is more content to write and more formatting improvements are needed, so [pull requests are welcome](https://github.com/sbt/sbt.github.com).
+ * The [Howto pages](http://www.scala-sbt.org/howto.html) on the [new site](http://www.scala-sbt.org) are at least readable now.  There is more content to write and more formatting improvements are needed, so [pull requests are welcome](https://github.com/sbt/sbt.github.com).
 
-* Use the binary version for cross-versioning even for snapshots and milestones.
+ * Use the binary version for cross-versioning even for snapshots and milestones.
 Rely instead on users not publishing the same stable version against both stable Scala or sbt releases and snapshots/milestones.
 
-* API for embedding incremental compilation.  Subject to change, but already being used in [a branch of the scala-maven-plugin](https://github.com/davidB/scala-maven-plugin/tree/feature/sbt-inc).
+ * API for embedding incremental compilation.  This interface is subject to change, but already being used in [a branch of the scala-maven-plugin](https://github.com/davidB/scala-maven-plugin/tree/feature/sbt-inc).
 
-* Experimental support for keeping the Scala compiler resident.
-Enable using -Dsbt.resident.limit=n, where n is an integer indicating the maximum number of compilers to keep around.
-There are no known issues compared with non-resident mode at this time, so please try it out and report issues using this.
-Reproducible demonstrations of problems are the most useful.
+ * Experimental support for keeping the Scala compiler resident.  Enable by passing `-Dsbt.resident.limit=n` to sbt, where `n` is an integer indicating the maximum number of compilers to keep around.
 
 ## Changes from 0.12.0-M2 to 0.12.0-Beta2
 
