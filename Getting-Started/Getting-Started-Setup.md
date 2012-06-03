@@ -46,6 +46,17 @@ apt-get update
 
 *Note: please make sure to report any issues you may find [here](https://github.com/sbt/sbt-launcher-package/issues).
 
+## Gentoo
+
+In official tree there is no ebuild for sbt. But there are ebuilds to merge sbt from binaries: https://github.com/whiter4bbit/overlays/tree/master/dev-java/sbt-bin. To merge sbt from this ebuilds you can do next:
+
+```text
+mkdir -p /usr/local/portage && cd /usr/local/portage
+git clone git://github.com/whiter4bbit/overlays.git
+echo "PORTDIR_OVERLAY=$PORTDIR_OVERLAY /usr/local/portage/overlay" >> /etc/make.conf
+emerge sbt-bin
+```
+
 ## Mac
 
 Use either [MacPorts](http://macports.org/):
