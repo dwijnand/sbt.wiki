@@ -97,6 +97,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 * sbt-editsource (A poor man's *sed*(1), for SBT): http://software.clapper.org/sbt-editsource/
 * sbt-dirty-money (Cleans Ivy2 cache): https://github.com/sbt/sbt-dirty-money
 * sbt-dependency-graph (Creates a graphml file of the dependency tree): https://github.com/jrudolph/sbt-dependency-graph
+* sbt-cross-building (Simplifies building your plugins for multiple versions of sbt): https://github.com/jrudolph/sbt-cross-building
 * sbt-inspectr (Displays settings dependency tree): https://github.com/eed3si9n/sbt-inspectr
 * sbt-revolver (Triggered restart, hot reloading): https://github.com/spray/sbt-revolver
 * sbt-scalaedit (Open and upgrade ScalaEdit (text editor)): https://github.com/kjellwinblad/sbt-scalaedit-plugin
