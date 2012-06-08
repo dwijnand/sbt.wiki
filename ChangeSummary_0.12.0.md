@@ -63,8 +63,8 @@ Rely instead on users not publishing the same stable version against both stable
 
  * `test-quick` ([#393]) runs the tests specified as arguments (or all tests if no arguments are given) that:
   1. have not been run yet OR
-  2. failed the last time they were run
-  3. had any transitive dependencies recompiled since the last successful run OR
+  2. failed the last time they were run OR
+  3. had any transitive dependencies recompiled since the last successful run
  * Argument quoting ([#396])
   * `> command "arg with spaces,\n escapes interpreted"`
   * `> command """arg with spaces,\n escapes not interpreted"""` 
