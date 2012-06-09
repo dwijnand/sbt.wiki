@@ -88,7 +88,7 @@ You instead want to declare that binary plugin dependency with:
 
 ```scala
 libraryDependencies +=
-  Defaults.sbtPluginExtra("a" % "b" % "1.0, "0.12.0-M2", "2.9.1")
+  Defaults.sbtPluginExtra("a" % "b" % "1.0", "0.12.0-M2", "2.9.1")
 ```
 
 This will only be an issue with binary plugin dependencies published for milestone releases of sbt going forward.
