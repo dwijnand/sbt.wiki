@@ -82,7 +82,7 @@ resolvers += Resolver.url("my-test-repo", url("http://example.org/repo-releases/
 
 To specify an Ivy repository, use:
 
-```
+```scala
 resolvers += Resolver.url("my-test-repo", url)(Resolver.ivyStylePatterns)
 ```
 
