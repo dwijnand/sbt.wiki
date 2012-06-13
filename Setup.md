@@ -1,2 +1,0 @@
-cd dispatch-twine
-sbt
