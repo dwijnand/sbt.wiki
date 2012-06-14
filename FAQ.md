@@ -184,6 +184,12 @@ or ansi codes are supported but you want to disable colored output.  To complete
 sbt -Dsbt.log.noformat=true
 ```
 
+
+### How can I start a Scala interpreter (REPL) with sbt project configuration (dependencies, etc.)?
+
+You may run `sbt console`.
+
+
 ## Build definitions
 
 ### What are the `:=`, `~=`, `<<=`, `+=`, `++=`, `<+=`, and `<++=` methods?
