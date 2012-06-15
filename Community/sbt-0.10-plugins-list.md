@@ -35,6 +35,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 * sbt-assembly: https://github.com/sbt/sbt-assembly
 * xsbt-proguard-plugin: https://github.com/siasia/xsbt-proguard-plugin
 * sbt-deploy: https://github.com/reaktor/sbt-deploy
+* sbt-appbundle (os x standalone): https://github.com/sbt/sbt-appbundle
 
 ### Frontend development plugins
 
