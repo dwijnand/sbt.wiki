@@ -8,7 +8,7 @@ The `publish-local`  action is used to publish your project to a local Ivy repos
 
 ## Define the repository
 
-To specify the repository, assign a repository to `publish-to` and optionally set the publishing style.  For example, to upload to Nexus:
+To specify the repository, assign a repository to `publishTo` and optionally set the publishing style.  For example, to upload to Nexus:
 
 ```scala
 publishTo := Some("Sonatype Snapshots Nexus" at "https://oss.sonatype.org/content/repositories/snapshots")
