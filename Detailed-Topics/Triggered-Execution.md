@@ -29,3 +29,13 @@ The following will poll for changes to your source code (main or test) and run `
 ```scala
 > ~ test-only example.TestA
 ```
+
+# Running Multiple Commands
+
+Occasionally, you may need to trigger the execution of multiple commands. You can use semicolons to separate the commands to be triggered.
+
+The following will poll for source changes and run `clean` and `test`.
+
+```scala
+> ~; clean; test
+```
