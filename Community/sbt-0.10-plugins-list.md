@@ -85,7 +85,9 @@ The purpose of this page is to aid developers in finding plugins that work with 
 * sbtend (Generate Java source code from [xtend](http://www.eclipse.org/xtend/) ): https://github.com/xuwei-k/sbtend
 
 ### Database plugins
+
 * sbt-liquibase (Liquibase RDBMS database migrations): https://github.com/bigtoast/sbt-liquibase
+* sbt-dbdeploy (dbdeploy, a database change management tool): https://github.com/mr-ken/sbt-dbdeploy
 
 ### Documentation plugins
 
