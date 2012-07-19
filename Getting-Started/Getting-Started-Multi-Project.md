@@ -167,6 +167,16 @@ At the sbt interactive prompt, type `projects` to list your projects and
 like `compile`, it runs on the current project. So you don't necessarily
 have to compile the root project, you could compile only a subproject.
 
+## Sharing settings
+
+Even when using different `build.sbt` files, it's easy to share settings across all projects from the main build. For instance, when a main project depends on a subproject, these two projects must typically be compiled with the same Scala version. To set it only once, it is enough to write, in the main `build.sbt` file, the following line:
+
+```scala
+scalaVersion in ThisBuild := "2.10.0"
+```
+
+replacing `2.10.0` with the desired Scala version. This setting will propagate across all subprojects. For more information on the `ThisBuild` scope, go back to the [[page on scopes|Getting Started Scopes]].
+
 ## Next
 
 Move on to create [[custom settings|Getting Started Custom Settings]].
