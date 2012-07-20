@@ -41,7 +41,17 @@ expression in a [[build.sbt|Getting Started Basic Def]].
 
 # Defining a New Task
 
-## Hello World example
+## Hello World example (sbt)
+
+build.sbt
+
+```scala
+
+TaskKey[Unit]("hello") := println("hello world!")
+
+```
+
+## Hello World example (scala)
 
 project/Build.scala
 
