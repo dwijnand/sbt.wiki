@@ -45,6 +45,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 * sbt-emberjs: https://github.com/stefri/sbt-emberjs
 * sbt-closure: https://github.com/eltimn/sbt-closure
 * sbt-yui-compressor: https://github.com/indrajitr/sbt-yui-compressor
+* sbt-requirejs: https://github.com/scalatra/sbt-requirejs
 
 ### LWJGL (Light Weight Java Game Library) Plugin
 
