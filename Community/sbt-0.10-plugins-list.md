@@ -107,6 +107,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 * sbt-revolver (Triggered restart, hot reloading): https://github.com/spray/sbt-revolver
 * sbt-scalaedit (Open and upgrade ScalaEdit (text editor)): https://github.com/kjellwinblad/sbt-scalaedit-plugin
 * sbt-man (Looks up scaladoc): https://github.com/sbt/sbt-man
+* sbt-taglist (Looks for TODO-tags in the sources): https://github.com/johanandren/sbt-taglist
 
 ### Code coverage plugins
 
