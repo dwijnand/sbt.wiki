@@ -12,7 +12,7 @@ To run an external command, follow it with an exclamation mark `!`:
 "find project -name *.jar" !
 ```
 
-An implicit converts the `String` to `sbt.ProcessBuilder`, which defines the `!` method.  This method runs the constructed command, waits until the command completes, and returns the exit code.  Alternatively, the `run` method defined on `ProcessBuilder` runs the command and returns an instance of `sbt.Process`, which can be used to `destroy` the process before it completes.  With no arguments, the `!` method sends output to standard output and and standard error.  You can pass a `Logger` to the `!` method to send output to the `Logger`:
+An implicit converts the `String` to `sbt.ProcessBuilder`, which defines the `!` method.  This method runs the constructed command, waits until the command completes, and returns the exit code.  Alternatively, the `run` method defined on `ProcessBuilder` runs the command and returns an instance of `sbt.Process`, which can be used to `destroy` the process before it completes.  With no arguments, the `!` method sends output to standard output and standard error.  You can pass a `Logger` to the `!` method to send output to the `Logger`:
 
 ```scala
 "find project -name *.jar" ! log
