@@ -46,3 +46,5 @@ unmanagedSourceDirectories in Compile <<= Seq(javaSource in Compile).join
 // Include only src/test/java in the test configuration
 unmanagedSourceDirectories in Test <<= Seq(javaSource in Test).join
 ```
+
+However, there should not be any harm in leaving the Scala directories if they are empty.

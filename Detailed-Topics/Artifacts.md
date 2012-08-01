@@ -56,12 +56,12 @@ artifact in (Compile, packageBin) ~= { (art: Artifact) =>
 }
 ```
 
-The generated artifact name is determined by the `artifact-name` setting.  This setting is of type `(String, ModuleID, Artifact) => String`, where the String argument is the configuration and the String result is the name of the file to produce.  The default implementation is `Artifact.artifactName _`.  The function may be modified to produce different local names for artifacts without affecting the published name, which is determined by the `artifact` definition combined with the repository pattern.
+The generated artifact name is determined by the `artifact-name` setting.  This setting is of type `(ScalaVersion, ModuleID, Artifact) => String`. The ScalaVersion argument provides the full Scala version String and the binary compatible part of the version String.  The String result is the name of the file to produce.  The default implementation is `Artifact.artifactName _`.  The function may be modified to produce different local names for artifacts without affecting the published name, which is determined by the `artifact` definition combined with the repository pattern.
 
 For example, to produce a minimal name without a classifier or cross path:
 
 ```scala
-artifactName := { (config: String, module: ModuleID, artifact: Artifact) =>
+artifactName := { (sv: ScalaVersion, module: ModuleID, artifact: Artifact) =>
   artifact.name + "-" + module.revision + "." + artifact.extension
 }
 ```

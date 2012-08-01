@@ -9,14 +9,14 @@ The Getting Started Guide (see [[.sbt files|Getting Started Basic Def]]) describ
 A fully-qualified reference to a setting or task looks like:
 
 ```text
-{<build-uri>}<project-id>/config:key(for key2)
+{<build-uri>}<project-id>/config:inkey::key
 ```
 
 This "scoped key" reference is used by commands like `last` and `inspect` and when selecting a task to run.
-Only `key` is required by the parser; the remaining optional pieces select the scope.
+Only `key` is usually required by the parser; the remaining optional pieces select the scope.
 These optional pieces are individually referred to as scope axes.
-In the above description, `{<build-uri>}` and `<project-id>/` specify the project axis, `config:` is the configuration axis, and `(for key2)` is the task-specific axis.
-Unspecified components are taken to be the current project (project axis), the `Global` context (task axis), or auto-detected (configuration axis).
+In the above description, `{<build-uri>}` and `<project-id>/` specify the project axis, `config:` is the configuration axis, and `inkey` is the task-specific axis.
+Unspecified components are taken to be the current project (project axis) or auto-detected (configuration and task axes).
 An asterisk (`*`) is used to explicitly refer to the `Global` context, as in `*/*:key`.
 
 ## Selecting the configuration
@@ -57,18 +57,20 @@ This is done with the task axis, which selects the task to apply a setting to.
 For example, the following prints the output jar for the different package tasks.
 
 ```text
-> artifact-path(for package)
+> package::artifact-path
 [info] /home/user/sample/target/scala-2.8.1.final/demo_2.8.1-0.1.jar
 
-> artifact-path(for package-src)
+> package-src::artifact-path
 [info] /home/user/sample/target/scala-2.8.1.final/demo_2.8.1-0.1-src.jar
 
-> artifact-path(for package-doc)
+> package-doc::artifact-path
 [info] /home/user/sample/target/scala-2.8.1.final/demo_2.8.1-0.1-doc.jar
 
-> test:artifact-path(for package)
+> test:package::artifact-path
 [info] /home/user/sample/target/scala-2.8.1.final/root_2.8.1-0.1-test.jar
 ```
+
+Note that a single colon `:` follows a configuration axis and a double colon `::` follows a task axis.
 
 # Discovering Settings and Tasks
 
@@ -77,15 +79,14 @@ It can be used to determine which setting should be modified in order to affect 
 
 ## Value and Provided By
 
-The first piece of information provided by `inspect` is the value of a setting or the type of task if it is a task.
+The first piece of information provided by `inspect` is the type of a task or the value and type of a setting.
 The following section of output is labeled "Provided by".
 This shows the actual scope where the setting is defined.
 For example,
 
 ```text
 > inspect library-dependencies
-[info] Value:
-[info] 	List(org.scalaz:scalaz-core:6.0-SNAPSHOT, org.scala-tools.testing:scalacheck:1.8:test)
+[info] Setting: scala.collection.Seq[sbt.ModuleID] = List(org.scalaz:scalaz-core:6.0-SNAPSHOT, org.scala-tools.testing:scalacheck:1.8:test)
 [info] Provided by:
 [info]  {file:/home/user/sample/}root/*:library-dependencies
 ...
@@ -96,7 +97,7 @@ For a task like `update`, the output looks like:
 
 ```text
 > inspect update
-[info] Task
+[info] Task: sbt.UpdateReport
 [info] Provided by:
 [info] 	{file:/home/user/sample/}root/*:update
 ...
@@ -111,7 +112,7 @@ For example,
 > inspect compile
 ...
 [info] Related:
-[info] 	{file:/home/user/sample/}root/test:compile
+[info] 	test:compile
 ```
 
 This shows that in addition to the requested `compile:compile` task, there is also a `test:compile` task.
@@ -133,11 +134,15 @@ As an example, we'll look at `console`:
 > inspect console
 ...
 [info] Dependencies:
-[info] 	{file:/home/user/sample/}root/full-classpath
-[info] 	{file:/home/user/sample/}root/scalac-options(for console)
-[info] 	{file:/home/user/sample/}root/streams(for console)
-[info] 	{file:/home/user/sample/}root/initial-commands(for console)
-[info] 	{file:/home/user/sample/}root/compilers
+[info] 	compile:console::full-classpath
+[info] 	compile:console::scalac-options
+[info] 	compile:console::initial-commands
+[info] 	compile:console::cleanup-commands
+[info] 	compile:console::compilers
+[info] 	compile:console::task-temporary-directory
+[info] 	compile:console::scala-instance
+[info] 	compile:console::streams
+
 ...
 ```
 
@@ -156,10 +161,10 @@ import mypackage._
 ...
 ```
 
-`inspect` showed that `console` used the setting `initial-commands(for console)`.
+`inspect` showed that `console` used the setting `compile:console::initial-commands`.
 Translating the `initial-commands` string to the Scala identifier gives us `initialCommands`.
-No configuration is specified, so we know it is in the default `compile` configuration.
-`(for console)` indicates that the setting is specific to `console`.
+`compile` indicates that this is for the main sources.
+`console::` indicates that the setting is specific to `console`.
 Because of this, we can set the initial commands on the `console` task without affecting the `console-quick` task, for example.
 
 ### Actual Dependencies
@@ -174,11 +179,14 @@ Returning to the example in Requested Dependencies,
 > inspect actual console
 ...
 [info] Dependencies:
-[info] 	{file:/home/user/sample/}default/*:compilers
-[info] 	{file:/home/user/sample/}default/full-classpath
-[info] 	*/*:scalac-options
+[info] 	compile:scalac-options
+[info] 	compile:full-classpath
+[info] 	*:scala-instance
 [info] 	*/*:initial-commands
-[info] 	{file:/home/user/sample/}default/streams(for console)
+[info] 	*/*:cleanup-commands
+[info] 	*/*:task-temporary-directory
+[info] 	*:console::compilers
+[info] 	compile:console::streams
 ...
 ```
 
@@ -186,7 +194,7 @@ For `initial-commands`, we see that it comes from the global scope (`*/*:`).
 Combining this with the relevant output from `inspect console`:
 
 ```
-{file:/home/user/sample/}root/initial-commands(for console)
+compile:console::initial-commands
 ```
 
 we know that we can set `initial-commands` as generally as the global scope, as specific as the current project's `console` task scope, or anything in between.
@@ -204,11 +212,11 @@ We can see which ones use our new setting by looking at the reverse dependencies
 > inspect actual initial-commands
 ...
 [info] Reverse dependencies:
-[info] 	{file:/home/user/sample/}root/*:console-project
-[info] 	{file:/home/user/sample/}root/test:console-quick
-[info] 	{file:/home/user/sample/}root/test:console
-[info] 	{file:/home/user/sample/}root/console
-[info] 	{file:/home/user/sample/}root/console-quick
+[info] 	test:console
+[info] 	compile:console-quick
+[info] 	compile:console
+[info] 	test:console-quick
+[info] 	*:console-project
 ...
 ```
 
@@ -238,16 +246,16 @@ The Delegates section shows the order in which scopes are searched when a value 
 As an example, consider the initial commands for `console` again:
 
 ```text
-> inspect initial-commands(for console)
+> inspect console::initial-commands
 ...
 [info] Delegates:
-[info] 	{file:/home/user/sample/}root/*:initial-commands(for console)
-[info] 	{file:/home/user/sample/}root/*:initial-commands
-[info] 	{file:/home/user/sample/}/*:initial-commands(for console)
-[info] 	{file:/home/user/sample/}/*:initial-commands
-[info] 	*/*:initial-commands(for console)
+[info] 	*:console::initial-commands
+[info] 	*:initial-commands
+[info] 	{.}/*:console::initial-commands
+[info] 	{.}/*:initial-commands
+[info] 	*/*:console::initial-commands
 [info] 	*/*:initial-commands
 ...
 ```
 
-This means that if there is no value specifically for `{file:/home/user/sample/}root/*:initial-commands(for console)`, the scopes listed under Delegates will be searched in order until a value is defined.
+This means that if there is no value specifically for `*:console::initial-commands`, the scopes listed under Delegates will be searched in order until a defined value is found.

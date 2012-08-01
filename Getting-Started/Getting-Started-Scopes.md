@@ -129,13 +129,13 @@ On the command line and in interactive mode, sbt displays (and parses)
 scoped keys like this:
 
 ```text
-{<build-uri>}<project-id>/config:key(for task-key)
+{<build-uri>}<project-id>/config:intask::key
 ```
 
  - `{<build-uri>}<project-id>` identifies the project axis. The `<project-id>`
    part will be missing if the project axis has "entire build" scope.
  - `config` identifies the configuration axis.
- - `(for task-key)` identifies the task axis.
+ - `intask` identifies the task axis.
  - `key` identifies the key being scoped.
 
 `*` can appear for each axis, referring to the `Global` scope.
@@ -144,8 +144,7 @@ If you omit part of the scoped key, it will be inferred as follows:
 
  - the current project will be used if you omit the project.
  - a key-dependent configuration will be auto-detected if you omit the
-   configuration.
- - the `Global` task scope will be used if you omit the task.
+   configuration or task.
 
 For more details, see [[Inspecting Settings]].
 
@@ -154,11 +153,11 @@ For more details, see [[Inspecting Settings]].
  - `full-classpath`: just a key, so the default scopes are used: current project, a key-dependent configuration, and global task scope.
  - `test:full-classpath`: specifies the configuration, so this is `full-classpath` in the `test` configuration, with defaults for the other two scope axes.
  - `*:full-classpath`: specifies `Global` for the configuration, rather than the default configuration.
- - `full-classpath(for doc)`: specifies the `full-classpath` key scoped to the `doc` task, with the defaults for the project and configuration axes.
+ - `doc::full-classpath`: specifies the `full-classpath` key scoped to the `doc` task, with the defaults for the project and configuration axes.
  - `{file:/home/hp/checkout/hello/}default-aea33a/test:full-classpath` specifies a project, `{file:/home/hp/checkout/hello/}default-aea33a`, where the project is identified with the build `{file:/home/hp/checkout/hello/}` and then a project id inside that build `default-aea33a`. Also specifies configuration `test`, but leaves the default task axis.
  - `{file:/home/hp/checkout/hello/}/test:full-classpath` sets the project axis to "entire build" where the build is `{file:/home/hp/checkout/hello/}`
  - `{.}/test:full-classpath` sets the project axis to "entire build" where the build is `{.}`. `{.}` can be written `ThisBuild` in Scala code.
- - `{file:/home/hp/checkout/hello/}/compile:full-classpath(for doc)` sets all three scope axes.
+ - `{file:/home/hp/checkout/hello/}/compile:doc::full-classpath` sets all three scope axes.
 
 ## Inspecting scopes
 

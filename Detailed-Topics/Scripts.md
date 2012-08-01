@@ -21,7 +21,7 @@ In addition, there is a [setup script] for the script mode that only requires a 
 Install [conscript].
 
 ```
-cs harrah/xsbt --branch 0.11.3
+cs harrah/xsbt --branch 0.12.0
 ```
 
 This will create two scripts: `screpl` and `scalas`.

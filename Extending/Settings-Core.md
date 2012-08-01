@@ -1,6 +1,7 @@
 [Global]: http://harrah.github.com/xsbt/latest/api/sbt/Global$.html
 [This]: http://harrah.github.com/xsbt/latest/api/sbt/This$.html
 [Select]: http://harrah.github.com/xsbt/latest/api/sbt/Select.html
+[main/Structure.scala]: https://github.com/harrah/xsbt/blob/0.12/main/Structure.scala
 
 # Settings Core
 
@@ -157,7 +158,7 @@ Methods on an underlying `TaskKey[T]` are basically translated to operating on a
 
 For example, `a := 3` for a SettingKey _a_ will very roughly translate to `setting(a, value(3))`.
 For a TaskKey _a_, it will roughly translate to `setting(a, value( task { 3 } ) )`.
-See [main/Structure.scala](https://github.com/harrah/xsbt/blob/0.11/main/Structure.scala) for details.
+See [main/Structure.scala] for details.
 
 ### Settings definitions
 

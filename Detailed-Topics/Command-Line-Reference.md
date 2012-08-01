@@ -65,15 +65,21 @@ Configuration-level tasks are tasks associated with a configuration.  For exampl
   Runs all tests detected during test compilation.  See [[Testing]] for details.
  * `test-only <test>*`
   Runs the tests provided as arguments.  `*` (will be) interpreted as a wildcard in the test name.  See [[Testing]] for details.
+ * `test-quick <test>*`
+  Runs the tests specified as arguments (or all tests if no arguments are given) that:
+    1. have not been run yet OR
+    2. failed the last time they were run OR
+    3. had any transitive dependencies recompiled since the last successful run
+  `*` (will be) interpreted as a wildcard in the test name.  See [[Testing]] for details.
 
 ## General commands
 
 * `exit` or `quit`
   End the current interactive session or build.  Additionally, `Ctrl+D` (Unix) or `Ctrl+Z` (Windows) will exit the interactive prompt.
 * `help <command>`
-  Displays detailed help for the specified command.  If no command is provided, displays brief descriptions of all commands.
-* `projects`
-  List all available projects.  (See [[Full Configuration]] for details on multi-project builds.)
+  Displays detailed help for the specified command.  If the command does not exist, `help` lists detailed help for commands whose name or description match the argument, which is interpreted as a regular expression.  If no command is provided, displays brief descriptions of the main commands.  Related commands are `tasks` and `settings`.
+* `projects [add|remove <URI>]`
+  List all available projects if no arguments provided or adds/removes the build at the provided URI.  (See [[Full Configuration]] for details on multi-project builds.)
 * `project <project-id>`
   Change the current project to the project with ID `<project-id>`.  Further operations will be done in the context of the given project. (See [[Full Configuration]] for details on multiple project builds.)
 * `~ <command>`
@@ -87,7 +93,7 @@ Configuration-level tasks are tasks associated with a configuration.  For exampl
 * `; A ; B`
   Execute A and if it succeeds, run B.  Note that the leading semicolon is required.
 * `eval <Scala-expression>`
-  Evaluates the given Scala expression and returns the result and inferred type.  This can be used to set system properties, as a calculator, fork processes, etc ...
+  Evaluates the given Scala expression and returns the result and inferred type.  This can be used to set system properties, as a calculator, to fork processes, etc ...
   For example:
 
     ```scala
@@ -109,7 +115,7 @@ Configuration-level tasks are tasks associated with a configuration.  For exampl
   `session` command.  See
   [[.sbt build definition|Getting Started Basic Def]] and [[Inspecting Settings]] for details.
 * `session <command>`
-  Manages session settings defined by the `set` command.  See [[Inspecting Settings]] for details.
+  Manages session settings defined by the `set` command.  It can persist settings configured at the prompt.  See [[Inspecting Settings]] for details.
 * `inspect <setting-key>`
   Displays information about settings, such as the value, description, defining scope, dependencies, delegation chain, and related settings.  See [[Inspecting Settings]] for details.
 
@@ -176,5 +182,18 @@ System properties can be provided either as JVM options, or as SBT arguments, in
       <td></td>
       <td></td>
     </tr>
+    <tr>
+      <td>`sbt.override.build.repos`</td>
+      <td>Boolean</td>
+      <td>false</td>
+      <td>If true, repositories configured in a build definition are ignored and the repositories configured for the launcher are used instead.  See `sbt.repository.config` and the [[Launcher]] documentation. </td>
+    </tr>
+    <tr>
+      <td>`sbt.repository.config`</td>
+      <td>File</td>
+      <td>~/.sbt/repositories</td>
+      <td>A file containing the repositories to use for the launcher.  The format is the same as a `[repositories]` section for a [[Launcher]] configuration file.  This setting is typically used in conjuction with setting `sbt.override.build.repos` to true (see previous row and the [[Launcher]] documentation). </td>
+    </tr>
+
   </tbody>
 

@@ -147,7 +147,25 @@ externalResolvers <<= resolvers map { rs =>
 }
 ```
 
-For complete control, configure `full-resolvers`.  This should rarely be modified, however, because `full-resolvers` combines `project-resolver` with `external-resolvers`.  `project-resolver` is used for inter-project dependency management and should (almost) always be included.
+### Override all resolvers for all builds
+
+The repositories used to retrieve sbt, Scala, plugins, and application dependencies can be configured globally and declared to override the resolvers configured in a build or plugin definition.
+There are two parts:
+
+  1. Define the repositories used by the launcher.
+  2. Specify that these repositories should override those in build definitions.
+
+The repositories used by the launcher can be overridden by defining `~/.sbt/repositories`, which must contain a `[repositories]` section with the same format as the [[Launcher]] configuration file.  For example:
+
+```text
+[repositories]
+local
+my-maven-repo: http://example.org/repo
+my-ivy-repo: http://example.org/ivy-repo/, [organization]/[module]/[revision]/[type]s/[artifact](-[classifier]).[ext]
+```
+
+A different location for the repositories file may be specified by the `sbt.repository.config` system property in the sbt startup script.
+The final step is to set `sbt.override.build.repos` to true to use these repositories for dependency resolution and retrieval.
 
 ### Explicit URL
 
@@ -220,6 +238,8 @@ To have sbt download the dependency's sources without using an IDE plugin, add `
 libraryDependencies += 
   "org.apache.felix" % "org.apache.felix.framework" % "1.8.0" withSources() withJavadoc()
 ```
+
+Note that this is not transitive.  Use the `update-*classifiers` tasks for that.
 
 ### Extra Attributes
 
@@ -310,7 +330,7 @@ or
 externalIvySettings(baseDirectory(_ / "custom-settings-name.xml"))
 ```
 
-or **(sbt 0.12.0 or later only)**
+or
 
 ```scala
 externalIvySettings(url("your_url_here"))

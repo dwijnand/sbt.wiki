@@ -2,8 +2,6 @@
 
 # Creating Command Line Applications Using sbt
 
-*Note:* This page applies to sbt 0.12.0 and later.
-
 There are several components of sbt that may be used to create a command line application.
 The [[launcher|Launcher]] and the [[command system|Commands]] are the two main ones illustrated here.
 
@@ -38,7 +36,7 @@ name := "hello"
 
 version := "0.1-SNAPSHOT"
 
-libraryDependencies += "org.scala-sbt" %% "command" % "0.12.0"
+libraryDependencies += "org.scala-sbt" % "command" % "0.12.0"
 ```
 
 ### Application: Main.scala

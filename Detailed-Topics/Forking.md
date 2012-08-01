@@ -7,13 +7,19 @@
 
 By default, the `run` task runs in the same JVM as sbt.  Forking is required under [[certain circumstances|Running Project Code]], however.  Or, you might want to fork Java processes when implementing new tasks.
 
-By default, a forked process uses the same Java and Scala versions being used for the build and the working directory and JVM options of the current process.  This page discusses how to enable and configure forking.  Note that sbt cannot fork tests, only the `run` tasks.
+By default, a forked process uses the same Java and Scala versions being used for the build and the working directory and JVM options of the current process.  This page discusses how to enable and configure forking for both `run` and `test` tasks.  Each kind of task may be configured separately by scoping the relevant keys as explained below.
 
 # Enable forking
 
-The following examples demonstrate forking the `run` action and changing the working directory or arguments.
+The `fork` setting controls whether forking is enabled (true) or not (false).  It can be set in the `run` scope to only fork `run` commands or in the `test` scope to only fork `test` commands.
 
-To enable forking all `run`-like tasks (`run`, `run-main`, `test:run`, and `test:run-main`), set `fork` to `true`.
+To fork all test tasks (`test`, `test-only`, and `test-quick`) and run tasks (`run`, `run-main`, `test:run`, and `test:run-main`),
+
+```scala
+fork := true
+```
+
+To enable forking `run` tasks only, set `fork` to `true` in the `run` scope.
 
 ```scala
 fork in run := true
@@ -25,11 +31,19 @@ To only fork `test:run` and `test:run-main`:
 fork in (Test,run) := true
 ```
 
-Similarly, set `fork in Compile := true` to only fork the main `run` tasks.  `run` and `run-main` share the same configuration and cannot be configured separately.
+Similarly, set `fork in (Compile,run) := true` to only fork the main `run` tasks.  `run` and `run-main` share the same configuration and cannot be configured separately.
+
+To enable forking all `test` tasks only, set `fork` to `true` in the `test` scope:
+
+```scala
+fork in test := true
+```
+
+See [[Testing]] for more control over how tests are assigned to JVMs and what options to pass to each group.
 
 # Change working directory
 
-To change the working directory when forked, set `baseDirectory in run` or `baseDirectory in (Test, run)`:
+To change the working directory when forked, set `baseDirectory in run` or `baseDirectory in test`:
 
 ```scala
 // sets the working directory for all `run`-like tasks
@@ -40,6 +54,9 @@ baseDirectory in (Compile,run) := file("/path/to/working/directory/")
 
 // sets the working directory for `test:run` and `test:run-main` only
 baseDirectory in (Test,run) := file("/path/to/working/directory/")
+
+// sets the working directory for `test`, `test-quick`, and `test-only`
+baseDirectory in test := file("/path/to/working/directory/")
 ```
 
 # Forked JVM options
@@ -56,6 +73,12 @@ or specify the configuration to affect only the main or test `run` tasks:
 javaOptions in (Test,run) += "-Xmx8G"
 ```
 
+or only affect the `test` tasks:
+
+```scala
+javaOptions in test += "-Xmx8G"
+```
+
 # Java Home
 
 Select the Java installation to use by setting the `java-home` directory:
@@ -70,7 +93,7 @@ Note that if this is set globally, it also sets the Java installation used to co
 javaHome in run := file("/path/to/jre/")
 ```
 
-As with the other settings, you can specify the configuration to affect only the main or test `run` tasks.
+As with the other settings, you can specify the configuration to affect only the main or test `run` tasks or just the `test` tasks.
 
 # Configuring output
 
@@ -91,7 +114,7 @@ outputStrategy := Some(LoggedOutput(log: Logger))
 outputStrategy := Some(BufferedOutput(log: Logger))
 ```
 
-As with other settings, this can be configured individually for main or test `run` tasks.
+As with other settings, this can be configured individually for main or test `run` tasks or for `test` tasks.
 
 # Configuring Input
 

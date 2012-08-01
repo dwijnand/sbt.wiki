@@ -1,6 +1,4 @@
-[sbt.ConcurrentRestrictions]: https://github.com/harrah/xsbt/blob/0.11/tasks/ConcurrentRestrictions.scala
-
-Note: This page describes a feature in an unreleased version of sbt.  The feature is currently expected to be included in version 0.12.0. 
+[sbt.ConcurrentRestrictions]: https://github.com/harrah/xsbt/blob/v0.12.0/tasks/ConcurrentRestrictions.scala
 
 # Task ordering
 
@@ -121,16 +119,27 @@ For example:
 
 Note that the limit is the first argument so that tags can be provided as varargs.
 
+Another useful convenience function is `Tags.exclusive`.
+This specifies that a task with the given tag should execute in isolation.
+It starts executing only when no other tasks are running (even if they have the exclusive tag) and no other tasks may start execution until it completes.
+For example, a task could be tagged with a custom tag `Benchmark` and a rule configured to ensure such a task is executed by itself:
+
+```scala
+  ...
+  Tags.exclusive(Benchmark)
+  ...
+```
+
 Finally, for the most flexibility, you can specify a custom function of type `Map[Tag,Int] => Boolean`.
 The `Map[Tag,Int]` represents the weighted tags of a set of tasks.
 If the function returns `true`, it indicates that the set of tasks is allowed to execute concurrently.
 If the return value is `false`, the set of tasks will not be allowed to execute concurrently.
-For example, you might define a custom tag `Exclusive` and create a rule that ensures that a task tagged with `Exclusive` executes only when no other tasks execute.
+For example, `Tags.exclusive(Benchmark)` is equivalent to the following:
 
 ```scala
   ...
   Tags.customLimit { (tags: Map[Tag,Int]) =>
-    val exclusive = tags.getOrElse(Exclusive, 0)
+    val exclusive = tags.getOrElse(Benchmark, 0)
      //  the total number of tasks in the group
     val all = tags.getOrElse(Tags.All, 0)
      // if there are no exclusive tasks in this group, this rule adds no restrictions

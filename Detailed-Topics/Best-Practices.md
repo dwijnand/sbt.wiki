@@ -115,7 +115,7 @@ Here, sbt will resolve a relative File against the build root directory for you 
 
 ### Parser combinators
 
-1. Use `token` everywhere to clearly delimits tab completion boundaries.
+1. Use `token` everywhere to clearly delimit tab completion boundaries.
 2. Don't overlap or nest tokens.  The behavior here is unspecified and will likely generate an error in the future.
 3. Use `flatMap` for general recursion.  sbt's combinators are strict to limit the number of classes generated, so use `flatMap` like:
 

@@ -125,12 +125,12 @@ testOptions in Test += Tests.Cleanup( loader => ... )
 
 ## Disable Parallel Execution of Tests
 
-By default, sbt runs all tasks in parallel.  Because each test is mapped to a task, tests are also run in parallel by default.  To disable parallel execution of tests:
+By default, sbt runs all tasks in parallel.  Because each test is mapped to a task, tests are also run in parallel by default.  To make tests within a given project execute serially:
 
 ```scala
 parallelExecution in Test := false
 ```
-`Test` can be replaced with `IntegrationTest` to only execute integration tests serially.
+`Test` can be replaced with `IntegrationTest` to only execute integration tests serially.  Note that tests from different projects may still execute concurrently.
 
 ## Filter classes
 
@@ -141,27 +141,27 @@ testOptions in Test := Seq(Tests.Filter(s => s.endsWith("Test")))
 ```
 
 ## Forking tests
-In version 0.12 the facility to run tests in a separate JVM is added. The setting
+
+In version 0.12 the facility to run tests in a separate JVM has been added. The setting
 
 ```scala
 fork in Test := true
 ```
-now specifies all tests to be executed in a single external JVM. More control over how tests are assigned to JVMs and what options to pass to those is available with `testGrouping` key. For example:
+
+specifies that all tests will be executed in a single external JVM.
+See [[Forking]] for configuring standard options for forking.
+More control over how tests are assigned to JVMs and what options to pass to those is available with `testGrouping` key. For example:
 
 ```scala
-import sbt._
 import Tests._
 
-...
-
-testGrouping <<= definedTests in Test map groupByFirst
-
-...
-
-def groupByFirst(tests: Seq[TestDefinition]) =
-  tests groupBy (_.name(0)) map {
-    case (letter, tests) => new Group(letter.toString, tests, SubProcess(Seq("-Dfirst.letter"+letter)))
-  } toSeq
+{
+  def groupByFirst(tests: Seq[TestDefinition]) =
+    tests groupBy (_.name(0)) map {
+      case (letter, tests) => new Group(letter.toString, tests, SubProcess(Seq("-Dfirst.letter"+letter)))
+    } toSeq;
+  testGrouping <<= definedTests in Test map groupByFirst
+}
 ```
 
 The tests in a single group are run sequentially. Controlling the number of forked JVMs allowed to run at the same time is through setting the limit on `Tags.ForkedTestGroup` tag which has 1 as a default value. `Setup` and `Cleanup` actions are not supported when a group is forked.

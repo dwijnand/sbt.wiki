@@ -77,7 +77,7 @@ name := "hello"
 
 version := "1.0"
 
-scalaVersion := "2.9.1"
+scalaVersion := "2.9.2"
 ```
 
 A `build.sbt` file is a list of `Setting`, separated by blank lines. Each
@@ -121,7 +121,7 @@ You can't write a `build.sbt` like this:
 // will NOT work, no blank lines
 name := "hello"
 version := "1.0"
-scalaVersion := "2.9.1"
+scalaVersion := "2.9.2"
 ```
 
 sbt needs some kind of delimiter to tell where one expression stops and the next begins.
