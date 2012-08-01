@@ -1,3 +1,7 @@
+### 0.11.3 to 0.12.0
+
+The changes for 0.12.0 are listed on a separate page.  See [[ChangeSummary_0.12.0]].
+
 ### 0.11.2 to 0.11.3
 
 Dropping scala-tools.org:
