@@ -1,4 +1,4 @@
-g[#304]: https://github.com/harrah/xsbt/issues/304
+[#304]: https://github.com/harrah/xsbt/issues/304
 [#315]: https://github.com/harrah/xsbt/issues/315
 [#327]: https://github.com/harrah/xsbt/issues/327
 [#335]: https://github.com/harrah/xsbt/issues/335
