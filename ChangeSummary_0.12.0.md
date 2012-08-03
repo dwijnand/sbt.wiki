@@ -43,7 +43,7 @@
 ## Features
 
  * Support for forking tests ([#415])
- * `test-quick` ([#393])
+ * `test-quick` (see details section below)
  * Support globally overriding repositories ([#472]).
  * Added `print-warnings` task that will print unchecked and deprecation warnings from the previous compilation without needing to recompile (Scala 2.10+ only)
  * Support for loading an ivy settings file from a URL.
@@ -53,44 +53,31 @@
 
 ## Fixes
 
- * delete a symlink and not its contents when recursively deleting a directory.
- * fix detection of ancestors for java sources
- * fix the resolvers used for `update-sbt-classifiers` ([#304])
- * fix auto-imports of plugins ([#412]) 
- * argument quoting ([#396])
+ * Delete a symlink and not its contents when recursively deleting a directory.
+ * Fix detection of ancestors for java sources
+ * Fix the resolvers used for `update-sbt-classifiers` ([#304])
+ * Fix auto-imports of plugins ([#412]) 
+ * Argument quoting (see details section below)
  * Properly reset JLine after being stopped by Ctrl+z (unix only). [#394]
 
 ## Improvements
 
- * the launcher can launch all released sbt versions back to 0.7.0.
- * a more refined hint to run 'last' is given when a stack trace is suppressed.
- * use java 7 Redirect.INHERIT to inherit input stream of subprocess ([#462],[#327]).  This should fix issues when forking interactive programs. (@vigdorchik)
+ * The launcher can launch all released sbt versions back to 0.7.0.
+ * A more refined hint to run 'last' is given when a stack trace is suppressed.
+ * Use java 7 Redirect.INHERIT to inherit input stream of subprocess ([#462],[#327]).  This should fix issues when forking interactive programs. (@vigdorchik)
  * Mirror ivy 'force' attribute ([#361]) 
  * Various improvements to `help` and `tasks` commands as well as new `settings` command ([#315])
- * bump jsch version to 0.1.46. ([#403])
+ * Bump jsch version to 0.1.46. ([#403])
  * Improved help commands: `help`, `tasks`, `settings`.
- * Bump to JLine 1.0 (details below)
- * other fixes/improvements: [#368], [#377], [#378], [#386], [#387], [#388], [#389]
+ * Bump to JLine 1.0 (see details section below)
+ * Global repository setting (see details section below)
+ * Other fixes/improvements: [#368], [#377], [#378], [#386], [#387], [#388], [#389]
 
 ## Experimental or In-progress
 
  * API for embedding incremental compilation.  This interface is subject to change, but already being used in [a branch of the scala-maven-plugin](https://github.com/davidB/scala-maven-plugin/tree/feature/sbt-inc).
  * Experimental support for keeping the Scala compiler resident.  Enable by passing `-Dsbt.resident.limit=n` to sbt, where `n` is an integer indicating the maximum number of compilers to keep around.
  * The [Howto pages](http://www.scala-sbt.org/howto.html) on the [new site](http://www.scala-sbt.org) are at least readable now.  There is more content to write and more formatting improvements are needed, so [pull requests are welcome](https://github.com/sbt/sbt.github.com).
-
-## Changes from 0.12.0-Beta2 to 0.12.0-RC1
-
- * Define the repositories to use by putting a standalone `[repositories]` section (see the [Launcher] page) in `~/.sbt/repositories` and pass `-Dsbt.override.build.repos=true` to sbt.  Only the repositories in that file will be used by the launcher for retrieving sbt and Scala and by sbt when retrieving project dependencies.  (@jsuereth)
- * `test-quick` ([#393]) runs the tests specified as arguments (or all tests if no arguments are given) that:
-  1. have not been run yet OR
-  2. failed the last time they were run OR
-  3. had any transitive dependencies recompiled since the last successful run
- * Argument quoting ([#396])
-  * `> command "arg with spaces,\n escapes interpreted"`
-  * `> command """arg with spaces,\n escapes not interpreted"""` 
-  *  For the first variant, note that paths on Windows use backslashes and need to be escaped (`\\`).  Alternatively, use the second variant, which does not interpret escapes.
-  * For using either variant in batch mode, note that a shell will generally require the double quotes themselves to be escaped.
-
 
 ## Details of major changes from 0.11.2 to 0.12.0
 
@@ -158,3 +145,24 @@ The cross version suffix is shortened to only include the major and minor versio
   4. The cross version behavior for published artifacts is configured by the crossVersion setting.  It can be configured for dependencies by using the `cross` method on `ModuleID` or by the traditional %% dependency construction variant.  By default, a dependency has cross versioning disabled when constructed with a single % and uses the binary Scala version when constructed with %%.
   5. The artifactName function now accepts a type ScalaVersion as its first argument instead of a String.  The full type is now `(ScalaVersion, ModuleID, Artifact) => String`.  ScalaVersion contains both the full Scala version (such as 2.10.0) as well as the binary Scala version (such as 2.10).
   6. The flexible version mapping added by Indrajit has been merged into the `cross` method and the %% variants accepting more than one argument have been deprecated.  See [[Cross Build]] for details.
+
+## Global repository setting
+
+ Define the repositories to use by putting a standalone `[repositories]` section (see the [Launcher] page) in `~/.sbt/repositories` and pass `-Dsbt.override.build.repos=true` to sbt.  Only the repositories in that file will be used by the launcher for retrieving sbt and Scala and by sbt when retrieving project dependencies.  (@jsuereth)
+
+## test-quick
+
+`test-quick` ([#393]) runs the tests specified as arguments (or all tests if no arguments are given) that:
+
+  1. have not been run yet OR
+  2. failed the last time they were run OR
+  3. had any transitive dependencies recompiled since the last successful run
+ 
+## Argument quoting
+
+Argument quoting ([#396]) from the intereactive mode works like Scala string literals.
+
+  1. `> command "arg with spaces,\n escapes interpreted"`
+  2. `> command """arg with spaces,\n escapes not interpreted"""` 
+  3. For the first variant, note that paths on Windows use backslashes and need to be escaped (`\\`).  Alternatively, use the second variant, which does not interpret escapes.
+  4. For using either variant in batch mode, note that a shell will generally require the double quotes themselves to be escaped.
