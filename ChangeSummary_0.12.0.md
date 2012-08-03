@@ -1,3 +1,4 @@
+[#274]: https://github.com/harrah/xsbt/pull/274
 [#304]: https://github.com/harrah/xsbt/issues/304
 [#315]: https://github.com/harrah/xsbt/issues/315
 [#327]: https://github.com/harrah/xsbt/issues/327
@@ -47,6 +48,7 @@
  * Support for loading an ivy settings file from a URL.
  * `projects add/remove <URI>` for temporarily working with other builds
  * Enhanced control over parallel execution (see details section below)
+ * `inspect tree <key>` for calling `inspect` command recursively ([#274])
 
 ## Fixes
 
