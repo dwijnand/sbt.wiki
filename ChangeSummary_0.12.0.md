@@ -3,6 +3,7 @@
 [#315]: https://github.com/harrah/xsbt/issues/315
 [#327]: https://github.com/harrah/xsbt/issues/327
 [#335]: https://github.com/harrah/xsbt/issues/335
+[#361]: https://github.com/harrah/xsbt/issues/361
 [#393]: https://github.com/harrah/xsbt/issues/393
 [#396]: https://github.com/harrah/xsbt/issues/396
 [#380]: https://github.com/harrah/xsbt/issues/380
@@ -64,6 +65,7 @@
  * the launcher can launch all released sbt versions back to 0.7.0.
  * a more refined hint to run 'last' is given when a stack trace is suppressed.
  * use java 7 Redirect.INHERIT to inherit input stream of subprocess ([#462],[#327]).  This should fix issues when forking interactive programs. (@vigdorchik)
+ * Mirror ivy 'force' attribute ([#361]) 
  * Various improvements to `help` and `tasks` commands as well as new `settings` command ([#315])
  * bump jsch version to 0.1.46. ([#403])
  * Improved help commands: `help`, `tasks`, `settings`.
