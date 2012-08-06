@@ -73,7 +73,7 @@ There is no need to download the sbt-launch.jar separately with either approach.
 
 ## Windows
 
-You can download the [msi](http://scalasbt.artifactoryonline.com/scalasbt/sbt-native-packages/org/scala-sbt/sbt-launcher/0.11.3/sbt.msi) 
+You can download the [msi](http://scalasbt.artifactoryonline.com/scalasbt/sbt-native-packages/org/scala-sbt/sbt/0.12.0/sbt.msi) 
 
 *or*
 
