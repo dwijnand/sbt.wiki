@@ -13,8 +13,7 @@ User code can call `System.exit`, which normally shuts down the JVM.  Because th
 User code can also start other threads.  Threads can be left running after the main method returns.  In particular, creating a GUI creates several threads, some of which may not terminate until the JVM terminates.  The program is not completed until either `System.exit` is called or all non-daemon threads terminate.
 
 ## Deserialization and class loading
-During deserialization, the wrong class loader might be used for various complex reasons. This can happen in many scenarios, and running under SBT is just one of them. This is discussed for instance in https://github.com/harrah/xsbt/issues/163, https://github.com/harrah/xsbt/issues/136. The reason is explained here:
-http://jira.codehaus.org/browse/GROOVY-1627?focusedCommentId=85900#comment-85900
+During deserialization, the wrong class loader might be used for various complex reasons. This can happen in many scenarios, and running under SBT is just one of them. This is discussed for instance in [issue #163](https://github.com/harrah/xsbt/issues/163), [#136](https://github.com/harrah/xsbt/issues/136). The reason is explained [here](http://jira.codehaus.org/browse/GROOVY-1627?focusedCommentId=85900#comment-85900).
 
 # sbt's Solutions
 
