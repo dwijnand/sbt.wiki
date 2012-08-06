@@ -12,6 +12,10 @@ User code can call `System.exit`, which normally shuts down the JVM.  Because th
 
 User code can also start other threads.  Threads can be left running after the main method returns.  In particular, creating a GUI creates several threads, some of which may not terminate until the JVM terminates.  The program is not completed until either `System.exit` is called or all non-daemon threads terminate.
 
+## Deserialization and class loading
+During deserialization, the wrong class loader might be used for various complex reasons. This can happen in many scenarios, and running under SBT is just one of them. This is discussed for instance in https://github.com/harrah/xsbt/issues/163, https://github.com/harrah/xsbt/issues/136. The reason is explained here:
+http://jira.codehaus.org/browse/GROOVY-1627?focusedCommentId=85900#comment-85900
+
 # sbt's Solutions
 
 ## System.exit
@@ -34,6 +38,9 @@ The user code cannot rely on shutdown hooks and at least one of the following si
 2. User code creates a GUI and no other threads.
 3. The program ends when user-created threads terminate on their own.
 4. `System.exit` is used to end the program and user-created threads terminate when interrupted.
+5. No deserialization is done, or the deserialization code avoids ensures that the right class loader is used, as in
+https://github.com/NetLogo/NetLogo/blob/master/src/main/org/nlogo/util/ClassLoaderObjectInputStream.scala or
+https://github.com/scala/scala/blob/master/src/actors/scala/actors/remote/JavaSerializer.scala#L20.
 
 The requirements on threading and shutdown hooks are required because the JVM does not actually shut down.  So, shutdown hooks cannot be run and threads are not terminated unless they stop when interrupted.  If these requirements are not met, code must run in a [[forked jvm|Forking]].
 
