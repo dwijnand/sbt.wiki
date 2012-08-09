@@ -82,7 +82,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 * sbt-buildinfo (Generate Scala source for any settings): https://github.com/sbt/sbt-buildinfo
 * lifty (Brings scaffolding to SBT): https://github.com/lifty/lifty
 * sbt-thrift (Thrift Code Generation): https://github.com/bigtoast/sbt-thrift
-* xsbt-hginfo (Generate Scala source code for Mercurial repository information): https://bitbucket.org/pustina/xsbt-hginfo
+* xsbt-hginfo (Generate Scala source code for Mercurial repository information): https://bitbucket.org/lukas_pustina/xsbt-hginfo
 * sbt-scalashim (Generate Scala shim like `sys.error`): https://github.com/sbt/sbt-scalashim
 * sbtend (Generate Java source code from [xtend](http://www.eclipse.org/xtend/) ): https://github.com/xuwei-k/sbtend
 
