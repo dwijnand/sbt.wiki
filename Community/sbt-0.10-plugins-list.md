@@ -17,6 +17,7 @@ The purpose of this page is to aid developers in finding plugins that work with 
 * sbt-appengine: https://github.com/sbt/sbt-appengine
 * sbt-gwt-plugin: https://github.com/thunderklaus/sbt-gwt-plugin
 * sbt-cloudbees-plugin: https://github.com/timperrett/sbt-cloudbees-plugin
+* sbt-jelastic-deploy: https://github.com/casualjim/sbt-jelastic-deploy
 
 ### Test plugins
 
