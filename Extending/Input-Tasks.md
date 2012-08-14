@@ -84,3 +84,5 @@ To construct the input task, combine the key, the parser, and the task definitio
 ```scala
 demo <<= InputTask(parser)(taskDef)
 ```
+
+a
