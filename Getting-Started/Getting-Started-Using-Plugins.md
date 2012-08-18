@@ -33,7 +33,7 @@ addSbtPlugin("com.typesafe.sbteclipse" % "sbteclipse-plugin" % "2.0.0")
 If the plugin were located on one of the default repositories, you wouldn't
 have to add a resolver, of course.
 
-## Global plugins
+### Global plugins
 
 Plugins can be installed for all your projects at once by dropping them in
 `~/.sbt/plugins/`. `~/.sbt/plugins/` is an sbt project whose classpath is
