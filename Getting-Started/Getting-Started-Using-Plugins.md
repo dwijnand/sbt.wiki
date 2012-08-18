@@ -33,7 +33,18 @@ addSbtPlugin("com.typesafe.sbteclipse" % "sbteclipse-plugin" % "2.0.0")
 If the plugin were located on one of the default repositories, you wouldn't
 have to add a resolver, of course.
 
-So that's how you do it... read on to understand what's going on.
+## Global plugins
+
+Plugins can be installed for all your projects at once by dropping them in
+`~/.sbt/plugins/`. `~/.sbt/plugins/` is an sbt project whose classpath is
+exported to all sbt build definition projects. Roughly speaking, any `.sbt`
+files in `~/.sbt/plugins/` behave as if they were in the
+`project/` directory for all projects, and any `.scala` files in
+`~/.sbt/plugins/project/` behave as if they were in the `project/project/`
+directory for all projects.
+
+You can create `~/.sbt/plugins/build.sbt` and put `addSbtPlugin()`
+expressions in there to add plugins to all your projects at once.
 
 ### How it works
 
@@ -210,19 +221,6 @@ also adds sbt to the project's classpath, so you can use sbt APIs
 to implement your plugin.
 
 Learn more about creating a plugin at [[Plugins]] and [[Plugins Best Practices]].
-
-## Global plugins
-
-Plugins can be installed for all your projects at once by dropping them in
-`~/.sbt/plugins/`. `~/.sbt/plugins/` is an sbt project whose classpath is
-exported to all sbt build definition projects. Roughly speaking, any `.sbt`
-files in `~/.sbt/plugins/` behave as if they were in the
-`project/` directory for all projects, and any `.scala` files in
-`~/.sbt/plugins/project/` behave as if they were in the `project/project/`
-directory for all projects.
-
-You can create `~/.sbt/plugins/build.sbt` and put `addSbtPlugin()`
-expressions in there to add plugins to all your projects at once.
 
 ## Available Plugins
 
