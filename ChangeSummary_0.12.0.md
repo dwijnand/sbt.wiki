@@ -39,6 +39,7 @@
  * `artifactName` type has changed to `(ScalaVersion, Artifact, ModuleID) => String`
  * `javacOptions` is now a task
  * `session save` overwrites settings in `build.sbt` (when appropriate). [#369]
+ * scala-library.jar is now required to be on the classpath in order to compile Scala code.  See the `scala-library.jar` section at the bottom of the page for details.
 
 ## Features
 
@@ -166,3 +167,16 @@ Argument quoting ([#396]) from the intereactive mode works like Scala string lit
   2. `> command """arg with spaces,\n escapes not interpreted"""` 
   3. For the first variant, note that paths on Windows use backslashes and need to be escaped (`\\`).  Alternatively, use the second variant, which does not interpret escapes.
   4. For using either variant in batch mode, note that a shell will generally require the double quotes themselves to be escaped.
+
+## scala-library.jar
+
+sbt versions prior to 0.12.0 provided the location of scala-library.jar to scalac even if scala-library.jar wasn't on the classpath.  This allowed compiling Scala code without scala-library as a dependency, for example, but this was a misfeature.  Instead, the Scala library should be declared as `provided`:
+
+```scala
+// Don't automatically add the scala-library dependency
+//  in the 'compile' configuration
+autoScalaLibrary := false
+
+libraryDependencies +=
+  "org.scala-lang" % "scala-library" % "2.9.2" % "provided"
+```
