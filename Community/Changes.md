@@ -1,3 +1,64 @@
+### 0.12.0 to 0.12.1 (unreleased)
+
+Dependency management fixes:
+
+ * Merge multiple dependency definitions for the same ID.  Workaround for [#468], [#285], [#419], [#480].
+ * Don't write <scope> section of pom if scope is 'compile'.
+ * Ability to properly match on artifact type [#507] (Thomas).
+ * Force `update` to run on changes to last modified time of artifacts or cached descriptor[#532]. It may also fix issues when working with multiple local projects via 'publish-local' and binary dependencies.
+ * Per-project resolution cache that deletes cached files before `update`.  Notes:
+   - The resolution cache differs from the repository cache and does not contain dependency metadata or artifacts.
+   - The resolution cache contains the generated ivy files, properties, and resolve reports for the project.
+   - There will no longer be individual files directly in `~/.ivy2/cache/`
+	- Resolve reports are now in `target/resolution-cache/reports/`, viewable with a browser.
+   - Cache location includes extra attributes so that cross builds of a plugin do not overwrite each other. [#532]
+
+Three stage incremental compilation:
+
+ * As before, the first step recompiles sources that were edited (or otherwise directly invalidated).
+ * The second step recompiles sources from the first step whose API has changed, their direct dependencies, and sources forming a cycle with these sources.
+ * The third step recompiles transitive dependencies of sources from the second step whose API changed.
+ * Code relying mainly on composition should see decreased compilation times with this approach.
+ * Code with deep inheritance hierarchies and large cycles between sources may take longer to compile.
+ * `last compile` will show cycles that were processed in step 2.  Reducing large cycles of sources shown here may decrease compile times.
+
+Miscellaneous fixes and improvements:
+
+ * Various test forking fixes. Fixes [#512], [#515].
+ * Proper isolation of build definition classes.  Fixes [#536], [#511].
+ * `orbit` packaging should be handled like a standard jar. Fixes [#499].
+ * In `IO.copyFile`, limit maximum size transferred via NIO.  Fixes [#491].
+ * Add OSX JNI library extension in `includeFilter` by default. Fixes [#500]. (Indrajit)
+ * Translate `show x y` into `;show x ;show y` . Fixes [#495].
+ * Clean up temporary directory on exit.  Fixes [#502].
+ * `set` prints the scopes+keys it defines and affects.
+ * Tab completion for `set` (experimental).
+ * Report file name when an error occurs while opening a corrupt zip file in incremental compilation code. (James)
+ * Defer opening logging output files until an actual write.  Helps reduce number of open file descriptors.
+ * Back all console loggers by a common console interface that merges (overwrites) consecutive `Resolving xxxx ...` lines when ansi codes are enabled (as first done by Play).
+
+Forward-compatible-only change (not present in 0.12.0):
+
+ * `sourcesInBase` setting controls whether sources in base directory are included. Fixes [#494].
+
+[#285]: https://github.com/harrah/xsbt/issues/285
+[#419]: https://github.com/harrah/xsbt/issues/419
+[#468]: https://github.com/harrah/xsbt/issues/468
+[#480]: https://github.com/harrah/xsbt/issues/480
+[#491]: https://github.com/harrah/xsbt/issues/491
+[#494]: https://github.com/harrah/xsbt/issues/494
+[#495]: https://github.com/harrah/xsbt/issues/495
+[#499]: https://github.com/harrah/xsbt/issues/499
+[#500]: https://github.com/harrah/xsbt/issues/500
+[#502]: https://github.com/harrah/xsbt/issues/502
+[#507]: https://github.com/harrah/xsbt/issues/507
+[#511]: https://github.com/harrah/xsbt/issues/511
+[#512]: https://github.com/harrah/xsbt/issues/512
+[#515]: https://github.com/harrah/xsbt/issues/515
+[#532]: https://github.com/harrah/xsbt/issues/532
+[#536]: https://github.com/harrah/xsbt/issues/536
+
+
 ### 0.11.3 to 0.12.0
 
 The changes for 0.12.0 are listed on a separate page.  See [[ChangeSummary_0.12.0]].
