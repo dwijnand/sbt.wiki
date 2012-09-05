@@ -10,7 +10,7 @@ Dependency management fixes:
    - The resolution cache differs from the repository cache and does not contain dependency metadata or artifacts.
    - The resolution cache contains the generated ivy files, properties, and resolve reports for the project.
    - There will no longer be individual files directly in `~/.ivy2/cache/`
-	- Resolve reports are now in `target/resolution-cache/reports/`, viewable with a browser.
+   - Resolve reports are now in `target/resolution-cache/reports/`, viewable with a browser.
    - Cache location includes extra attributes so that cross builds of a plugin do not overwrite each other. [#532]
 
 Three stage incremental compilation:
