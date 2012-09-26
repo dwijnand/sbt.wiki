@@ -1,0 +1,1 @@
+See: https://github.com/harrah/xsbt/wiki/Publishing
