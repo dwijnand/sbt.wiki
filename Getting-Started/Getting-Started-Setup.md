@@ -17,9 +17,9 @@ To create an sbt project, you'll need to take these steps:
 
 # Installing sbt
 
-You need two files; [sbt-launch.jar] and a script to run it.
-
 *Note: Relevant information is moving to the [download page](http://www.scala-sbt.org/download.html)*
+
+In the past, you could do a 'raw' installation using two files; [sbt-launch.jar] and a script to run it.
 
 ## <a id="yum"></a>Yum
 
