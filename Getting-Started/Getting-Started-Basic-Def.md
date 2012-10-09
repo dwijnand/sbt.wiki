@@ -1,5 +1,10 @@
 [Keys]: http://harrah.github.com/xsbt/latest/sxr/Keys.scala.html
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Getting-Started/Basic-Def>.
+
 # `.sbt` Build Definition
 
 [[Previous|Getting Started Running]] _Getting Started Guide page 6 of 14._ [[Next|Getting Started Scopes]]

@@ -4,6 +4,11 @@
 [ModuleFilter]: http://harrah.github.com/xsbt/latest/api/sbt/ModuleFilter.html
 [ArtifactFilter]: http://harrah.github.com/xsbt/latest/api/sbt/ArtifactFilter.html
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Detailed-Topics/Update-Report>.
+
 # Update Report
 
 `update` and related tasks produce a value of type [sbt.UpdateReport]

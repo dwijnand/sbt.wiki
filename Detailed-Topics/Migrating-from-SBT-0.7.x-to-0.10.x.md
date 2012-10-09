@@ -1,3 +1,10 @@
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Detailed-Topics/Migrating-from-sbt-0.7.x-to-0.10.x>.
+
+# Migrating from 0.7.x
+
 The assumption here is that you are familiar with sbt 0.7 but new to 0.12.
 
 sbt 0.12's many new capabilities can be a bit overwhelming, but this page should help you migrate to 0.12 with a minimum of fuss.

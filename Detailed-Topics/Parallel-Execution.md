@@ -1,5 +1,10 @@
 [sbt.ConcurrentRestrictions]: https://github.com/harrah/xsbt/blob/v0.12.0/tasks/ConcurrentRestrictions.scala
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Detailed-Topics/Parallel-Execution>.
+
 # Task ordering
 
 Task ordering is specified by declaring a task's inputs.

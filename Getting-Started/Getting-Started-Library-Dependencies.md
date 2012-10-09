@@ -7,6 +7,11 @@
 [specs]: http://code.google.com/p/specs/
 [ScalaTest]: http://www.scalatest.org/
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Getting-Started/Library-Dependencies>.
+
 # Library Dependencies
 
 [[Previous|Getting Started More About Settings]] _Getting Started Guide page

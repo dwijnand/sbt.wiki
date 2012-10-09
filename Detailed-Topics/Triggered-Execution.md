@@ -1,5 +1,10 @@
 [web plugin]: https://github.com/siasia/xsbt-web-plugin
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Detailed-Topics/Triggered-Execution>.
+
 # Triggered Execution
 
 You can make a command run when certain files change by prefixing the command with `~`.  Monitoring is terminated when `enter` is pressed.  This triggered execution is configured by the `watch` setting, but typically the basic settings `watch-sources` and `poll-interval` are modified.

@@ -2,6 +2,11 @@
 [Defaults]: http://harrah.github.com/xsbt/latest/sxr/Defaults.scala.html "Defaults.scala"
 [IO]: http://harrah.github.com/xsbt/latest/api/index.html#sbt.IO$ "IO object"
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Getting-Started/Custom-Settings>.
+
 # Custom Settings and Tasks
 
 [[Previous|Getting Started Multi-Project]] _Getting Started Guide page

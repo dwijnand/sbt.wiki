@@ -1,3 +1,8 @@
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Detailed-Topics/Command-Line-Reference>.
+
 # Command Line Reference
 
 This page is a relatively complete list of command line options,

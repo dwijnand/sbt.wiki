@@ -1,5 +1,10 @@
 [Attributed]: http://harrah.github.com/xsbt/latest/api/sbt/Attributed.html
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Detailed-Topics/Classpaths>.
+
 # Classpaths, sources, and resources
 
 This page discusses how sbt builds up classpaths for different actions, like `compile`, `run`, and `test` and how to override or augment these classpaths.

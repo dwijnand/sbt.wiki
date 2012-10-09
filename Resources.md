@@ -1,3 +1,9 @@
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+
+## Resources
+
 Here is gathered a few other places with SBT information:
 
 * Josh Suereth's [SBT Introduction & Cookbook](http://www.youtube.com/watch?v=vED2LMbdFDc) and [slides](https://docs.google.com/present/view?id=dfqn4jb_115x89dq2dg&pli=)

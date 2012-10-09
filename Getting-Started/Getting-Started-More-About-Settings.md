@@ -1,6 +1,11 @@
 [Keys]: http://harrah.github.com/xsbt/latest/sxr/Keys.scala.html "Keys.scala"
 [ScopedSetting]: http://harrah.github.com/xsbt/latest/api/sbt/ScopedSetting.html
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Getting-Started/More-About-Settings>.
+
 # More Kinds of Setting
 
 [[Previous|Getting Started Scopes]] _Getting Started Guide page

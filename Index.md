@@ -30,6 +30,11 @@
 [State]: http://harrah.github.com/xsbt/latest/api/sbt/State.html
 [Task]: http://harrah.github.com/xsbt/latest/api/sbt/Task.html
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Name-Index>.
+
 # Index
 
 This is an index of common methods, types, and values you might find in an sbt build definition.

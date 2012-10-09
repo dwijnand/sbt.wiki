@@ -1,3 +1,10 @@
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Detailed-Topics/Understanding-incremental-recompilation>.
+
+## Introduction
+
 Compiling Scala code is slow, and SBT makes it often faster. By understanding how, you can even understand how to make compilation even faster. Modifying source files with many dependencies might require recompiling only those source files&mdash;which might take, say, 5 seconds&mdash;instead of all the dependencies&mdash;which might take, say, 2 minutes. Often you can control which will be your case and make development much faster by some simple coding practices.
 
 In fact, improving Scala compilation times is one major goal of SBT, and conversely the speedups it gives are one of the major motivations to use it. A significant portion of SBT sources and development efforts deals with strategies for speeding up compilation.

@@ -1,3 +1,8 @@
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Getting-Started/Welcome>.
+
 # Welcome!
 
 _Getting Started Guide page 1 of 14._ [[Next|Getting Started Setup]]

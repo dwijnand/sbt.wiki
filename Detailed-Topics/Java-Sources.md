@@ -1,3 +1,8 @@
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Detailed-Topics/Java-Sources>.
+
 # Java Sources
 
 sbt has support for compiling Java sources with the limitation that dependency tracking is limited to the dependencies present in compiled class files.

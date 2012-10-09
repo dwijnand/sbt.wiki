@@ -1,3 +1,8 @@
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Detailed-Topics/Running-Project-Code>.
+
 # Running Project Code
 
 The `run` and `console` actions provide a means for running user code in the same virtual machine as sbt.  This page describes the problems with doing so, how sbt handles these problems, what types of code can use this feature, and what types of code must use a [[forked jvm|Forking]].  Skip to User Code if you just want to see when you should use a [[forked jvm|Forking]].

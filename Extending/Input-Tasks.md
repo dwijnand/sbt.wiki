@@ -1,5 +1,10 @@
 [InputTask.apply]: http://harrah.github.com/xsbt/latest/api/sbt/InputTask$.html
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Extending/Input-Tasks>.
+
 # Input Tasks
 
 Input Tasks parse user input and produce a task to run.  [[Parsing Input]] describes how to use the parser combinators that define the input syntax and tab completion.  This page describes how to hook those parser combinators into the input task system.

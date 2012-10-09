@@ -1,6 +1,11 @@
 [State]: http://harrah.github.com/xsbt/latest/api/sbt/State.html
 [Command.scala]: http://harrah.github.com/xsbt/latest/sxr/Command.scala.html#10761
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Extending/Commands>.
+
 # Commands
 
 # What is a "command"?

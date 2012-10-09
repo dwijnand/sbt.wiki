@@ -1,3 +1,8 @@
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Detailed-Topics/Parsing-Input>.
+
 # Parsing and tab completion
 
 This page describes the parser combinators in sbt.

@@ -1,3 +1,8 @@
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Examples/Advanced-Command-Example>.
+
 # Advanced Command Example
 
 This is an advanced example showing some of the power of the new settings system.  It shows how to temporarily modify all declared dependencies in the build, regardless of where they are defined.  It directly operates on the final Seq[Setting[_]] produced from every setting involved in the build.

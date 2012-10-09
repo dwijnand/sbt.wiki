@@ -1,3 +1,8 @@
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Detailed-Topics/Inspecting-Settings>.
+
 # Using the Configuration System
 
 Central to sbt is the new configuration system, which is designed to enable extensive customization.

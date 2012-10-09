@@ -1,6 +1,11 @@
 [Path]: http://harrah.github.com/xsbt/latest/api/sbt/Path$.html
 [PathFinder]: http://harrah.github.com/xsbt/latest/api/sbt/PathFinder.html
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Detailed-Topics/Mapping-Files>.
+
 # Mapping Files
 
 Tasks like `package`, `packageSrc`, and `packageDoc` accept mappings of type `Seq[(File, String)]` from an input file to the path to use in the resulting artifact (jar).    Similarly, tasks that copy files accept mappings of type `Seq[(File, File)]` from an input file to the destination file.  There are some methods on [PathFinder] and [Path] that can be useful for constructing the `Seq[(File, String)]` or `Seq[(File, File)]` sequences.

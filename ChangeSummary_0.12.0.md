@@ -24,6 +24,11 @@
 [#472]: https://github.com/harrah/xsbt/pull/472
 [Launcher]: https://github.com/harrah/xsbt/wiki/Launcher
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Community/ChangeSummary_0.12.0>.
+
 # 0.12.0 Changes
 
 ## Features, fixes, changes with compatibility implications (incomplete, please help)

@@ -1,3 +1,8 @@
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Getting-Started/Multi-Project>.
+
 # Multi-Project Builds
 
 [[Previous|Getting Started Using Plugins]] _Getting Started Guide page

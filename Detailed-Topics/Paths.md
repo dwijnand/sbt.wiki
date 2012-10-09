@@ -5,6 +5,11 @@
 [Path]: http://harrah.github.com/xsbt/latest/api/sbt/Path$.html
 [IO]: http://harrah.github.com/xsbt/latest/api/sbt/IO$.html
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Detailed-Topics/Paths>.
+
 # Paths
 
 This page describes files, sequences of files, and file filters.  The base type used is [java.io.File], but several methods are augmented through implicits:

@@ -1,3 +1,8 @@
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Detailed-Topics/index>.
+
 # Detailed Topic Pages
 
 This part of the wiki has pages documenting particular sbt topics.

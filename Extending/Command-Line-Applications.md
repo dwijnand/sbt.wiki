@@ -1,5 +1,10 @@
 [xsbti.AppMain]: http://harrah.github.com/xsbt/latest/api/xsbti/AppMain.html
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Extending/Command-Line-Applications>.
+
 # Creating Command Line Applications Using sbt
 
 There are several components of sbt that may be used to create a command line application.

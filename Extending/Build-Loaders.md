@@ -7,6 +7,10 @@
 [ProjectRef]: http://harrah.github.com/xsbt/latest/api/sbt/ProjectRef.html
 [ClasspathDep]: http://harrah.github.com/xsbt/latest/api/sbt/ClasspathDep.html
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Extending/Build-Loaders>.
 
 # Build Loaders
 

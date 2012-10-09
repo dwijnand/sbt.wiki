@@ -3,6 +3,11 @@
 [Select]: http://harrah.github.com/xsbt/latest/api/sbt/Select.html
 [main/Structure.scala]: https://github.com/harrah/xsbt/blob/0.12/main/Structure.scala
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Extending/Settings-Core>.
+
 # Settings Core
 
 This page describes the core settings engine a bit.  This may be useful for using it outside of sbt.  It may also be useful for understanding how sbt works internally.

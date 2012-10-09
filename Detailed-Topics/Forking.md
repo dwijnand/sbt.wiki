@@ -3,6 +3,11 @@
 [ForkScala]: http://harrah.github.com/xsbt/latest/api/sbt/Fork$.ForkScala.html
 [OutputStrategy]: http://harrah.github.com/xsbt/latest/api/sbt/OutputStrategy.html
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Detailed-Topics/Forking>.
+
 # Forking
 
 By default, the `run` task runs in the same JVM as sbt.  Forking is required under [[certain circumstances|Running Project Code]], however.  Or, you might want to fork Java processes when implementing new tasks.

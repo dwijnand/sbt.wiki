@@ -9,6 +9,11 @@
 [ResolvedProject]: http://harrah.github.com/xsbt/latest/api/sbt/ResolvedProject.html
 [ProjectReferences]: http://harrah.github.com/xsbt/latest/api/sbt/ProjectReference.html
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Extending/Build-State>.
+
 # State and actions
 
 [State] is the entry point to all available information in sbt.

@@ -6,6 +6,11 @@
 [specs2]: http://etorreborre.github.com/specs2/
 [ScalaTest]: http://www.artima.com/scalatest/
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Detailed-Topics/Testing>.
+
 # Testing
 
 # Basics

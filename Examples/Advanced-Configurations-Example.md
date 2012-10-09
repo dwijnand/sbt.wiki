@@ -1,3 +1,8 @@
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Examples/Advanced-Configurations-Example>.
+
 ## Advanced Configurations Example
 
 This is an example [[full build definition|Full Configuration]] that demonstrates using Ivy configurations to group dependencies.

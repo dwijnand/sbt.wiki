@@ -1,3 +1,8 @@
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Detailed-Topics/Launcher>.
+
 # Launcher Specification
 
 The sbt launcher component is a self-contained jar that boots a Scala application without Scala or the application already existing on the system.  The only prerequisites are the launcher jar itself, an optional configuration file, and a java runtime version 1.6 or greater.

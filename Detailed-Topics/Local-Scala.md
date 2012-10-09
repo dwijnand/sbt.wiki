@@ -1,3 +1,8 @@
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Detailed-Topics/Local-Scala>.
+
 # Local Scala
 
 To use a locally built Scala version, define the `scala-home` setting, which is of type `Option[File]`.
