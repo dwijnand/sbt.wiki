@@ -1,3 +1,8 @@
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Community/Credits>.
+
 # Credits
 
 The following people have contributed ideas, documentation, or code to sbt:

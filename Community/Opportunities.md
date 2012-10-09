@@ -2,6 +2,11 @@
 [the email thread]: https://groups.google.com/group/simple-build-tool/browse_thread/thread/7761f8b2ce51f02c/129064ea836c9baf
 [advanced test interface and runner]: https://groups.google.com/group/simple-build-tool/browse_thread/thread/f5a5fe06bbf3f006/d771009d407d5765
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Community/Opportunities>.
+
 # Opportunites (Round 2)
 
 Below is a running list of potential areas of contribution.  This list may become out of date quickly, so you may want to check on the mailing list if you are interested in a specific topic.

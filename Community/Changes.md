@@ -1,3 +1,8 @@
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Community/Changes>.
+
 ### 0.12.0 to 0.12.1 (unreleased)
 
 Dependency management fixes:

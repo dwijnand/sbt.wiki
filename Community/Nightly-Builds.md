@@ -1,5 +1,10 @@
 [sbt-launch]: http://repo.typesafe.com/typesafe/ivy-snapshots/org.scala-sbt/sbt-launch/
 
+# Documentation has moved
+
+The documentation for sbt has moved to <http://scala-sbt.org>.
+The new location for this page is <http://scala-sbt.org/release/docs/Community/Nightly-Builds>.
+
 # Nightly Builds
 
 Nightly builds are currently being published to <http://repo.typesafe.com/typesafe/ivy-snapshots/>.
