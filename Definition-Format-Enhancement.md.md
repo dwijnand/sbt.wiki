@@ -443,4 +443,4 @@ Enter your alternative proposals and comments in a new section (use `## Your hea
 
 ## Discussion of Goals
 
-- No. 7 single- versus multi-lines. The back ticks are horrible and will cause a storm of malice and hatred no greater than the current discontent with blank lines. I see no advantage over the blank lines which work fine and do not look ugly.
+- No. 7 single- versus multi-lines. The back ticks are horrible and will cause a storm of malice and hatred greater than the current discontent with blank lines. I see no advantage over the blank lines which work fine and do not look ugly.
