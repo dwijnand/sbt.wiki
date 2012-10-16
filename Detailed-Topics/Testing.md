@@ -365,7 +365,7 @@ The tests to run in parallel would be run with `test` and the ones to run in ser
 Support for JUnit is provided by [junit-interface].  To add JUnit support into your project, add the junit-interface dependency in your project's main build.sbt file.
 
 ```scala
-libraryDependencies += "com.novocode" % "junit-interface" % "0.8" % "test->default"
+libraryDependencies += "com.novocode" % "junit-interface" % "0.10-M1" % "test"
 ```
 
 # Extensions
