@@ -1,3 +1,5 @@
+# Update Report
+
 [sbt.UpdateReport]: http://harrah.github.com/xsbt/latest/api/sbt/UpdateReport.html
 [DependencyFilter]: http://harrah.github.com/xsbt/latest/api/sbt/DependencyFilter.html
 [ConfigurationFilter]: http://harrah.github.com/xsbt/latest/api/sbt/ConfigurationFilter.html

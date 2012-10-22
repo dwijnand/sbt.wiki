@@ -2,6 +2,8 @@
 [Artifact API]: http://harrah.github.com/xsbt/latest/api/sbt/Artifact$.html
 [SettingsDefinition]: http://harrah.github.com/xsbt/latest/api/#sbt.Init$SettingsDefinition
 
+# Artifacts
+
 # Documentation has moved
 
 The documentation for sbt has moved to <http://scala-sbt.org>.

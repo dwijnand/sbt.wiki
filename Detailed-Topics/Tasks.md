@@ -3,6 +3,8 @@
 [Incomplete]: https://github.com/harrah/xsbt/latest/api/sbt/Incomplete.html
 [Result]: https://github.com/harrah/xsbt/latest/api/sbt/Result.html
 
+# Tasks
+
 # Documentation has moved
 
 The documentation for sbt has moved to <http://scala-sbt.org>.

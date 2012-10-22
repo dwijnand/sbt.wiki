@@ -26,10 +26,12 @@
 
 # Frequently Asked Questions
 
-## Docucmentation has moved
+# Documentation has moved
 
 The documentation for sbt has moved to <http://scala-sbt.org>.
 The new location for the FAQ is <http://scala-sbt.org/release/docs/faq>.
+
+# Frequently Asked Questions
 
 ## Project Information
 

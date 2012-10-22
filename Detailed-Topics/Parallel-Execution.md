@@ -1,5 +1,7 @@
 [sbt.ConcurrentRestrictions]: https://github.com/harrah/xsbt/blob/v0.12.0/tasks/ConcurrentRestrictions.scala
 
+# Task ordering
+
 # Documentation has moved
 
 The documentation for sbt has moved to <http://scala-sbt.org>.

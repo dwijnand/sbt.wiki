@@ -1,5 +1,7 @@
 [Attributed]: http://harrah.github.com/xsbt/latest/api/sbt/Attributed.html
 
+# Classpaths, sources, and resources
+
 # Documentation has moved
 
 The documentation for sbt has moved to <http://scala-sbt.org>.

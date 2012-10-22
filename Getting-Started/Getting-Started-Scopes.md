@@ -2,6 +2,8 @@
 http://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html#Dependency_Scope
 "Maven scopes"
 
+# Scopes
+
 # Documentation has moved
 
 The documentation for sbt has moved to <http://scala-sbt.org>.

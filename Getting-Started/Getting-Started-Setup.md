@@ -1,5 +1,7 @@
 [sbt-launch.jar]: http://typesafe.artifactoryonline.com/typesafe/ivy-releases/org.scala-sbt/sbt-launch/0.12.0/sbt-launch.jar
 
+# Setup
+
 # Documentation has moved
 
 The documentation for sbt has moved to <http://scala-sbt.org>.

@@ -2,6 +2,8 @@
 [Defaults]: http://harrah.github.com/xsbt/latest/sxr/Defaults.scala.html "Defaults.scala"
 [IO]: http://harrah.github.com/xsbt/latest/api/index.html#sbt.IO$ "IO object"
 
+# Custom Settings and Tasks
+
 # Documentation has moved
 
 The documentation for sbt has moved to <http://scala-sbt.org>.

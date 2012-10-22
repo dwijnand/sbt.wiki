@@ -7,6 +7,8 @@
 [specs]: http://code.google.com/p/specs/
 [ScalaTest]: http://www.scalatest.org/
 
+# Library Dependencies
+
 # Documentation has moved
 
 The documentation for sbt has moved to <http://scala-sbt.org>.

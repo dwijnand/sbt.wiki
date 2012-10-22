@@ -1,3 +1,5 @@
+# Settings Core
+
 [Global]: http://harrah.github.com/xsbt/latest/api/sbt/Global$.html
 [This]: http://harrah.github.com/xsbt/latest/api/sbt/This$.html
 [Select]: http://harrah.github.com/xsbt/latest/api/sbt/Select.html

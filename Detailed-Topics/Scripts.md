@@ -2,6 +2,8 @@
 [conscript]: https://github.com/n8han/conscript
 [setup script]: https://github.com/paulp/xsbtscript
 
+# Scripts, REPL, and Dependencies
+
 # Documentation has moved
 
 The documentation for sbt has moved to <http://scala-sbt.org>.

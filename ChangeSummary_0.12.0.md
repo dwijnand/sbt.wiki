@@ -1,3 +1,5 @@
+# 0.12.0 Changes
+
 [#274]: https://github.com/harrah/xsbt/pull/274
 [#304]: https://github.com/harrah/xsbt/issues/304
 [#315]: https://github.com/harrah/xsbt/issues/315

@@ -5,6 +5,8 @@
 [Path]: http://harrah.github.com/xsbt/latest/api/sbt/Path$.html
 [IO]: http://harrah.github.com/xsbt/latest/api/sbt/IO$.html
 
+# Paths
+
 # Documentation has moved
 
 The documentation for sbt has moved to <http://scala-sbt.org>.

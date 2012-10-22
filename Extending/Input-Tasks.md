@@ -1,3 +1,5 @@
+# Input Tasks
+
 [InputTask.apply]: http://harrah.github.com/xsbt/latest/api/sbt/InputTask$.html
 
 # Documentation has moved

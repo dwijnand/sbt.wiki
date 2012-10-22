@@ -1,3 +1,5 @@
+# Mapping Files
+
 [Path]: http://harrah.github.com/xsbt/latest/api/sbt/Path$.html
 [PathFinder]: http://harrah.github.com/xsbt/latest/api/sbt/PathFinder.html
 

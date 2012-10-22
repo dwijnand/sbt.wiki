@@ -1,3 +1,5 @@
+# Commands
+
 [State]: http://harrah.github.com/xsbt/latest/api/sbt/State.html
 [Command.scala]: http://harrah.github.com/xsbt/latest/sxr/Command.scala.html#10761
 

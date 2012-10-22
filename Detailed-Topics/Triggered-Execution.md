@@ -1,3 +1,5 @@
+# Triggered Execution
+
 [web plugin]: https://github.com/siasia/xsbt-web-plugin
 
 # Documentation has moved

@@ -1,3 +1,5 @@
+# Getting Started Summary
+
 # Documentation has moved
 
 The documentation for sbt has moved to <http://scala-sbt.org>.

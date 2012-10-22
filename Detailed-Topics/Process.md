@@ -1,5 +1,7 @@
 [ProcessBuilder API]: http://harrah.github.com/xsbt/latest/api/sbt/ProcessBuilder.html
 
+# External Processes
+
 # Documentation has moved
 
 The documentation for sbt has moved to <http://scala-sbt.org>.

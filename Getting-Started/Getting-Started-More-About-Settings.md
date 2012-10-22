@@ -1,6 +1,8 @@
 [Keys]: http://harrah.github.com/xsbt/latest/sxr/Keys.scala.html "Keys.scala"
 [ScopedSetting]: http://harrah.github.com/xsbt/latest/api/sbt/ScopedSetting.html
 
+# More Kinds of Setting
+
 # Documentation has moved
 
 The documentation for sbt has moved to <http://scala-sbt.org>.

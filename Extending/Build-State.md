@@ -1,3 +1,5 @@
+# State and actions
+
 [State]: http://harrah.github.com/xsbt/latest/api/sbt/State$.html
 [Extracted]: http://harrah.github.com/xsbt/latest/api/sbt/Extracted.html
 [Keys]: http://harrah.github.com/xsbt/latest/api/sbt/Keys$.html

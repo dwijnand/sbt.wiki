@@ -1,3 +1,5 @@
+# Creating Command Line Applications Using sbt
+
 [xsbti.AppMain]: http://harrah.github.com/xsbt/latest/api/xsbti/AppMain.html
 
 # Documentation has moved

@@ -13,6 +13,8 @@
 [url factory]: http://harrah.github.com/xsbt/latest/api/sbt/Resolver$$url$.html
 [URLRepository API]: http://harrah.github.com/xsbt/latest/api/sbt/URLRepository.html
 
+# Resolvers
+
 # Documentation has moved
 
 The documentation for sbt has moved to <http://scala-sbt.org>.

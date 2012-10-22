@@ -30,6 +30,8 @@
 [State]: http://harrah.github.com/xsbt/latest/api/sbt/State.html
 [Task]: http://harrah.github.com/xsbt/latest/api/sbt/Task.html
 
+# Index
+
 # Documentation has moved
 
 The documentation for sbt has moved to <http://scala-sbt.org>.
