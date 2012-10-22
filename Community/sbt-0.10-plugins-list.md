@@ -91,7 +91,6 @@ The purpose of this page is to aid developers in finding plugins that work with 
 * xsbt-hginfo (Generate Scala source code for Mercurial repository information): https://bitbucket.org/lukas_pustina/xsbt-hginfo
 * sbt-scalashim (Generate Scala shim like `sys.error`): https://github.com/sbt/sbt-scalashim
 * sbtend (Generate Java source code from [xtend](http://www.eclipse.org/xtend/) ): https://github.com/xuwei-k/sbtend
-* pttrt (Pass data from compile-time to run-time in one line): https://github.com/Atry/pttrt
 
 ### Database plugins
 
