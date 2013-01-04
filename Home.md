@@ -1,8 +1,8 @@
-sbt is a build tool for Scala and Java projects that aims to do the basics well. It requires Java 1.6 or later.
+This wiki is for developer documentation, proposals, and similar pages.
+See [Pages] for the list of current pages.
 
-# Documentation has moved
-
-The documentation for sbt is now located at <http://scala-sbt.org>.
+The user documentation for sbt is located at <http://scala-sbt.org>.
 Please see the sbt [README] for editing instructions.
 
-[README]: https://github.com/harrah/xsbt
+[README]: https://github.com/sbt/sbt
+[Pages]: https://github.com/sbt/sbt/wiki/_pages
