@@ -1,3 +1,9 @@
+# Definition Format Enhancement
+
+
+**Note**: this enhancement was **not** accepted.  It remains here for the record.
+
+
 # Purpose/Goals
 
    1. Integrate project/build.properties into build.sbt
