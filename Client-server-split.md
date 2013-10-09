@@ -73,6 +73,12 @@ probably self-destruct when all clients are gone.
 
 [Discussion of solutions](https://github.com/sbt/sbt/wiki/Client-server-discovery-lifecycle)
 
+### Problem: client-server communication machinery
+
+What is the general shape of client-server communication? REST or WebSocket or custom protocol? Is there any "handshake" information? What sorts of messages can be sent?
+
+[Discussion of solutions](https://github.com/sbt/sbt/wiki/Client-server-communication)
+
 ### Problem: long-running tasks block the build server
 
 Some tasks are "infinite" (such as `run`), hanging around until
