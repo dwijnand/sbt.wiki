@@ -8,9 +8,24 @@ With sbt 0.13 we have a drastic improvement to the .sbt format of sbt.  We now h
   - `val`, `def` "definitions"  **new in 0.13**
   - expressions which return `Setting[_]` or `Seq[Setting[_]]`
 
-The translation of .sbt files into scala modules (used to compile) is a bit elegant, but relatively straightforward from the above:
+The translation of .sbt files into scala modules (used to compile) is a bit elegant, but relatively straightforward from the above.  Here's the basic grammer which is followed:
 
-TODO - dump info from mark's head into here as needed.
+```
+ ("import" -> scalac.importClause ... )*
+ repsep( definitionsOrSetting, blankLine)
+
+ definitionsOrSetting = definition | setting
+ definition = (("val"|"lazy val"|"def") -> scalac.nonLocalDefOrDcl ... )+
+ setting = scalac.expr
+```
+
+First, sbt keys off of lines starting with "import", which are listed at the top of the file only.  It parses these with scalac's importClause.  These are combined with any automatic imports: there are some hard-coded ones like sbt._ and Keys._ and then there are ones from Plugins.
+
+Then, each definition block is parsed.  This is scalac's `(nonLocalDefOrDecl ~ acceptStatSepOpt)+`.  These are combined into a common synthetic module and compiled.
+
+Finally, the settings are compiled with the above imports + an import for the module containing the definitions.  Each setting gets its own module.
+
+In sbt, the parts of the process (each definition block and setting) are cached by the hash of the piece, the imports, the compiler settings, etc...  Each setting gets its own module and thus its own class files.  So, a setting that has already been processed doesn't require starting up the compiler.  This avoids starting up the compiler in many situations, including the most common case where nothing has changed of course.  It also allows incrementally processing the files, so that only what has changed needs handling.
 
 # Arising issues
 
