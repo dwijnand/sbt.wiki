@@ -71,6 +71,8 @@ location of the build server inside each project directory.
 Appropriate locking should be used. The build server should
 probably self-destruct when all clients are gone.
 
+[Discussion of solutions](https://github.com/sbt/sbt/wiki/Client-server-discovery-lifecycle)
+
 ### Problem: long-running tasks block the build server
 
 Some tasks are "infinite" (such as `run`), hanging around until
