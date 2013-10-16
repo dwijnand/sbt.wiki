@@ -120,7 +120,7 @@ public interface ServerMain {
    *    localhost/127.0.0.1/::1 addresses are supported in the URI. Any other return value will
    *    cause this service to be shutdown.
    */
-  public java.net.URI start(AppConfiguration configuration);
+  public java.net.URI start(ServerConfiguration configuration);
 }
 ```
 
