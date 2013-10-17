@@ -1,5 +1,7 @@
 How should the [server](https://github.com/sbt/sbt/wiki/Client-server-split) be discovered, started, and shut down?
 
+[Discussion thread on sbt-dev](https://groups.google.com/d/msg/sbt-dev/1TvYrLF4ExU/6wya7_rXdH4J)
+
 ## Some Objectives
 
 * Clients should auto-start the server as needed
