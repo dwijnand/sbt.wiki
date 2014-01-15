@@ -110,6 +110,14 @@ trait SbtClient extends Closeable {
 }
 ```
 
+# Various Data Classes
+
+```scala
+package sbt.api
+case class ProjectReference(build: URI, name: String)
+case class MinimalBuildStructure(builds: Seq[URI], projects: Seq[ProjectReference])
+```
+
 # Various helper classes
 
 Subscription
