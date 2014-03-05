@@ -83,7 +83,7 @@ error: publishSigned is not defined on project 'root'.
        This tasks is defined by the 'SbtPgp' plugin but was not enabled.
        To enable, please add the following nature(s_:
        * "PublishedProject"
-
+```
 
 ## User Story:  User wants to adjust the ordering of automatically included settings
 
