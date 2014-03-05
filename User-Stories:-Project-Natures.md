@@ -21,7 +21,7 @@ User takes his existing `build.sbt` file:
 ```scala
 val lib = project
 
-val web = project.natures(Web, Play).dependsOn(lib) // scala is default
+val web = project.addPlugins(Web, PlayPlugin).dependsOn(lib) // scala is default
 ```
 
 And declares the root project to be a no-nature project which aggregates the others:
@@ -29,7 +29,7 @@ And declares the root project to be a no-nature project which aggregates the oth
 ```scala
 val lib = project
 
-val web = project.natures(Web, Play).dependsOn(lib)
+val web = project.addPlugins(Web, PlayPlugin).dependsOn(lib)
 
 val root = Project("root", file("."), natures=Nil).aggregate(lib,web)
 ```
@@ -84,3 +84,7 @@ error: publishSigned is not defined on project 'root'.
        To enable, please add the following nature(s_:
        * "PublishedProject"
 
+
+## User Story:  User wants to adjust the ordering of automatically included settings
+
+TODO - Write up.
