@@ -85,6 +85,28 @@ error: publishSigned is not defined on project 'root'.
        * "PublishedProject"
 ```
 
-## User Story:  User wants to adjust the ordering of automatically included settings
+## User Story:  User wants to ensure plugin XYZ has its settings loaded last
 
-TODO - Write up.
+User adds the following to their `build.sbt`:
+
+```scala
+import AddSettings._
+
+val autoPluginsExceptXYZ =
+  plugins {
+    case x: AutoPlugin => x != XYZ
+    case _ => fasle
+  }
+
+val enableXYZ = plugins(_ == XYZ)
+
+val important = project.autoSettings(autoPluginsExceptXYZ, enableXYZ, projectSettings, defaultSbtFiles, userSettings)
+```
+
+This would ensure the following setting order:
+
+1. All auto plugins enabled for the project except the XYZ plugin
+2. The XYZ plugin specficially
+3. The settings configured via Build.scala files directly on project instances
+4. Any .sbt files found in the baseDirectory of the build.
+5. Any settings found in .sbt files of the User's sbt home (`~/.sbt/0.13`)
