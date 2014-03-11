@@ -48,7 +48,7 @@ version := "1.0"
 
 sbtPlugin := true
 
-addSbtPlugin("com.typesafe.play" % "sbt-plugin % "2.3.0")
+addSbtPlugin("com.typesafe.play" % "sbt-plugin" % "2.3.0")
 ```
  
 2. The user declares his plugin settings via the `AutoPlugin` interface.  This will ensure that the PlayPlugin is enabled for a project before adding its own settings.
