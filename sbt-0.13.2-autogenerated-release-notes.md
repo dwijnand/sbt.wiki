@@ -60,3 +60,52 @@ Issue(s) | Commit | Message
 [823](https://github.com/sbt/sbt/issues/823) [823](https://github.com/sbt/sbt/issues/823) | [55110a276f](https://github.com/sbt/sbt/commit/55110a276f) | <notextile>Fix unstable existential type names bug.</notextile>
  | [0cbe2804e7](https://github.com/sbt/sbt/commit/0cbe2804e7) | <notextile>Fix serialization in Sync.</notextile>
  | [76df886464](https://github.com/sbt/sbt/commit/76df886464) | <notextile>Fix formatting of inline code samples which are pluralized</notextile>
+
+
+
+
+#### A big thank you to all the contributors!
+
+\# | Author
+---: | ---
+56 | <notextile>Grzegorz Kossakowski</notextile>
+38 | <notextile>Mark Harrah</notextile>
+23 | <notextile>Josh Suereth</notextile>
+10 | <notextile>Dan Sanduleac</notextile>
+8 | <notextile>Jason Zaugg</notextile>
+5 | <notextile>Benjy</notextile>
+5 | <notextile>Bruno Bieth</notextile>
+4 | <notextile>Martin Duhem</notextile>
+4 | <notextile>William Benton</notextile>
+3 | <notextile>Luca Milanesio</notextile>
+3 | <notextile>James Roper</notextile>
+3 | <notextile>Eugene Yokota</notextile>
+3 | <notextile>Taro L. Saito</notextile>
+3 | <notextile>Heikki Vesalainen</notextile>
+2 | <notextile>Suzanne Hamilton</notextile>
+2 | <notextile>Jens Halm</notextile>
+2 | <notextile>Ivar Abrahamsen</notextile>
+2 | <notextile>Christian Dedie</notextile>
+2 | <notextile>sam</notextile>
+2 | <notextile>Anthony Whitford</notextile>
+2 | <notextile>Jacek Laskowski</notextile>
+2 | <notextile>Simeon H.K. Fitch</notextile>
+1 | <notextile>Pierre DAL-PRA</notextile>
+1 | <notextile>Roch Delsalle</notextile>
+1 | <notextile>Ngoc Dao</notextile>
+1 | <notextile>xuwei-k</notextile>
+1 | <notextile>Paolo G. Giarrusso</notextile>
+1 | <notextile>drdamour</notextile>
+1 | <notextile>Eugene Platonov</notextile>
+1 | <notextile>Alexey Alekhin</notextile>
+1 | <notextile>Heejong Lee</notextile>
+1 | <notextile>kalmanb</notextile>
+1 | <notextile>Antoine Gourlay</notextile>
+1 | <notextile>David Hotham</notextile>
+1 | <notextile>Henri Kerola</notextile>
+1 | <notextile>Charles Feduke</notextile>
+1 | <notextile>Michael Schmitz</notextile>
+1 | <notextile>Patrick Kaeding</notextile>
+1 | <notextile>Cody Allen</notextile>
+1 | <notextile>KAWACHI Takashi</notextile>
+1 | <notextile>Ikenna Nwaiwu</notextile>
