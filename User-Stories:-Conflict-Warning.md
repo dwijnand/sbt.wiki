@@ -143,3 +143,15 @@ When the first time Alice runs `clean` and `compile` or `update` on `app` projec
 ```
 
 The Scala libraries can be differentiated because many of them append Scala binary version, which is denoted as `%%` in the libraryDependencies. In those cases, the first two segments should be used regardless of zero.
+
+## User Story: Warn if transitive dependencies include suspect binary incompatibilities of cross versioned Scala libs
+
+As a variant of the above story, sbt should be able to detect potential binary incompatibilities among the cross versioned library and non-cross versioned one as follows:
+
+```scala
+libraryDependencies ++= Seq(
+  "com.typesafe.akka" %% "akka-actor" % "2.2.1",
+  "com.typesafe.akka" % "akka-actor" % "2.0.1"
+)
+```
+
