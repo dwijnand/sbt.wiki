@@ -1,6 +1,11 @@
   [1200]: https://github.com/sbt/sbt/issues/1200
   [1201]: https://github.com/sbt/sbt/issues/1201
   [22551430]: http://stackoverflow.com/questions/22551430
+  [top100]: http://www.takipiblog.com/2013/12/26/the-top-100-most-popular-scala-libraries-based-on-10000-github-projects/
+  [scalatest212]: http://www.scalatest.org/release_notes/2.1.2
+  [play22]: http://www.playframework.com/documentation/2.2.x/Migration22
+  [specs2changes]: http://notes.implicit.ly/tagged/specs2
+  [akka23]: http://doc.akka.io/docs/akka/2.3.2/project/migration-guide-2.2.x-2.3.x.html
 
 This is a more detailed spec on [sbt#1200 shell should display all evicted libraries on start up][1200], which was inspired by [StackOverflow#22551430 In SBT 0.13, does scalaVersion still control the version of scala used for compile, run and test?][22551430] Meet Alice, a build user. She is using future version of sbt.
 
@@ -94,3 +99,44 @@ Ivy resolution report includes the parent's name:
 				</artifacts>
 			</revision>
 ```
+
+## User Story: Warn if transitive dependencies include suspect binary incompatibilities of Scala libs
+
+Alice realized that unlike Java libraries Scala libraries break binary compatibility at the minor version updates. In fact the naming of major.minor.patch often doesn't apply to Scala libraries. Here are some samplings from [Top 100 Most popular Scala libraries][top100]:
+
+- [ScalaTest 2.1.2][scalatest212] It appears that ScalaTest 2.0.x is source compat, but not bincompat. "However, 2.1.2 is binary compatible with 2.1.0 and 2.1.1"
+- [Play 2.2][play22] It appears that Play 2.2 is not compat with Play 2.0 in any way.
+- Not sure about [Specs2][specs2changes], but I suspect 2.x and 2.0 are not binary compat.
+- [Akka 2.3][akka23] It appears that Akka 2.3 is not compat with Akka 2.0 in any way.
+
+Let's say Alice uses Akka Actor 2.2.4 and 2.3.2.
+
+```scala
+lazy val util = (project in file("util")).
+  settings(
+    libraryDependencies ++= Seq(
+      "commons-io" % "commons-io" % "1.4",
+      "com.typesafe.akka" %% "akka-actor" % "2.2.4"
+    )
+  )
+
+lazy val app = (project in file("app")).
+  settings(
+    libraryDependencies ++= Seq(
+      "commons-io" % "commons-io" % "2.4",
+      "com.typesafe.akka" %% "akka-actor" % "2.3.2"
+    )
+  ).
+  dependsOn(util)
+```
+
+When the first time Alice runs `clean` and `compile` or `update` on `app` project, sbt detects that there's a potentially binary incompatible libraries in her project's dependencies graph, and displays a warning indicating that the source of the dependencies is her build:
+
+```
+[warn] There may be incompatibilities among your library dependencies.
+[warn] Here are the libraries that were evicted:
+[warn] - commons-io:commons-io:1.4 (parent: util_2.10) -> 2.4
+[warn] - com.typesafe.akka:akka-actor_2.10:2.2.4 (parent: util_2.10) -> 2.3.2
+```
+
+The Scala libraries can be differentiated because many of them append Scala binary version, which is denoted as `%%` in the libraryDependencies. In those cases, the first two segments should be used regardless of zero.
