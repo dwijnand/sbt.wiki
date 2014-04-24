@@ -155,3 +155,20 @@ libraryDependencies ++= Seq(
 )
 ```
 
+## User Story: Customize binary incompatibility strategy
+
+Alice realized she can utilize incompatibility report to streamline her internal organization's library usage. Alice can customize incompatibility algorithm based on `ModuleID` of the library.
+
+```scala
+def fullCheck(ModuleID, ModuleID): Level = ???
+
+incompatibilityDetection := {
+  val old = incompatibilityDetection.value
+  {
+    case ModuleID(organization: String, _, _, _, _, _, _, _, _, _, _) => fullCheck
+    case x => old(x)
+  }
+}
+```
+
+
