@@ -165,7 +165,7 @@ def fullCheck(ModuleID, ModuleID): Level = ???
 incompatibilityDetection := {
   val old = incompatibilityDetection.value
   {
-    case ModuleID(organization: String, _, _, _, _, _, _, _, _, _, _) => fullCheck
+    case ModuleID("com.example.internal", _, _, _, _, _, _, _, _, _, _) => fullCheck
     case x => old(x)
   }
 }
