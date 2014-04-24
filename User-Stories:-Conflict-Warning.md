@@ -43,3 +43,16 @@ When the first time Alice runs `clean` and `compile` or `update`, sbt detects th
 [warn] Here are the libraries that were evicted:
 [warn] - commons-io:commons-io:1.4 (parent: p1) -> 2.4
 ```
+
+### Note
+
+Parent info is available as "caller" in ivy resolution report:
+
+```xml
+			<revision name="1.4" evicted="latest-revision" evicted-reason="" downloaded="false" searched="false" conf="default(compile), default, compile, runtime, master" position="-1">
+				<evicted-by rev="2.4"/>
+				<caller organisation="p1" name="p1_2.10" conf="compile" rev="1.4" rev-constraint-default="1.4" rev-constraint-dynamic="1.4" callerrev="0.1-SNAPSHOT"/>
+				<artifacts>
+				</artifacts>
+			</revision>
+```
