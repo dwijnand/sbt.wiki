@@ -102,7 +102,7 @@ Ivy resolution report includes the parent's name:
 
 ## User Story: Warn if transitive dependencies include suspect binary incompatibilities of Scala libs
 
-Alice realized that unlike Java libraries Scala libraries break binary compatibility at the minor version updates. In fact the naming of major.minor.patch often doesn't apply to Scala libraries. Here are some samplings from [Top 100 Most popular Scala libraries][top100]:
+Alice realized that unlike Java libraries Scala libraries break binary compatibility at the minor version updates. In fact generally accepted naming of `major.minor.patch` often doesn't apply to Scala libraries. Here are some samplings from [Top 100 Most popular Scala libraries][top100]:
 
 - [ScalaTest 2.1.2][scalatest212] It appears that ScalaTest 2.0.x is source compat, but not bincompat. "However, 2.1.2 is binary compatible with 2.1.0 and 2.1.1"
 - [Play 2.2][play22] It appears that Play 2.2 is not compat with Play 2.0 in any way.
