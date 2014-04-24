@@ -1,0 +1,26 @@
+  [1200]: https://github.com/sbt/sbt/issues/1200
+  [1201]: https://github.com/sbt/sbt/issues/1201
+  [22551430]: http://stackoverflow.com/questions/22551430
+
+This is a more detailed spec on [sbt#1200 shell should display all evicted libraries on start up][1200], which was inspired by [StackOverflow#22551430 In SBT 0.13, does scalaVersion still control the version of scala used for compile, run and test?] Meet Alice, a build user. She is using future version of sbt.
+
+## User Story: Warn if scalaVersion is no longer effective
+
+Alice specifies her `scalaVersion` to 2.10.2. She also wants to use Akka 2.3.0.
+
+```scala
+scalaVersion := "2.10.2"
+
+libraryDependencies += "com.typesafe.akka" %% "akka-actor" % "2.3.0"
+```
+
+When the first time Alice runs `clean` and `compile` or `update`, sbt detects that `scalaVersion` specified by Alice is no longer in effect and displays a friendly warning:
+
+```
+[warn] scala version was updated by one of library dependencies:
+[warn] - org.scala-lang:scala-library 2.10.2 -> 2.10.3
+```
+
+This warning should apply to any of the libraries from "org.scala-lang" organization including reflection libraries, XML libraries etc.
+
+
