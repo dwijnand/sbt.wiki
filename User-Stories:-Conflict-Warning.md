@@ -41,7 +41,7 @@ When the first time Alice runs `clean` and `compile` or `update`, sbt detects th
 ```
 [warn] There may be incompatibilities among your library dependencies.
 [warn] Here are the libraries that were evicted:
-[warn] - commons-io:commons-io:1.4 (parent: p1) -> 2.4
+[warn] - commons-io:commons-io:1.4 (parent: p1_2.10) -> 2.4
 ```
 
 ### Note
@@ -52,6 +52,44 @@ Parent info is available as "caller" in ivy resolution report:
 			<revision name="1.4" evicted="latest-revision" evicted-reason="" downloaded="false" searched="false" conf="default(compile), default, compile, runtime, master" position="-1">
 				<evicted-by rev="2.4"/>
 				<caller organisation="p1" name="p1_2.10" conf="compile" rev="1.4" rev-constraint-default="1.4" rev-constraint-dynamic="1.4" callerrev="0.1-SNAPSHOT"/>
+				<artifacts>
+				</artifacts>
+			</revision>
+```
+
+## User Story: Warn if transitive dependencies include suspect binary incompatibilities of Java libs
+
+As the project is getting bigger, Alice decides to split it up into two parts.
+
+```scala
+lazy val util = (project in file("util")).
+  settings(
+    libraryDependencies += "commons-io" % "commons-io" % "1.4"
+  )
+
+lazy val app = (project in file("app")).
+  settings(
+    libraryDependencies += "commons-io" % "commons-io" % "2.4"
+  ).
+  dependsOn(util)
+```
+
+When the first time Alice runs `clean` and `compile` or `update` on `app` project, sbt detects that there's a potentially binary incompatible libraries in her project's dependencies graph, and displays a warning indicating that the source of the dependencies is her build:
+
+```
+[warn] There may be incompatibilities among your library dependencies.
+[warn] Here are the libraries that were evicted:
+[warn] - commons-io:commons-io:1.4 (parent: util_2.10) -> 2.4
+```
+
+### Note
+
+Ivy resolution report includes the parent's name:
+
+```xml
+			<revision name="1.4" evicted="latest-revision" evicted-reason="" downloaded="false" searched="false" conf="default(compile)" position="-1">
+				<evicted-by rev="2.4"/>
+				<caller organisation="util" name="util_2.10" conf="compile" rev="1.4" rev-constraint-default="1.4" rev-constraint-dynamic="1.4" callerrev="0.1-SNAPSHOT"/>
 				<artifacts>
 				</artifacts>
 			</revision>
