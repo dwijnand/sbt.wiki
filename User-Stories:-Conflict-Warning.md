@@ -49,6 +49,8 @@ When the first time Alice runs `clean` and `compile` or `update`, sbt detects th
 [warn] - commons-io:commons-io:1.4 (parent: p1_2.10) -> 2.4
 ```
 
+Here we make an assumption that first non-zero segment is different, it's a suspect for binary incompatibility.
+
 ### Note
 
 Parent info is available as "caller" in ivy resolution report:
