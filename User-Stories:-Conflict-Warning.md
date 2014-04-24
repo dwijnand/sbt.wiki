@@ -104,12 +104,13 @@ Ivy resolution report includes the parent's name:
 
 Alice realizes that Scala libraries break binary compatibility at the minor version updates, unlike Java libraries. In fact, generally accepted naming of `major.minor.patch` often doesn't apply to Scala libraries at all. Here are some samplings from [Top 100 Most popular Scala libraries][top100]:
 
+- Scala standard libraries 2.10.x are binary compatible with 2.10.0, but not with 2.9 or 2.8.
 - [ScalaTest 2.1.2][scalatest212] It appears that ScalaTest 2.0.x is source compat, but not bincompat. "However, 2.1.2 is binary compatible with 2.1.0 and 2.1.1"
 - [Play 2.2][play22] It appears that Play 2.2 is not compat with Play 2.0 in any way.
 - Not sure about [Specs2][specs2changes], but I suspect 2.x and 2.0 are not binary compat.
 - [Akka 2.3][akka23] It appears that Akka 2.3 is not compat with Akka 2.0 in any way.
 
-Let's say Alice uses Akka Actor 2.2.4 and 2.3.2.
+Why are they all 2.x? Let's say Alice uses Akka Actor 2.2.4 and 2.3.2.
 
 ```scala
 lazy val util = (project in file("util")).
