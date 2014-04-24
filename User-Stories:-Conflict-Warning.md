@@ -2,7 +2,7 @@
   [1201]: https://github.com/sbt/sbt/issues/1201
   [22551430]: http://stackoverflow.com/questions/22551430
 
-This is a more detailed spec on [sbt#1200 shell should display all evicted libraries on start up][1200], which was inspired by [StackOverflow#22551430 In SBT 0.13, does scalaVersion still control the version of scala used for compile, run and test?] Meet Alice, a build user. She is using future version of sbt.
+This is a more detailed spec on [sbt#1200 shell should display all evicted libraries on start up][1200], which was inspired by [StackOverflow#22551430 In SBT 0.13, does scalaVersion still control the version of scala used for compile, run and test?][22551430] Meet Alice, a build user. She is using future version of sbt.
 
 ## User Story: Warn if scalaVersion is no longer effective
 
