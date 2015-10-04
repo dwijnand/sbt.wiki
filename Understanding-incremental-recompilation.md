@@ -3,7 +3,7 @@
 # Documentation has moved
 
 The documentation for sbt has moved to <http://scala-sbt.org>.
-The new location for this page is <http://scala-sbt.org/release/docs/Detailed-Topics/Understanding-incremental-recompilation>.
+The new location for this page is <http://www.scala-sbt.org/0.13/docs/Understanding-Recompilation.html>.
 
 ## Introduction
 
