@@ -16,3 +16,7 @@ https://github.com/sbt/librarymanagement/releases
 0.1.0-M7
 
 ### incrementalcompiler
+
+https://github.com/sbt/incrementalcompiler/releases
+
+v0.1.0-M2 
