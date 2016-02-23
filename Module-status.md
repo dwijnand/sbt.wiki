@@ -11,4 +11,8 @@ A lot of action around util. currently 0.1.0-M8
 
 ### librarymanagement
 
+https://github.com/sbt/librarymanagement/releases
+
+0.1.0-M7
+
 ### incrementalcompiler
