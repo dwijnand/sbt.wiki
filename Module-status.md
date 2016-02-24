@@ -28,4 +28,4 @@ https://github.com/sbt/incrementalcompiler/pulls
 
 https://github.com/sbt/incrementalcompiler/releases
 
-v0.1.0-M2 
+v0.1.0-M3
