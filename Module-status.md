@@ -12,7 +12,7 @@ https://github.com/sbt/util/pulls
 
 https://github.com/sbt/util/releases
 
-A lot of action around util. currently 0.1.0-M9
+A lot of action around util. currently 0.1.0-M11
 
 ### librarymanagement
 
