@@ -4,7 +4,7 @@ https://github.com/sbt/io/pulls
 
 https://github.com/sbt/io/releases
 
-currently stuck at 1.0.0-M4
+currently stuck at 1.0.0-M5
 
 ### util
 
