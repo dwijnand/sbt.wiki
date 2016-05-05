@@ -20,12 +20,12 @@ https://github.com/sbt/librarymanagement/pulls
 
 https://github.com/sbt/librarymanagement/releases
 
-0.1.0-M7
+0.1.0-M8
 
-### incrementalcompiler
+### zinc
 
-https://github.com/sbt/incrementalcompiler/pulls
+https://github.com/sbt/zinc/pulls
 
-https://github.com/sbt/incrementalcompiler/releases
+https://github.com/sbt/zinc/releases
 
 v0.1.0-M3
