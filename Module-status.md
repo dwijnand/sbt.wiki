@@ -28,4 +28,4 @@ https://github.com/sbt/zinc/pulls
 
 https://github.com/sbt/zinc/releases
 
-v0.1.0-M3
+v1.0.0-M1
