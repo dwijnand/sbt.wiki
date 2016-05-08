@@ -20,7 +20,7 @@ https://github.com/sbt/librarymanagement/pulls
 
 https://github.com/sbt/librarymanagement/releases
 
-0.1.0-M8
+0.1.0-M9
 
 ### zinc
 
