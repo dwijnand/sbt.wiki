@@ -4,7 +4,7 @@ https://github.com/sbt/io/pulls
 
 https://github.com/sbt/io/releases
 
-currently stuck at 1.0.0-M5
+currently stuck at 1.0.0-M6
 
 ### util
 
@@ -12,7 +12,7 @@ https://github.com/sbt/util/pulls
 
 https://github.com/sbt/util/releases
 
-A lot of action around util. currently 0.1.0-M12
+A lot of action around util. currently 0.1.0-M13
 
 ### librarymanagement
 
