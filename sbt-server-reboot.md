@@ -1,5 +1,12 @@
 # Wish list
 
+- access settings -- @jastice
+  - stringified setting value
+  - serialized value?
+- call any sbt task -- @jastice
+  - stringified output value
+  - serialized value?
+- setting/task inspections -- @jastice
 
 # ok, we're probably going to do it
 
