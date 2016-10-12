@@ -1,5 +1,6 @@
 # Wish list
 
+- list available settings, tasks, commands -- @jastice
 - access settings -- @jastice
   - stringified setting value
   - serialized value?
