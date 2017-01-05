@@ -1,31 +1,30 @@
-### io
+### [sbt/io](https://github.com/sbt/io)
 
-https://github.com/sbt/io/pulls
+* https://github.com/sbt/io/pulls
+* https://github.com/sbt/io/releases
+* https://bintray.com/sbt/maven-releases/io
+* 1.0.0-M9
 
-https://github.com/sbt/io/releases
+### [sbt/util](https://github.com/sbt/util)
 
-currently stuck at 1.0.0-M8
+* https://github.com/sbt/util/pulls
+* https://github.com/sbt/util/releases
+* https://bintray.com/sbt/maven-releases/util
+* 0.1.0-M17
 
-### util
+### [sbt/librarymanagement](https://github.com/sbt/librarymanagement)
 
-https://github.com/sbt/util/pulls
+* https://github.com/sbt/librarymanagement/pulls
+* https://github.com/sbt/librarymanagement/releases
+* https://bintray.com/sbt/maven-releases/librarymanagement
+* 0.1.0-X2
 
-https://github.com/sbt/util/releases
+### [sbt/zinc](https://github.com/sbt/zinc)
 
-A lot of action around util. currently 0.1.0-M16
+* https://github.com/sbt/zinc/pulls
+* https://github.com/sbt/zinc/releases
+* 1.0.0-X6
 
-### librarymanagement
+### Additional links/info
 
-https://github.com/sbt/librarymanagement/pulls
-
-https://github.com/sbt/librarymanagement/releases
-
-0.1.0-M11
-
-### zinc
-
-https://github.com/sbt/zinc/pulls
-
-https://github.com/sbt/zinc/releases
-
-v1.0.0-M2
+* https://bintray.com/sbt/notifications
