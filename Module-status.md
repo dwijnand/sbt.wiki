@@ -23,7 +23,7 @@
 
 * https://github.com/sbt/zinc/pulls
 * https://github.com/sbt/zinc/releases
-* 1.0.0-X7
+* 1.0.0-X8
 
 ### Additional links/info
 
