@@ -8,5 +8,6 @@ See [Pages] for the list of current pages.
 
 - [Module-status]
 
+[Module-status]: ../Module-status
 [README]: https://github.com/sbt/sbt
 [Pages]: https://github.com/sbt/sbt/wiki/_pages
