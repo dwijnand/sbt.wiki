@@ -17,7 +17,7 @@
 * https://github.com/sbt/librarymanagement/pulls
 * https://github.com/sbt/librarymanagement/releases
 * https://bintray.com/sbt/maven-releases/librarymanagement
-* 1.0.0-X4
+* 1.0.0-X5
 
 ### [sbt/zinc](https://github.com/sbt/zinc)
 
