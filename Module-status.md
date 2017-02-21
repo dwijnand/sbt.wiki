@@ -10,20 +10,21 @@
 * https://github.com/sbt/util/pulls
 * https://github.com/sbt/util/releases
 * https://bintray.com/sbt/maven-releases/util
-* 1.0.0-M18
+* 1.0.0-M19
 
 ### [sbt/librarymanagement](https://github.com/sbt/librarymanagement)
 
 * https://github.com/sbt/librarymanagement/pulls
 * https://github.com/sbt/librarymanagement/releases
 * https://bintray.com/sbt/maven-releases/librarymanagement
-* 1.0.0-X5
+* 1.0.0-X6
 
 ### [sbt/zinc](https://github.com/sbt/zinc)
 
 * https://github.com/sbt/zinc/pulls
 * https://github.com/sbt/zinc/releases
-* 1.0.0-X8
+* https://bintray.com/sbt/maven-releases/zinc
+* 1.0.0-X9
 
 ### Additional links/info
 
