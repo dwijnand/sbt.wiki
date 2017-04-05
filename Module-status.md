@@ -3,7 +3,7 @@
 * https://github.com/sbt/io/pulls
 * https://github.com/sbt/io/releases
 * https://bintray.com/sbt/maven-releases/io
-* 1.0.0-M9
+* 1.0.0-M10
 
 ### [sbt/util](https://github.com/sbt/util)
 
