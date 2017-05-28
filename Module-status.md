@@ -17,14 +17,14 @@
 * https://github.com/sbt/librarymanagement/pulls
 * https://github.com/sbt/librarymanagement/releases
 * https://bintray.com/sbt/maven-releases/librarymanagement
-* 1.0.0-X13
+* 1.0.0-X14
 
 ### [sbt/zinc](https://github.com/sbt/zinc)
 
 * https://github.com/sbt/zinc/pulls
 * https://github.com/sbt/zinc/releases
 * https://bintray.com/sbt/maven-releases/zinc
-* 1.0.0-X14
+* 1.0.0-X15
 
 ### Additional links/info
 
