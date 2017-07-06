@@ -10,7 +10,7 @@
 * https://github.com/sbt/util/pulls
 * https://github.com/sbt/util/releases
 * https://bintray.com/sbt/maven-releases/util
-* 1.0.0-M25
+* 1.0.0-M26
 
 ### [sbt/librarymanagement](https://github.com/sbt/librarymanagement)
 
