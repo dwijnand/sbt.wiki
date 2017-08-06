@@ -212,6 +212,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [PavelPenkov/sbt-notifications](https://github.com/PavelPenkov/sbt-notifications) | 5 |
 | [programmiersportgruppe/sbt-tabular-test-reporter](https://github.com/programmiersportgruppe/sbt-tabular-test-reporter) | 5 |
 | [hvesalai/sbt-mode](https://github.com/hvesalai/sbt-mode) | 5 |
+| [alonsodomin/sbt-spark](https://github.com/alonsodomin/sbt-spark) | 5 | https://github.com/alonsodomin/sbt-spark/pull/3
 | [sbt/sbt-scalashim](https://github.com/sbt/sbt-scalashim) | 4 |
 | [Atry/sbt-cppp](https://github.com/Atry/sbt-cppp) | 4 |
 | [Atry/pttrt](https://github.com/Atry/pttrt) | 4 |
