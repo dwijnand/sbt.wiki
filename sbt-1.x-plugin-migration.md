@@ -90,7 +90,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [skipoleschris/xsbt-cucumber-plugin](https://github.com/skipoleschris/xsbt-cucumber-plugin) | 54 |
 | [softprops/sbt-growl-plugin](https://github.com/softprops/sbt-growl-plugin) | 54 |
 | [sbt/sbt-dirty-money](https://github.com/sbt/sbt-dirty-money) | 53 |
-| [albuch/sbt-dependency-check](https://github.com/albuch/sbt-dependency-check) | 53 |
+| [albuch/sbt-dependency-check](https://github.com/albuch/sbt-dependency-check) | 53 | addSbtPlugin("net.vonbuchholtz" % "sbt-dependency-check" % "0.1.10")
 | [JetBrains/sbt-structure](https://github.com/JetBrains/sbt-structure) | 53 |
 | [ArpNetworking/sbt-typescript](https://github.com/ArpNetworking/sbt-typescript) | 52 |
 | [bytedeco/sbt-javacv](https://github.com/bytedeco/sbt-javacv) | 51 |
