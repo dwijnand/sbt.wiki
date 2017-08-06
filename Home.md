@@ -10,6 +10,6 @@ See [Pages] for the list of current pages.
 - [sbt 1.x plugin migration]
 
 [Module-status]: Module-status
-[sbt 1.x plugin migration]: sbt-1-plugin-migration
+[sbt 1.x plugin migration]: sbt-1.x-plugin-migration
 [README]: https://github.com/sbt/sbt
 [Pages]: https://github.com/sbt/sbt/wiki/_pages
