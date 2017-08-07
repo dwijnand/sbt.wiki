@@ -75,7 +75,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [sbt/sbt-appengine](https://github.com/sbt/sbt-appengine) | 66 | https://github.com/sbt/sbt-appengine/issues/50 |
 | [sbt/sbt-ghpages](https://github.com/sbt/sbt-ghpages) | 66 | https://github.com/sbt/sbt-ghpages/pull/34 |
 | [pfn/kotlin-plugin](https://github.com/pfn/kotlin-plugin) | 65 |
-| [sbt/sbt-avro](https://github.com/sbt/sbt-avro) | 63 |
+| [sbt/sbt-avro](https://github.com/sbt/sbt-avro) | 63 | https://github.com/sbt/sbt-avro/pull/44 |
 | [sbt/sbt-aspectj](https://github.com/sbt/sbt-aspectj) | 60 | `addSbtPlugin("com.lightbend.sbt" % "sbt-aspectj" % "0.6.0")` |
 | [scala-native/sbt-crossproject](https://github.com/scala-native/sbt-crossproject) | 59 | https://github.com/scala-native/sbt-crossproject/pull/49 |
 | [sksamuel/sbt-scapegoat](https://github.com/sksamuel/sbt-scapegoat) | 58 |
