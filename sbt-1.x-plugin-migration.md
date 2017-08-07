@@ -76,7 +76,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [sbt/sbt-ghpages](https://github.com/sbt/sbt-ghpages) | 66 | https://github.com/sbt/sbt-ghpages/pull/34 |
 | [pfn/kotlin-plugin](https://github.com/pfn/kotlin-plugin) | 65 |
 | [sbt/sbt-avro](https://github.com/sbt/sbt-avro) | 63 | https://github.com/sbt/sbt-avro/pull/44 |
-| [sbt/sbt-aspectj](https://github.com/sbt/sbt-aspectj) | 60 | `addSbtPlugin("com.lightbend.sbt" % "sbt-aspectj" % "0.6.0")` |
+| [sbt/sbt-aspectj](https://github.com/sbt/sbt-aspectj) | 60 | `addSbtPlugin("com.lightbend.sbt" % "sbt-aspectj" % "0.11.0")` |
 | [scala-native/sbt-crossproject](https://github.com/scala-native/sbt-crossproject) | 59 | https://github.com/scala-native/sbt-crossproject/pull/49 |
 | [sksamuel/sbt-scapegoat](https://github.com/sksamuel/sbt-scapegoat) | 58 |
 | [gilt/sbt-dependency-graph-sugar](https://github.com/gilt/sbt-dependency-graph-sugar) | 58 |
@@ -212,7 +212,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [PavelPenkov/sbt-notifications](https://github.com/PavelPenkov/sbt-notifications) | 5 |
 | [programmiersportgruppe/sbt-tabular-test-reporter](https://github.com/programmiersportgruppe/sbt-tabular-test-reporter) | 5 |
 | [hvesalai/sbt-mode](https://github.com/hvesalai/sbt-mode) | 5 |
-| [alonsodomin/sbt-spark](https://github.com/alonsodomin/sbt-spark) | 5 | https://github.com/alonsodomin/sbt-spark/pull/3
+| [alonsodomin/sbt-spark](https://github.com/alonsodomin/sbt-spark) | 5 | `addSbtPlugin("com.github.alonsodomin" % "sbt-spark" % "0.1.0")`
 | [sbt/sbt-scalashim](https://github.com/sbt/sbt-scalashim) | 4 |
 | [Atry/sbt-cppp](https://github.com/Atry/sbt-cppp) | 4 |
 | [Atry/pttrt](https://github.com/Atry/pttrt) | 4 |
