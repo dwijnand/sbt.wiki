@@ -25,7 +25,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [scoverage/sbt-scoverage](https://github.com/scoverage/sbt-scoverage) | 336 | https://github.com/scoverage/sbt-scoverage/pull/229 |
 | [sbt/sbt-web](https://github.com/sbt/sbt-web) | 311 | https://github.com/sbt/sbt-web/issues/157 |
 | [sbt/sbt-buildinfo](https://github.com/sbt/sbt-buildinfo) | 307 | `addSbtPlugin("com.eed3si9n" % "sbt-buildinfo" % "0.7.0")` |
-| [xerial/sbt-pack](https://github.com/xerial/sbt-pack) | 292 | https://github.com/xerial/sbt-pack/issues/113 |
+| [xerial/sbt-pack](https://github.com/xerial/sbt-pack) | 292 | `addSbtPlugin("org.xerial.sbt" % "sbt-pack" % "0.9.0")` |
 | [dcaoyuan/nbscala](https://github.com/dcaoyuan/nbscala) | 242 | ? |
 | [eed3si9n/scalaxb](https://github.com/eed3si9n/scalaxb) | 241 | ? |
 | [sbt/sbt-onejar](https://github.com/sbt/sbt-onejar) | 224 | ? |
