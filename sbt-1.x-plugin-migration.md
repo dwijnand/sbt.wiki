@@ -66,7 +66,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [sbt/sbt-doge](https://github.com/sbt/sbt-doge) | 73 | now part of sbt |
 | [ohnosequences/sbt-s3-resolver](https://github.com/ohnosequences/sbt-s3-resolver) | 72 |
 | [shivawu/sbt-maven-plugin](https://github.com/shivawu/sbt-maven-plugin) | 70 |
-| [gilt/sbt-newrelic](https://github.com/gilt/sbt-newrelic) | 69 |
+| [gilt/sbt-newrelic](https://github.com/gilt/sbt-newrelic) | 69 | `addSbtPlugin("com.gilt.sbt" % "sbt-newrelic" % "0.2.1")`
 | [coursera/naptime](https://github.com/coursera/naptime) | 67 |
 | [adamw/xsbt-proguard-plugin](https://github.com/adamw/xsbt-proguard-plugin) | 67 |
 | [lucidsoftware/neo-sbt-scalafmt](https://github.com/lucidsoftware/neo-sbt-scalafmt) | 67 | `addSbtPlugin("com.lucidchart" % "sbt-scalafmt" % "1.10")` |
