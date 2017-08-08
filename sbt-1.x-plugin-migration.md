@@ -51,7 +51,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [sbt/sbt-groll](https://github.com/sbt/sbt-groll) | 97 | ? |
 | [ceedubs/sbt-ctags](https://github.com/ceedubs/sbt-ctags) | 90 |
 | [gilt/sbt-aws-lambda](https://github.com/gilt/sbt-aws-lambda) | 88 |
-| [heroku/sbt-heroku](https://github.com/heroku/sbt-heroku) | 85 |
+| [heroku/sbt-heroku](https://github.com/heroku/sbt-heroku) | 85 | https://github.com/heroku/sbt-heroku/issues/38 |
 | [dwijnand/sbt-dynver](https://github.com/dwijnand/sbt-dynver) | 83 | `addSbtPlugin("com.dwijnand" % "sbt-dynver" % "2.0.0")` |
 | [sbt/sbt-unidoc](https://github.com/sbt/sbt-unidoc) | 83 | `addSbtPlugin("com.eed3si9n" % "sbt-unidoc" % "0.4.1") ` |
 | [Tapad/sbt-docker-compose](https://github.com/Tapad/sbt-docker-compose) | 79 |
