@@ -11,7 +11,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [coursier/coursier](https://github.com/coursier/coursier) | 966 | https://github.com/coursier/coursier/issues/601? |
 | [sbt/sbt-native-packager](https://github.com/sbt/sbt-native-packager) | 869 | https://github.com/sbt/sbt-native-packager/pull/1000 |
 | [jrudolph/sbt-dependency-graph](https://github.com/jrudolph/sbt-dependency-graph) | 783 | https://github.com/jrudolph/sbt-dependency-graph/commits/w/sbt-1.0.0-M4-support |
-| [wartremover/wartremover](https://github.com/wartremover/wartremover) | 705 | ? |
+| [wartremover/wartremover](https://github.com/wartremover/wartremover) | 705 | https://github.com/wartremover/wartremover/issues/391 |
 | [typesafehub/sbteclipse](https://github.com/typesafehub/sbteclipse) | 658 | ? |
 | [scala-android/sbt-android](https://github.com/scala-android/sbt-android) | 653 | https://github.com/scala-android/sbt-android/issues/311 |
 | [spray/sbt-revolver](https://github.com/spray/sbt-revolver) | 550 | https://github.com/spray/sbt-revolver/pull/74 |
