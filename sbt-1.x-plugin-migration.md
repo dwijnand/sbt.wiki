@@ -98,7 +98,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [Verizon/sbt-rig](https://github.com/Verizon/sbt-rig) | 50 |
 | [unicredit/sbt-swagger-codegen](https://github.com/unicredit/sbt-swagger-codegen) | 50 |
 | [sbt/sbt-pom-reader](https://github.com/sbt/sbt-pom-reader) | 50 |
-| [xuwei-k/sbt-class-diagram](https://github.com/xuwei-k/sbt-class-diagram) | 50 |
+| [xuwei-k/sbt-class-diagram](https://github.com/xuwei-k/sbt-class-diagram) | 50 | addSbtPlugin("com.github.xuwei-k" % "sbt-class-diagram" % "0.2.1") |
 | [jodersky/sbt-jni](https://github.com/jodersky/sbt-jni) | 48 |
 | [ktoso/sbt-jol](https://github.com/ktoso/sbt-jol) | 48 |
 | [tototoshi/sbt-musical](https://github.com/tototoshi/sbt-musical) | 47 |
