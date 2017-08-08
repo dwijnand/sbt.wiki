@@ -21,7 +21,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [sbt/sbt-release](https://github.com/sbt/sbt-release) | 393 | `addSbtPlugin("com.github.gseitz" % "sbt-release" % "1.0.6")` |
 | [ktoso/sbt-jmh](https://github.com/ktoso/sbt-jmh) | 382 | `addSbtPlugin("pl.project13.scala" % "sbt-jmh" % "0.2.27")` |
 | [rtimush/sbt-updates](https://github.com/rtimush/sbt-updates) | 347 | `addSbtPlugin("com.timushev.sbt" % "sbt-updates" % "0.3.1")` |
-| [earldouglas/xsbt-web-plugin](https://github.com/earldouglas/xsbt-web-plugin) | 346 | ? |
+| [earldouglas/xsbt-web-plugin](https://github.com/earldouglas/xsbt-web-plugin) | 346 | https://github.com/earldouglas/xsbt-web-plugin/issues/166 |
 | [scoverage/sbt-scoverage](https://github.com/scoverage/sbt-scoverage) | 336 | https://github.com/scoverage/sbt-scoverage/pull/229 |
 | [sbt/sbt-web](https://github.com/sbt/sbt-web) | 311 | https://github.com/sbt/sbt-web/issues/157 |
 | [sbt/sbt-buildinfo](https://github.com/sbt/sbt-buildinfo) | 307 | `addSbtPlugin("com.eed3si9n" % "sbt-buildinfo" % "0.7.0")` |
