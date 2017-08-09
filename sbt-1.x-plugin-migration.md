@@ -9,7 +9,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [sbt/sbt-assembly](https://github.com/sbt/sbt-assembly) | 1092 | `addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "0.14.5")` |
 | [mpeltonen/sbt-idea](https://github.com/mpeltonen/sbt-idea) | 1085 | IDEA import feature replaces this plugin |
 | [coursier/coursier](https://github.com/coursier/coursier) | 966 | https://github.com/coursier/coursier/issues/601? |
-| [sbt/sbt-native-packager](https://github.com/sbt/sbt-native-packager) | 869 | https://github.com/sbt/sbt-native-packager/pull/1000 |
+| [sbt/sbt-native-packager](https://github.com/sbt/sbt-native-packager) | 869 | `addSbtPlugin("com.typesafe.sbt" % "sbt-native-packager" % "1.2.2-RC2")` |
 | [jrudolph/sbt-dependency-graph](https://github.com/jrudolph/sbt-dependency-graph) | 783 | https://github.com/jrudolph/sbt-dependency-graph/commits/w/sbt-1.0.0-M4-support |
 | [wartremover/wartremover](https://github.com/wartremover/wartremover) | 705 | https://github.com/wartremover/wartremover/issues/391 |
 | [typesafehub/sbteclipse](https://github.com/typesafehub/sbteclipse) | 658 | ? |
