@@ -122,7 +122,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [Verizon/sbt-blockade](https://github.com/Verizon/sbt-blockade) | 33 |
 | [tkawachi/sbt-lock](https://github.com/tkawachi/sbt-lock) | 33 |
 | [sbt/findbugs4sbt](https://github.com/sbt/findbugs4sbt) | 33 |
-| [sbt/sbt-s3](https://github.com/sbt/sbt-s3) | 33 |
+| [sbt/sbt-s3](https://github.com/sbt/sbt-s3) | 33 | https://github.com/sbt/sbt-s3/pull/40
 | [kavedaa/sbt-javafx](https://github.com/kavedaa/sbt-javafx) | 32 |
 | [sbt/cpd4sbt](https://github.com/sbt/cpd4sbt) | 32 |
 | [kalmanb/sbt-ctags](https://github.com/kalmanb/sbt-ctags) | 32 |
