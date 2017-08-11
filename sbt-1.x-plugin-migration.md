@@ -13,7 +13,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [sbt/sbt-native-packager](https://github.com/sbt/sbt-native-packager) | 869 | `addSbtPlugin("com.typesafe.sbt" % "sbt-native-packager" % "1.2.2-RC2")` |
 | [jrudolph/sbt-dependency-graph](https://github.com/jrudolph/sbt-dependency-graph) | 783 | https://github.com/jrudolph/sbt-dependency-graph/commits/w/sbt-1.0.0-M4-support |
 | [wartremover/wartremover](https://github.com/wartremover/wartremover) | 705 | https://github.com/wartremover/wartremover/issues/391 |
-| [typesafehub/sbteclipse](https://github.com/typesafehub/sbteclipse) | 658 | ? |
+| [typesafehub/sbteclipse](https://github.com/typesafehub/sbteclipse) | 658 | https://github.com/typesafehub/sbteclipse/issues/343 |
 | [scala-android/sbt-android](https://github.com/scala-android/sbt-android) | 653 | https://github.com/scala-android/sbt-android/issues/311 |
 | [spray/sbt-revolver](https://github.com/spray/sbt-revolver) | 550 | https://github.com/spray/sbt-revolver/pull/74 |
 | [jberkel/android-plugin](https://github.com/jberkel/android-plugin) | 496 | use sbt-android |
