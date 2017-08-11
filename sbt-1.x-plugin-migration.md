@@ -33,7 +33,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [sbt/sbt-git](https://github.com/sbt/sbt-git) | 223 | `addSbtPlugin("com.typesafe.sbt" % "sbt-git" % "0.9.3")` |
 | [sbt/sbt-scalariform](https://github.com/sbt/sbt-scalariform) | 214 | https://github.com/sbt/sbt-scalariform/pull/57 |
 | [ensime/ensime-sbt](https://github.com/ensime/ensime-sbt) | 204 | https://github.com/ensime/ensime-sbt/issues/237 |
-| [sbt/sbt-fresh](https://github.com/sbt/sbt-fresh) | 173 | ? |
+| [sbt/sbt-fresh](https://github.com/sbt/sbt-fresh) | 173 | `addSbtPlugin("de.heikoseeberger" % "sbt-fresh" % "3.0.0")` |
 | [sbt/sbt-start-script](https://github.com/sbt/sbt-start-script) | 149 | use sbt-native-packager instead |
 | [softprops/np](https://github.com/softprops/np) | 148 | use sbt new? |
 | [vmunier/sbt-web-scalajs](https://github.com/vmunier/sbt-web-scalajs) | 145 | https://github.com/vmunier/sbt-web-scalajs/issues/37 |
