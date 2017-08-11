@@ -246,3 +246,4 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [randomcoder/sbt-gherkin-converter](https://github.com/randomcoder/sbt-gherkin-converter) | 0 |
 | [maichler/sbt-jupiter-interface](https://github.com/maichler/sbt-jupiter-interface) | 0 |
 | [ssanj/sbt-scuggest](https://github.com/ssanj/sbt-scuggest) | 0 |
+| [reactific/sbt-reactific](https://github.com/reactific/sbt-reactific) | 0 | Waiting on a variety of sbt plugins |
