@@ -220,7 +220,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [Atry/pttrt](https://github.com/Atry/pttrt) | 4 |
 | [timetotrade/sbt-backup](https://github.com/timetotrade/sbt-backup) | 4 |
 | [xerial/sbt-jcheckstyle](https://github.com/xerial/sbt-jcheckstyle) | 4 | `addSbtPlugin("org.xerial.sbt" % "sbt-jcheckstyle" % "0.2.0")` |
-| [cuzfrog/sbt-tmpfs](https://github.com/cuzfrog/sbt-tmpfs) | 3 |
+| [cuzfrog/sbt-tmpfs](https://github.com/cuzfrog/sbt-tmpfs) | 3 | `addSbtPlugin("com.github.cuzfrog" % "sbt-tmpfs" % "0.3.0")` |
 | [sbt/sbt-javaversioncheck](https://github.com/sbt/sbt-javaversioncheck) | 3 |
 | [jpsacha/sbt-install4j](https://github.com/jpsacha/sbt-install4j) | 3 |
 | [josephearl/sbt-verify](https://github.com/josephearl/sbt-verify) | 3 |
