@@ -119,7 +119,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [timperrett/sbt-cloudbees-plugin](https://github.com/timperrett/sbt-cloudbees-plugin) | 36 |
 | [scalacenter/sbt-release-early](https://github.com/scalacenter/sbt-release-early) | 36 |
 | [tototoshi/sbt-slick-codegen](https://github.com/tototoshi/sbt-slick-codegen) | 35 |
-| [sbt/sbt-multi-jvm](https://github.com/sbt/sbt-multi-jvm) | 35 |
+| [sbt/sbt-multi-jvm](https://github.com/sbt/sbt-multi-jvm) | 35 | https://github.com/sbt/sbt-multi-jvm/issues/33 |
 | [Verizon/sbt-blockade](https://github.com/Verizon/sbt-blockade) | 33 |
 | [tkawachi/sbt-lock](https://github.com/tkawachi/sbt-lock) | 33 |
 | [sbt/findbugs4sbt](https://github.com/sbt/findbugs4sbt) | 33 |
