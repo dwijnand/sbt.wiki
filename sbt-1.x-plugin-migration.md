@@ -43,7 +43,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [sbt/sbt-bintray](https://github.com/sbt/sbt-bintray) | 134 | `addSbtPlugin("org.foundweekends" % "sbt-bintray" % "0.5.1")` |
 | [typesafehub/migration-manager](https://github.com/typesafehub/migration-manager) | 131 | `addSbtPlugin("com.typesafe" % "sbt-mima-plugin" % "0.1.17")` |
 | [sbt/sbt-protobuf](https://github.com/sbt/sbt-protobuf) | 130 | `addSbtPlugin("com.github.gseitz" % "sbt-protobuf" % "0.6.2")` |
-| [sbt/sbt-site](https://github.com/sbt/sbt-site) | 129 | https://github.com/sbt/sbt-site/pull/102 |
+| [sbt/sbt-site](https://github.com/sbt/sbt-site) | 129 | `addSbtPlugin("com.typesafe.sbt" % "sbt-site" % "1.3.0")` |
 | [tkawachi/sbt-doctest](https://github.com/tkawachi/sbt-doctest) | 119 | https://github.com/tkawachi/sbt-doctest/pull/96 |
 | [roboscala/sbt-robovm](https://github.com/roboscala/sbt-robovm) | 108 | ? |
 | [scalastyle/scalastyle-sbt-plugin](https://github.com/scalastyle/scalastyle-sbt-plugin) | 107 | https://github.com/scalastyle/scalastyle-sbt-plugin/pull/61 |
@@ -74,7 +74,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [coursera/courier](https://github.com/coursera/courier) | 66 |
 | [jrudolph/sbt-optimizer](https://github.com/jrudolph/sbt-optimizer) | 66 |
 | [sbt/sbt-appengine](https://github.com/sbt/sbt-appengine) | 66 | https://github.com/sbt/sbt-appengine/issues/50 |
-| [sbt/sbt-ghpages](https://github.com/sbt/sbt-ghpages) | 66 | https://github.com/sbt/sbt-ghpages/issues/36 |
+| [sbt/sbt-ghpages](https://github.com/sbt/sbt-ghpages) | 66 | `addSbtPlugin("com.typesafe.sbt" % "sbt-ghpages" % "0.6.2")` |
 | [pfn/kotlin-plugin](https://github.com/pfn/kotlin-plugin) | 65 |
 | [sbt/sbt-avro](https://github.com/sbt/sbt-avro) | 63 | https://github.com/sbt/sbt-avro/pull/44 |
 | [sbt/sbt-aspectj](https://github.com/sbt/sbt-aspectj) | 60 | `addSbtPlugin("com.lightbend.sbt" % "sbt-aspectj" % "0.11.0")` |
