@@ -2,83 +2,83 @@ This is the list of plugins sorted by GitHub stars (via https://gist.github.com/
 The third column is either the available sbt 1.x plugin or a note the status of migration to sbt 1.x.
 
 
-| plugin | star | sbt 1 migration |
-| ------ | ---- | --------------- |
-| [playframework/playframework](https://github.com/playframework/playframework) | 9597 | pending sbt-web etc |
-| [scala-js/scala-js](https://github.com/scala-js/scala-js) | 3053 | `addSbtPlugin("org.scala-js" % "sbt-scalajs" % "0.6.19")` |
-| [scala-native/scala-native](https://github.com/scala-native/scala-native) | 2935 | https://github.com/scala-native/scala-native/issues/915 |
-| [sbt/sbt-assembly](https://github.com/sbt/sbt-assembly) | 1092 | `addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "0.14.5")` |
-| [mpeltonen/sbt-idea](https://github.com/mpeltonen/sbt-idea) | 1085 | IDEA import feature replaces this plugin |
-| [coursier/coursier](https://github.com/coursier/coursier) | 966 | https://github.com/coursier/coursier/issues/601? |
-| [sbt/sbt-native-packager](https://github.com/sbt/sbt-native-packager) | 869 | `addSbtPlugin("com.typesafe.sbt" % "sbt-native-packager" % "1.2.2-RC2")` |
-| [jrudolph/sbt-dependency-graph](https://github.com/jrudolph/sbt-dependency-graph) | 783 | https://github.com/jrudolph/sbt-dependency-graph/commits/w/sbt-1.0.0-M4-support |
-| [wartremover/wartremover](https://github.com/wartremover/wartremover) | 705 | https://github.com/wartremover/wartremover/issues/391 |
-| [typesafehub/sbteclipse](https://github.com/typesafehub/sbteclipse) | 658 | https://github.com/typesafehub/sbteclipse/issues/343 |
-| [scala-android/sbt-android](https://github.com/scala-android/sbt-android) | 653 | https://github.com/scala-android/sbt-android/issues/311 |
-| [spray/sbt-revolver](https://github.com/spray/sbt-revolver) | 550 | https://github.com/spray/sbt-revolver/pull/74 |
-| [jberkel/android-plugin](https://github.com/jberkel/android-plugin) | 496 | use sbt-android |
-| [marcuslonnberg/sbt-docker](https://github.com/marcuslonnberg/sbt-docker) | 468 | `addSbtPlugin("se.marcuslonnberg" % "sbt-docker" % "1.4.1")` |
-| [tpolecat/tut](https://github.com/tpolecat/tut) | 398 | `addSbtPlugin("org.tpolecat" % "tut-plugin" % "0.6.0")`
-| [sbt/sbt-release](https://github.com/sbt/sbt-release) | 393 | `addSbtPlugin("com.github.gseitz" % "sbt-release" % "1.0.6")` |
-| [ktoso/sbt-jmh](https://github.com/ktoso/sbt-jmh) | 382 | `addSbtPlugin("pl.project13.scala" % "sbt-jmh" % "0.2.27")` |
-| [rtimush/sbt-updates](https://github.com/rtimush/sbt-updates) | 347 | `addSbtPlugin("com.timushev.sbt" % "sbt-updates" % "0.3.1")` |
-| [earldouglas/xsbt-web-plugin](https://github.com/earldouglas/xsbt-web-plugin) | 346 | https://github.com/earldouglas/xsbt-web-plugin/issues/166 |
-| [scoverage/sbt-scoverage](https://github.com/scoverage/sbt-scoverage) | 336 | https://github.com/scoverage/sbt-scoverage/pull/229 |
-| [sbt/sbt-web](https://github.com/sbt/sbt-web) | 311 | https://github.com/sbt/sbt-web/issues/157 |
-| [sbt/sbt-buildinfo](https://github.com/sbt/sbt-buildinfo) | 307 | `addSbtPlugin("com.eed3si9n" % "sbt-buildinfo" % "0.7.0")` |
-| [xerial/sbt-pack](https://github.com/xerial/sbt-pack) | 292 | `addSbtPlugin("org.xerial.sbt" % "sbt-pack" % "0.9.0")` |
+| plugin | star | migration status | comments |
+| ------ | ---- | ---------------- | -------- |
+| [playframework/playframework](https://github.com/playframework/playframework) | 9597 | in progress | Tracked in https://github.com/playframework/playframework/issues/7261, WIP branch in https://github.com/playframework/playframework/pull/7366, pending sbt-web etc |
+| [scala-js/scala-js](https://github.com/scala-js/scala-js) | 3053 | released | `addSbtPlugin("org.scala-js" % "sbt-scalajs" % "0.6.19")` |
+| [scala-native/scala-native](https://github.com/scala-native/scala-native) | 2935 | reported | https://github.com/scala-native/scala-native/issues/915 |
+| [sbt/sbt-assembly](https://github.com/sbt/sbt-assembly) | 1092 | released | `addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "0.14.5")` |
+| [mpeltonen/sbt-idea](https://github.com/mpeltonen/sbt-idea) | 1085 | superseded | IDEA import feature replaces this plugin |
+| [coursier/coursier](https://github.com/coursier/coursier) | 966 | in progress | https://github.com/coursier/coursier/issues/637 |
+| [sbt/sbt-native-packager](https://github.com/sbt/sbt-native-packager) | 869 | released | `addSbtPlugin("com.typesafe.sbt" % "sbt-native-packager" % "1.2.2-RC2")` |
+| [jrudolph/sbt-dependency-graph](https://github.com/jrudolph/sbt-dependency-graph) | 783 | in progress | https://github.com/jrudolph/sbt-dependency-graph/issues/134 and https://github.com/jrudolph/sbt-dependency-graph/commits/w/sbt-1.0.0-M4-support |
+| [wartremover/wartremover](https://github.com/wartremover/wartremover) | 705 | merged | https://github.com/wartremover/wartremover/issues/393 |
+| [typesafehub/sbteclipse](https://github.com/typesafehub/sbteclipse) | 658 | reported | https://github.com/typesafehub/sbteclipse/issues/343 |
+| [scala-android/sbt-android](https://github.com/scala-android/sbt-android) | 653 | reported | https://github.com/scala-android/sbt-android/issues/311 |
+| [spray/sbt-revolver](https://github.com/spray/sbt-revolver) | 550 | merged | https://github.com/spray/sbt-revolver/pull/74 |
+| [jberkel/android-plugin](https://github.com/jberkel/android-plugin) | 496 | superseded | use sbt-android |
+| [marcuslonnberg/sbt-docker](https://github.com/marcuslonnberg/sbt-docker) | 468 | released | `addSbtPlugin("se.marcuslonnberg" % "sbt-docker" % "1.4.1")` |
+| [tpolecat/tut](https://github.com/tpolecat/tut) | 398 | released | `addSbtPlugin("org.tpolecat" % "tut-plugin" % "0.6.0")`
+| [sbt/sbt-release](https://github.com/sbt/sbt-release) | 393 | released | `addSbtPlugin("com.github.gseitz" % "sbt-release" % "1.0.6")` |
+| [ktoso/sbt-jmh](https://github.com/ktoso/sbt-jmh) | 382 | released | `addSbtPlugin("pl.project13.scala" % "sbt-jmh" % "0.2.27")` |
+| [rtimush/sbt-updates](https://github.com/rtimush/sbt-updates) | 347 | released | `addSbtPlugin("com.timushev.sbt" % "sbt-updates" % "0.3.1")` |
+| [earldouglas/xsbt-web-plugin](https://github.com/earldouglas/xsbt-web-plugin) | 346 | merged | https://github.com/earldouglas/xsbt-web-plugin/issues/166 |
+| [scoverage/sbt-scoverage](https://github.com/scoverage/sbt-scoverage) | 336 | merged | https://github.com/scoverage/sbt-scoverage/pull/229 |
+| [sbt/sbt-web](https://github.com/sbt/sbt-web) | 311 | in progress | https://github.com/sbt/sbt-web/issues/157 |
+| [sbt/sbt-buildinfo](https://github.com/sbt/sbt-buildinfo) | 307 | released | `addSbtPlugin("com.eed3si9n" % "sbt-buildinfo" % "0.7.0")` |
+| [xerial/sbt-pack](https://github.com/xerial/sbt-pack) | 292 | released | `addSbtPlugin("org.xerial.sbt" % "sbt-pack" % "0.9.0")` |
 | [dcaoyuan/nbscala](https://github.com/dcaoyuan/nbscala) | 242 | ? |
 | [eed3si9n/scalaxb](https://github.com/eed3si9n/scalaxb) | 241 | ? |
 | [sbt/sbt-onejar](https://github.com/sbt/sbt-onejar) | 224 | ? |
-| [sbt/sbt-git](https://github.com/sbt/sbt-git) | 223 | `addSbtPlugin("com.typesafe.sbt" % "sbt-git" % "0.9.3")` |
-| [sbt/sbt-scalariform](https://github.com/sbt/sbt-scalariform) | 214 | https://github.com/sbt/sbt-scalariform/pull/57 |
-| [ensime/ensime-sbt](https://github.com/ensime/ensime-sbt) | 204 | https://github.com/ensime/ensime-sbt/issues/237 |
-| [sbt/sbt-fresh](https://github.com/sbt/sbt-fresh) | 173 | `addSbtPlugin("de.heikoseeberger" % "sbt-fresh" % "3.0.0")` |
-| [sbt/sbt-start-script](https://github.com/sbt/sbt-start-script) | 149 | use sbt-native-packager instead |
-| [softprops/np](https://github.com/softprops/np) | 148 | use sbt new? |
-| [vmunier/sbt-web-scalajs](https://github.com/vmunier/sbt-web-scalajs) | 145 | https://github.com/vmunier/sbt-web-scalajs/issues/37 |
-| [xerial/sbt-sonatype](https://github.com/xerial/sbt-sonatype) | 145 | `addSbtPlugin("org.xerial.sbt" % "sbt-sonatype" % "2.0")` |
-| [orrsella/sbt-sublime](https://github.com/orrsella/sbt-sublime) | 145 |
-| [Duhemm/sbt-errors-summary](https://github.com/Duhemm/sbt-errors-summary) | 141 | `addSbtPlugin("org.duhemm" % "sbt-errors-summary" % "0.6.0")` |
-| [sbt/sbt-bintray](https://github.com/sbt/sbt-bintray) | 134 | `addSbtPlugin("org.foundweekends" % "sbt-bintray" % "0.5.1")` |
-| [typesafehub/migration-manager](https://github.com/typesafehub/migration-manager) | 131 | `addSbtPlugin("com.typesafe" % "sbt-mima-plugin" % "0.1.17")` |
-| [sbt/sbt-protobuf](https://github.com/sbt/sbt-protobuf) | 130 | `addSbtPlugin("com.github.gseitz" % "sbt-protobuf" % "0.6.2")` |
-| [sbt/sbt-site](https://github.com/sbt/sbt-site) | 129 | `addSbtPlugin("com.typesafe.sbt" % "sbt-site" % "1.3.0")` |
-| [tkawachi/sbt-doctest](https://github.com/tkawachi/sbt-doctest) | 119 | https://github.com/tkawachi/sbt-doctest/pull/96 |
+| [sbt/sbt-git](https://github.com/sbt/sbt-git) | 223 | released |`addSbtPlugin("com.typesafe.sbt" % "sbt-git" % "0.9.3")` |
+| [sbt/sbt-scalariform](https://github.com/sbt/sbt-scalariform) | 214 | merged | https://github.com/sbt/sbt-scalariform/pull/57 |
+| [ensime/ensime-sbt](https://github.com/ensime/ensime-sbt) | 204 | in progress | https://github.com/ensime/ensime-sbt/issues/237 |
+| [sbt/sbt-fresh](https://github.com/sbt/sbt-fresh) | 173 | released | `addSbtPlugin("de.heikoseeberger" % "sbt-fresh" % "3.0.0")` |
+| [sbt/sbt-start-script](https://github.com/sbt/sbt-start-script) | 149 | superseded | use sbt-native-packager instead |
+| [softprops/np](https://github.com/softprops/np) | 148 | supersed? | use sbt new? |
+| [vmunier/sbt-web-scalajs](https://github.com/vmunier/sbt-web-scalajs) | 145 | in progress | https://github.com/vmunier/sbt-web-scalajs/issues/37 |
+| [xerial/sbt-sonatype](https://github.com/xerial/sbt-sonatype) | 145 | released | `addSbtPlugin("org.xerial.sbt" % "sbt-sonatype" % "2.0")` |
+| [orrsella/sbt-sublime](https://github.com/orrsella/sbt-sublime) | 145 | ?
+| [Duhemm/sbt-errors-summary](https://github.com/Duhemm/sbt-errors-summary) | 141 | released | `addSbtPlugin("org.duhemm" % "sbt-errors-summary" % "0.6.0")` |
+| [sbt/sbt-bintray](https://github.com/sbt/sbt-bintray) | 134 | released | `addSbtPlugin("org.foundweekends" % "sbt-bintray" % "0.5.1")` |
+| [typesafehub/migration-manager](https://github.com/typesafehub/migration-manager) | 131 | released | `addSbtPlugin("com.typesafe" % "sbt-mima-plugin" % "0.1.17")` |
+| [sbt/sbt-protobuf](https://github.com/sbt/sbt-protobuf) | 130 | released |`addSbtPlugin("com.github.gseitz" % "sbt-protobuf" % "0.6.2")` |
+| [sbt/sbt-site](https://github.com/sbt/sbt-site) | 129 | released | `addSbtPlugin("com.typesafe.sbt" % "sbt-site" % "1.3.0")` |
+| [tkawachi/sbt-doctest](https://github.com/tkawachi/sbt-doctest) | 119 | merged | https://github.com/tkawachi/sbt-doctest/pull/96 |
 | [roboscala/sbt-robovm](https://github.com/roboscala/sbt-robovm) | 108 | ? |
-| [scalastyle/scalastyle-sbt-plugin](https://github.com/scalastyle/scalastyle-sbt-plugin) | 107 | https://github.com/scalastyle/scalastyle-sbt-plugin/pull/61 |
+| [scalastyle/scalastyle-sbt-plugin](https://github.com/scalastyle/scalastyle-sbt-plugin) | 107 | merged | https://github.com/scalastyle/scalastyle-sbt-plugin/issues/62 |
 | [47deg/sbt-microsites](https://github.com/47deg/sbt-microsites) | 106 | ? |
-| [sbt/sbt-header](https://github.com/sbt/sbt-header) | 102 | `addSbtPlugin("de.heikoseeberger" % "sbt-header" % "3.0.0")` |
-| [sbt/sbt-groll](https://github.com/sbt/sbt-groll) | 97 | `addSbtPlugin("de.heikoseeberger" % "sbt-groll" % "6.0.0")` |
-| [ceedubs/sbt-ctags](https://github.com/ceedubs/sbt-ctags) | 90 |
-| [gilt/sbt-aws-lambda](https://github.com/gilt/sbt-aws-lambda) | 88 |
-| [heroku/sbt-heroku](https://github.com/heroku/sbt-heroku) | 85 | https://github.com/heroku/sbt-heroku/issues/38 |
-| [dwijnand/sbt-dynver](https://github.com/dwijnand/sbt-dynver) | 83 | `addSbtPlugin("com.dwijnand" % "sbt-dynver" % "2.0.0")` |
-| [sbt/sbt-unidoc](https://github.com/sbt/sbt-unidoc) | 83 | `addSbtPlugin("com.eed3si9n" % "sbt-unidoc" % "0.4.1") ` |
+| [sbt/sbt-header](https://github.com/sbt/sbt-header) | 102 | released | `addSbtPlugin("de.heikoseeberger" % "sbt-header" % "3.0.0")` |
+| [sbt/sbt-groll](https://github.com/sbt/sbt-groll) | 97 | released |`addSbtPlugin("de.heikoseeberger" % "sbt-groll" % "6.0.0")` |
+| [ceedubs/sbt-ctags](https://github.com/ceedubs/sbt-ctags) | 90 | ?
+| [gilt/sbt-aws-lambda](https://github.com/gilt/sbt-aws-lambda) | 88 | ?
+| [heroku/sbt-heroku](https://github.com/heroku/sbt-heroku) | 85 | reported | https://github.com/heroku/sbt-heroku/issues/38 |
+| [dwijnand/sbt-dynver](https://github.com/dwijnand/sbt-dynver) | 83 | released | `addSbtPlugin("com.dwijnand" % "sbt-dynver" % "2.0.0")` |
+| [sbt/sbt-unidoc](https://github.com/sbt/sbt-unidoc) | 83 | released | `addSbtPlugin("com.eed3si9n" % "sbt-unidoc" % "0.4.1") ` |
 | [Tapad/sbt-docker-compose](https://github.com/Tapad/sbt-docker-compose) | 79 |
 | [scoverage/sbt-coveralls](https://github.com/scoverage/sbt-coveralls) | 77 |
 | [gatling/gatling-sbt](https://github.com/gatling/gatling-sbt) | 77 |
-| [sbt/sbt-boilerplate](https://github.com/sbt/sbt-boilerplate) | 76 | https://github.com/sbt/sbt-boilerplate/pull/24 |
+| [sbt/sbt-boilerplate](https://github.com/sbt/sbt-boilerplate) | 76 | in progress | https://github.com/sbt/sbt-boilerplate/pull/24 |
 | [frugalmechanic/fm-sbt-s3-resolver](https://github.com/frugalmechanic/fm-sbt-s3-resolver) | 76 |
 | [dispalt/sbt-reactjs](https://github.com/dispalt/sbt-reactjs) | 75 |
 | [sbt/sbt-scalabuff](https://github.com/sbt/sbt-scalabuff) | 74 |
-| [sbt/sbt-pgp](https://github.com/sbt/sbt-pgp) | 74 | `addSbtPlugin("com.jsuereth" % "sbt-pgp" % "1.1.0-M1")` |
+| [sbt/sbt-pgp](https://github.com/sbt/sbt-pgp) | 74 | released (M) | `addSbtPlugin("com.jsuereth" % "sbt-pgp" % "1.1.0-M1")` |
 | [sbt/jacoco4sbt](https://github.com/sbt/jacoco4sbt) | 74 |
-| [sbt/sbt-doge](https://github.com/sbt/sbt-doge) | 73 | now part of sbt |
+| [sbt/sbt-doge](https://github.com/sbt/sbt-doge) | 73 | superseded | now part of sbt |
 | [ohnosequences/sbt-s3-resolver](https://github.com/ohnosequences/sbt-s3-resolver) | 72 |
 | [shivawu/sbt-maven-plugin](https://github.com/shivawu/sbt-maven-plugin) | 70 |
-| [gilt/sbt-newrelic](https://github.com/gilt/sbt-newrelic) | 69 | `addSbtPlugin("com.gilt.sbt" % "sbt-newrelic" % "0.2.1")`
+| [gilt/sbt-newrelic](https://github.com/gilt/sbt-newrelic) | 69 | released | `addSbtPlugin("com.gilt.sbt" % "sbt-newrelic" % "0.2.1")`
 | [coursera/naptime](https://github.com/coursera/naptime) | 67 |
-| [adamw/xsbt-proguard-plugin](https://github.com/adamw/xsbt-proguard-plugin) | 67 |
-| [lucidsoftware/neo-sbt-scalafmt](https://github.com/lucidsoftware/neo-sbt-scalafmt) | 67 | `addSbtPlugin("com.lucidchart" % "sbt-scalafmt" % "1.10")` |
+| [adamw/xsbt-proguard-plugin](https://github.com/adamw/xsbt-proguard-plugin) | 67 | ? | https://github.com/adamw/xsbt-proguard-plugin/issues/28
+| [lucidsoftware/neo-sbt-scalafmt](https://github.com/lucidsoftware/neo-sbt-scalafmt) | 67 | released | `addSbtPlugin("com.lucidchart" % "sbt-scalafmt" % "1.10")` |
 | [coursera/courier](https://github.com/coursera/courier) | 66 |
 | [jrudolph/sbt-optimizer](https://github.com/jrudolph/sbt-optimizer) | 66 |
-| [sbt/sbt-appengine](https://github.com/sbt/sbt-appengine) | 66 | https://github.com/sbt/sbt-appengine/issues/50 |
-| [sbt/sbt-ghpages](https://github.com/sbt/sbt-ghpages) | 66 | `addSbtPlugin("com.typesafe.sbt" % "sbt-ghpages" % "0.6.2")` |
+| [sbt/sbt-appengine](https://github.com/sbt/sbt-appengine) | 66 | blocked | https://github.com/sbt/sbt-appengine/issues/50 |
+| [sbt/sbt-ghpages](https://github.com/sbt/sbt-ghpages) | 66 | released | `addSbtPlugin("com.typesafe.sbt" % "sbt-ghpages" % "0.6.2")` |
 | [pfn/kotlin-plugin](https://github.com/pfn/kotlin-plugin) | 65 |
-| [sbt/sbt-avro](https://github.com/sbt/sbt-avro) | 63 | https://github.com/sbt/sbt-avro/pull/44 |
-| [sbt/sbt-aspectj](https://github.com/sbt/sbt-aspectj) | 60 | `addSbtPlugin("com.lightbend.sbt" % "sbt-aspectj" % "0.11.0")` |
-| [scala-native/sbt-crossproject](https://github.com/scala-native/sbt-crossproject) | 59 | https://github.com/scala-native/sbt-crossproject/pull/49 |
+| [sbt/sbt-avro](https://github.com/sbt/sbt-avro) | 63 | merged | https://github.com/sbt/sbt-avro/pull/44 |
+| [sbt/sbt-aspectj](https://github.com/sbt/sbt-aspectj) | 60 | released | `addSbtPlugin("com.lightbend.sbt" % "sbt-aspectj" % "0.11.0")` |
+| [scala-native/sbt-crossproject](https://github.com/scala-native/sbt-crossproject) | 59 | merged |  https://github.com/scala-native/sbt-crossproject/pull/49 |
 | [sksamuel/sbt-scapegoat](https://github.com/sksamuel/sbt-scapegoat) | 58 |
 | [gilt/sbt-dependency-graph-sugar](https://github.com/gilt/sbt-dependency-graph-sugar) | 58 |
 | [arktekk/sbt-aether-deploy](https://github.com/arktekk/sbt-aether-deploy) | 57 |
@@ -91,7 +91,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [skipoleschris/xsbt-cucumber-plugin](https://github.com/skipoleschris/xsbt-cucumber-plugin) | 54 |
 | [softprops/sbt-growl-plugin](https://github.com/softprops/sbt-growl-plugin) | 54 |
 | [sbt/sbt-dirty-money](https://github.com/sbt/sbt-dirty-money) | 53 |
-| [albuch/sbt-dependency-check](https://github.com/albuch/sbt-dependency-check) | 53 | addSbtPlugin("net.vonbuchholtz" % "sbt-dependency-check" % "0.1.10")
+| [albuch/sbt-dependency-check](https://github.com/albuch/sbt-dependency-check) | 53 | released | addSbtPlugin("net.vonbuchholtz" % "sbt-dependency-check" % "0.1.10")
 | [JetBrains/sbt-structure](https://github.com/JetBrains/sbt-structure) | 53 |
 | [ArpNetworking/sbt-typescript](https://github.com/ArpNetworking/sbt-typescript) | 52 |
 | [bytedeco/sbt-javacv](https://github.com/bytedeco/sbt-javacv) | 51 |
@@ -99,7 +99,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [Verizon/sbt-rig](https://github.com/Verizon/sbt-rig) | 50 |
 | [unicredit/sbt-swagger-codegen](https://github.com/unicredit/sbt-swagger-codegen) | 50 |
 | [sbt/sbt-pom-reader](https://github.com/sbt/sbt-pom-reader) | 50 |
-| [xuwei-k/sbt-class-diagram](https://github.com/xuwei-k/sbt-class-diagram) | 50 | addSbtPlugin("com.github.xuwei-k" % "sbt-class-diagram" % "0.2.1") |
+| [xuwei-k/sbt-class-diagram](https://github.com/xuwei-k/sbt-class-diagram) | 50 | released | addSbtPlugin("com.github.xuwei-k" % "sbt-class-diagram" % "0.2.1") |
 | [jodersky/sbt-jni](https://github.com/jodersky/sbt-jni) | 48 |
 | [ktoso/sbt-jol](https://github.com/ktoso/sbt-jol) | 48 |
 | [tototoshi/sbt-musical](https://github.com/tototoshi/sbt-musical) | 47 |
@@ -119,11 +119,11 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [timperrett/sbt-cloudbees-plugin](https://github.com/timperrett/sbt-cloudbees-plugin) | 36 |
 | [scalacenter/sbt-release-early](https://github.com/scalacenter/sbt-release-early) | 36 |
 | [tototoshi/sbt-slick-codegen](https://github.com/tototoshi/sbt-slick-codegen) | 35 |
-| [sbt/sbt-multi-jvm](https://github.com/sbt/sbt-multi-jvm) | 35 | https://github.com/sbt/sbt-multi-jvm/issues/33 |
+| [sbt/sbt-multi-jvm](https://github.com/sbt/sbt-multi-jvm) | 35 | merged | https://github.com/sbt/sbt-multi-jvm/pull/34/files |
 | [Verizon/sbt-blockade](https://github.com/Verizon/sbt-blockade) | 33 |
 | [tkawachi/sbt-lock](https://github.com/tkawachi/sbt-lock) | 33 |
 | [sbt/findbugs4sbt](https://github.com/sbt/findbugs4sbt) | 33 |
-| [sbt/sbt-s3](https://github.com/sbt/sbt-s3) | 33 | https://github.com/sbt/sbt-s3/pull/40
+| [sbt/sbt-s3](https://github.com/sbt/sbt-s3) | 33 | PR available | https://github.com/sbt/sbt-s3/pull/40
 | [kavedaa/sbt-javafx](https://github.com/kavedaa/sbt-javafx) | 32 |
 | [sbt/cpd4sbt](https://github.com/sbt/cpd4sbt) | 32 |
 | [kalmanb/sbt-ctags](https://github.com/kalmanb/sbt-ctags) | 32 |
@@ -157,7 +157,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [xitrum-framework/xitrum-package](https://github.com/xitrum-framework/xitrum-package) | 19 |
 | [wookietreiber/sbt-scaliterate](https://github.com/wookietreiber/sbt-scaliterate) | 18 |
 | [guardian/sbt-teamcity-test-reporting-plugin](https://github.com/guardian/sbt-teamcity-test-reporting-plugin) | 18 |
-| [scalatra/scalatra-sbt](https://github.com/scalatra/scalatra-sbt) | 17 | https://github.com/scalatra/scalatra-sbt/issues/34 |
+| [scalatra/scalatra-sbt](https://github.com/scalatra/scalatra-sbt) | 17 | blocked | on xsbt-web-plugin: https://github.com/scalatra/scalatra-sbt/issues/34 |
 | [ijuma/junit_xml_listener](https://github.com/ijuma/junit_xml_listener) | 17 |
 | [dcaoyuan/nbsbt](https://github.com/dcaoyuan/nbsbt) | 17 |
 | [bigtoast/sbt-thrift](https://github.com/bigtoast/sbt-thrift) | 16 |
@@ -165,7 +165,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [timetotrade/sbt-build-info-conf](https://github.com/timetotrade/sbt-build-info-conf) | 15 |
 | [sbt/sbt-xjc](https://github.com/sbt/sbt-xjc) | 15 |
 | [etsy/sbt-compile-quick-plugin](https://github.com/etsy/sbt-compile-quick-plugin) | 15 |
-| [xerial/sbt-sql](https://github.com/xerial/sbt-sql) | 15 | `addSbtPlugin("org.xerial.sbt" % "sbt-sql" % "0.7")` |
+| [xerial/sbt-sql](https://github.com/xerial/sbt-sql) | 15 | released | `addSbtPlugin("org.xerial.sbt" % "sbt-sql" % "0.7")` |
 | [sksamuel/sbt-versions](https://github.com/sksamuel/sbt-versions) | 14 |
 | [otrebski/sbt-flaky](https://github.com/otrebski/sbt-flaky) | 14 |
 | [eamelink/sbt-purescript](https://github.com/eamelink/sbt-purescript) | 13 |
@@ -214,13 +214,13 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [PavelPenkov/sbt-notifications](https://github.com/PavelPenkov/sbt-notifications) | 5 |
 | [programmiersportgruppe/sbt-tabular-test-reporter](https://github.com/programmiersportgruppe/sbt-tabular-test-reporter) | 5 |
 | [hvesalai/sbt-mode](https://github.com/hvesalai/sbt-mode) | 5 |
-| [alonsodomin/sbt-spark](https://github.com/alonsodomin/sbt-spark) | 5 | `addSbtPlugin("com.github.alonsodomin" % "sbt-spark" % "0.1.0")`
+| [alonsodomin/sbt-spark](https://github.com/alonsodomin/sbt-spark) | 5 | released | `addSbtPlugin("com.github.alonsodomin" % "sbt-spark" % "0.1.0")`
 | [sbt/sbt-scalashim](https://github.com/sbt/sbt-scalashim) | 4 |
 | [Atry/sbt-cppp](https://github.com/Atry/sbt-cppp) | 4 |
 | [Atry/pttrt](https://github.com/Atry/pttrt) | 4 |
 | [timetotrade/sbt-backup](https://github.com/timetotrade/sbt-backup) | 4 |
-| [xerial/sbt-jcheckstyle](https://github.com/xerial/sbt-jcheckstyle) | 4 | `addSbtPlugin("org.xerial.sbt" % "sbt-jcheckstyle" % "0.2.0")` |
-| [cuzfrog/sbt-tmpfs](https://github.com/cuzfrog/sbt-tmpfs) | 3 | `addSbtPlugin("com.github.cuzfrog" % "sbt-tmpfs" % "0.3.0")` |
+| [xerial/sbt-jcheckstyle](https://github.com/xerial/sbt-jcheckstyle) | 4 | released | `addSbtPlugin("org.xerial.sbt" % "sbt-jcheckstyle" % "0.2.0")` |
+| [cuzfrog/sbt-tmpfs](https://github.com/cuzfrog/sbt-tmpfs) | 3 | released | `addSbtPlugin("com.github.cuzfrog" % "sbt-tmpfs" % "0.3.0")` |
 | [sbt/sbt-javaversioncheck](https://github.com/sbt/sbt-javaversioncheck) | 3 |
 | [jpsacha/sbt-install4j](https://github.com/jpsacha/sbt-install4j) | 3 |
 | [josephearl/sbt-verify](https://github.com/josephearl/sbt-verify) | 3 |
@@ -246,4 +246,4 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [randomcoder/sbt-gherkin-converter](https://github.com/randomcoder/sbt-gherkin-converter) | 0 |
 | [maichler/sbt-jupiter-interface](https://github.com/maichler/sbt-jupiter-interface) | 0 |
 | [ssanj/sbt-scuggest](https://github.com/ssanj/sbt-scuggest) | 0 |
-| [reactific/sbt-reactific](https://github.com/reactific/sbt-reactific) | 0 | Waiting on a variety of sbt plugins |
+| [reactific/sbt-reactific](https://github.com/reactific/sbt-reactific) | 0 | In Progress | https://github.com/reactific/sbt-reactific/commit/8dcaeba461659e033d10815a1fed23d8efcb97ee |
