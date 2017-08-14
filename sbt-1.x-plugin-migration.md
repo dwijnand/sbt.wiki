@@ -141,6 +141,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [etsy/sbt-checkstyle-plugin](https://github.com/etsy/sbt-checkstyle-plugin) | 24 |
 | [tototoshi/sbt-build-files-watcher](https://github.com/tototoshi/sbt-build-files-watcher) | 23 |
 | [localytics/sbt-s3](https://github.com/localytics/sbt-s3) | 23 |
+| [sbt/sbt-license-report](https://github.com/sbt/sbt-license-report) | 23 | in progress | https://github.com/sbt/sbt-license-report/pull/36 |
 | [dwijnand/sbt-project-graph](https://github.com/dwijnand/sbt-project-graph) | 22 |
 | [sbt/sbt-slash](https://github.com/sbt/sbt-slash) | 22 |
 | [sqs/sbt-elasticbeanstalk](https://github.com/sqs/sbt-elasticbeanstalk) | 22 |
@@ -148,6 +149,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [lucidsoftware/sbt-cross](https://github.com/lucidsoftware/sbt-cross) | 21 |
 | [eltimn/sbt-closure](https://github.com/eltimn/sbt-closure) | 21 |
 | [reaktor/sbt-deploy](https://github.com/reaktor/sbt-deploy) | 21 |
+| [kamon-io/sbt-aspectj-runner](https://github.com/kamon-io/sbt-aspectj-runner) | 21 | in progress | https://github.com/kamon-io/sbt-aspectj-runner/pull/12 |
 | [oedura/scavro](https://github.com/oedura/scavro) | 20 |
 | [ihji/sbt-antlr4](https://github.com/ihji/sbt-antlr4) | 20 |
 | [choucrifahed/sbt-elm](https://github.com/choucrifahed/sbt-elm) | 20 |
@@ -204,6 +206,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [indrajitr/sbt-yui-compressor](https://github.com/indrajitr/sbt-yui-compressor) | 7 |
 | [TailrecIO/sbt-aws-severus](https://github.com/TailrecIO/sbt-aws-severus) | 7 |
 | [rossabaker/sbt-signer-plugin](https://github.com/rossabaker/sbt-signer-plugin) | 7 |
+| [fiadliel/sbt-partial-unification](https://github.com/fiadliel/sbt-partial-unification) | 7 | released | `addSbtPlugin("org.lyranthe.sbt" % "partial-unification" % "1.1.0")` |
 | [xuwei-k/sbtend](https://github.com/xuwei-k/sbtend) | 6 |
 | [ritschwumm/xsbt-reflect](https://github.com/ritschwumm/xsbt-reflect) | 6 |
 | [sbt/sbt-twt](https://github.com/sbt/sbt-twt) | 6 |
