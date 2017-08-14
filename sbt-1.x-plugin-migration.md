@@ -101,7 +101,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [sbt/sbt-pom-reader](https://github.com/sbt/sbt-pom-reader) | 50 |
 | [xuwei-k/sbt-class-diagram](https://github.com/xuwei-k/sbt-class-diagram) | 50 | released | addSbtPlugin("com.github.xuwei-k" % "sbt-class-diagram" % "0.2.1") |
 | [jodersky/sbt-jni](https://github.com/jodersky/sbt-jni) | 48 |
-| [ktoso/sbt-jol](https://github.com/ktoso/sbt-jol) | 48 |
+| [ktoso/sbt-jol](https://github.com/ktoso/sbt-jol) | 48 | released |
 | [tototoshi/sbt-musical](https://github.com/tototoshi/sbt-musical) | 47 |
 | [sbt/sbt-man](https://github.com/sbt/sbt-man) | 46 |
 | [ThoughtWorksInc/sbt-api-mappings](https://github.com/ThoughtWorksInc/sbt-api-mappings) | 45 |
@@ -194,6 +194,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [scalatra/sbt-requirejs](https://github.com/scalatra/sbt-requirejs) | 8 |
 | [sqality/sbt-scct](https://github.com/sqality/sbt-scct) | 8 |
 | [sbt/sbt-testng](https://github.com/sbt/sbt-testng) | 8 |
+| [ktoso/sbt-jcstress](https://github.com/ktoso/sbt-jcstress) | 8 | released |
 | [ngs-doo/dsl-compiler-client](https://github.com/ngs-doo/dsl-compiler-client) | 7 |
 | [sbt/sbt-fmpp](https://github.com/sbt/sbt-fmpp) | 7 |
 | [jozic/sbt-about-plugins](https://github.com/jozic/sbt-about-plugins) | 7 |
