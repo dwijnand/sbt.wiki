@@ -195,6 +195,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [sqality/sbt-scct](https://github.com/sqality/sbt-scct) | 8 |
 | [sbt/sbt-testng](https://github.com/sbt/sbt-testng) | 8 |
 | [ktoso/sbt-jcstress](https://github.com/ktoso/sbt-jcstress) | 8 | released |
+| [typesafehub/sbt-java-formatter](https://github.com/typesafehub/sbt-java-formatter) | 8 | released |
 | [ngs-doo/dsl-compiler-client](https://github.com/ngs-doo/dsl-compiler-client) | 7 |
 | [sbt/sbt-fmpp](https://github.com/sbt/sbt-fmpp) | 7 |
 | [jozic/sbt-about-plugins](https://github.com/jozic/sbt-about-plugins) | 7 |
