@@ -15,7 +15,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [wartremover/wartremover](https://github.com/wartremover/wartremover) | 705 | merged | https://github.com/wartremover/wartremover/issues/393 |
 | [typesafehub/sbteclipse](https://github.com/typesafehub/sbteclipse) | 658 | reported | https://github.com/typesafehub/sbteclipse/issues/343 |
 | [scala-android/sbt-android](https://github.com/scala-android/sbt-android) | 653 | reported | https://github.com/scala-android/sbt-android/issues/311 |
-| [spray/sbt-revolver](https://github.com/spray/sbt-revolver) | 550 | merged | https://github.com/spray/sbt-revolver/pull/74 |
+| [spray/sbt-revolver](https://github.com/spray/sbt-revolver) | 550 | in progress | https://github.com/spray/sbt-revolver/pull/74 |
 | [jberkel/android-plugin](https://github.com/jberkel/android-plugin) | 496 | superseded | use sbt-android |
 | [marcuslonnberg/sbt-docker](https://github.com/marcuslonnberg/sbt-docker) | 468 | released | `addSbtPlugin("se.marcuslonnberg" % "sbt-docker" % "1.4.1")` |
 | [tpolecat/tut](https://github.com/tpolecat/tut) | 398 | released | `addSbtPlugin("org.tpolecat" % "tut-plugin" % "0.6.0")`
