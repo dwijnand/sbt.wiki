@@ -100,7 +100,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [unicredit/sbt-swagger-codegen](https://github.com/unicredit/sbt-swagger-codegen) | 50 |
 | [sbt/sbt-pom-reader](https://github.com/sbt/sbt-pom-reader) | 50 |
 | [xuwei-k/sbt-class-diagram](https://github.com/xuwei-k/sbt-class-diagram) | 50 | released | addSbtPlugin("com.github.xuwei-k" % "sbt-class-diagram" % "0.2.1") |
-| [jodersky/sbt-jni](https://github.com/jodersky/sbt-jni) | 48 |
+| [jodersky/sbt-jni](https://github.com/jodersky/sbt-jni) | 48 | released | addSbtPlugin("ch.jodersky" % "sbt-jni" % "1.3.0-M1") |
 | [ktoso/sbt-jol](https://github.com/ktoso/sbt-jol) | 48 | released |
 | [tototoshi/sbt-musical](https://github.com/tototoshi/sbt-musical) | 47 |
 | [sbt/sbt-man](https://github.com/sbt/sbt-man) | 46 |
