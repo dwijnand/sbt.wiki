@@ -104,7 +104,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [ktoso/sbt-jol](https://github.com/ktoso/sbt-jol) | 48 | released |
 | [tototoshi/sbt-musical](https://github.com/tototoshi/sbt-musical) | 47 |
 | [sbt/sbt-man](https://github.com/sbt/sbt-man) | 46 |
-| [ThoughtWorksInc/sbt-api-mappings](https://github.com/ThoughtWorksInc/sbt-api-mappings) | 45 | addSbtPlugin("com.thoughtworks.sbt-api-mappings" % "sbt-api-mappings" % "2.0.0") |
+| [ThoughtWorksInc/sbt-api-mappings](https://github.com/ThoughtWorksInc/sbt-api-mappings) | 45 | `addSbtPlugin("com.thoughtworks.sbt-api-mappings" % "sbt-api-mappings" % "2.0.0")` |
 | [softprops/less-sbt](https://github.com/softprops/less-sbt) | 45 |
 | [steppenwells/sbt-sh](https://github.com/steppenwells/sbt-sh) | 44 |
 | [alexarchambault/sbt-ammonite](https://github.com/alexarchambault/sbt-ammonite) | 44 |
