@@ -214,6 +214,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [davidharcombe/sbt-multi-publish](https://github.com/davidharcombe/sbt-multi-publish) | 6 |
 | [sbt/ant4sbt](https://github.com/sbt/ant4sbt) | 6 |
 | [jpsacha/sbt-imagej](https://github.com/jpsacha/sbt-imagej) | 6 |
+| [fommil/sbt-scala-monkey](https://github.com/fommil/sbt-scala-monkey) | 5 |
 | [philcali/cronish-sbt](https://github.com/philcali/cronish-sbt) | 5 |
 | [timt/sbt-npm](https://github.com/timt/sbt-npm) | 5 |
 | [casualjim/sbt-jelastic-deploy](https://github.com/casualjim/sbt-jelastic-deploy) | 5 |
