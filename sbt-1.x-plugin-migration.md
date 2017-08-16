@@ -29,7 +29,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [xerial/sbt-pack](https://github.com/xerial/sbt-pack) | 292 | released | `addSbtPlugin("org.xerial.sbt" % "sbt-pack" % "0.9.0")` |
 | [dcaoyuan/nbscala](https://github.com/dcaoyuan/nbscala) | 242 | ? |
 | [eed3si9n/scalaxb](https://github.com/eed3si9n/scalaxb) | 241 | ? |
-| [sbt/sbt-onejar](https://github.com/sbt/sbt-onejar) | 224 | ? |
+| [sbt/sbt-onejar](https://github.com/sbt/sbt-onejar) | 224 | ? | https://github.com/sbt/sbt-onejar/pull/34 |
 | [sbt/sbt-git](https://github.com/sbt/sbt-git) | 223 | released |`addSbtPlugin("com.typesafe.sbt" % "sbt-git" % "0.9.3")` |
 | [sbt/sbt-scalariform](https://github.com/sbt/sbt-scalariform) | 214 | merged | https://github.com/sbt/sbt-scalariform/pull/57 |
 | [ensime/ensime-sbt](https://github.com/ensime/ensime-sbt) | 204 | | https://github.com/ensime/ensime-sbt/issues/237 |
