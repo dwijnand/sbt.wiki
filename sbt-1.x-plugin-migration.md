@@ -135,6 +135,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [alexarchambault/sbt-notebook](https://github.com/alexarchambault/sbt-notebook) | 29 |
 | [thesamet/sbt-protoc](https://github.com/thesamet/sbt-protoc) | 29 |
 | [romanowski/hoarder](https://github.com/romanowski/hoarder) | 28 |
+| [fommil/sbt-big-project](https://github.com/fommil/sbt-big-project) | 27 |
 | [Geal/sbt-clojure](https://github.com/Geal/sbt-clojure) | 27 |
 | [n8han/posterous-sbt](https://github.com/n8han/posterous-sbt) | 26 |
 | [pishen/sbt-emr-spark](https://github.com/pishen/sbt-emr-spark) | 26 | reported | https://github.com/pishen/sbt-emr-spark/issues/14 |
