@@ -137,6 +137,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [romanowski/hoarder](https://github.com/romanowski/hoarder) | 28 |
 | [Geal/sbt-clojure](https://github.com/Geal/sbt-clojure) | 27 |
 | [n8han/posterous-sbt](https://github.com/n8han/posterous-sbt) | 26 |
+| [pishen/sbt-emr-spark](https://github.com/pishen/sbt-emr-spark) | 26 | reported | https://github.com/pishen/sbt-emr-spark/issues/14 |
 | [sbt/sbt-unique-version](https://github.com/sbt/sbt-unique-version) | 24 |
 | [etsy/sbt-checkstyle-plugin](https://github.com/etsy/sbt-checkstyle-plugin) | 24 |
 | [tototoshi/sbt-build-files-watcher](https://github.com/tototoshi/sbt-build-files-watcher) | 23 |
@@ -252,4 +253,3 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [maichler/sbt-jupiter-interface](https://github.com/maichler/sbt-jupiter-interface) | 0 |
 | [ssanj/sbt-scuggest](https://github.com/ssanj/sbt-scuggest) | 0 |
 | [reactific/sbt-reactific](https://github.com/reactific/sbt-reactific) | 0 | In Progress | https://github.com/reactific/sbt-reactific/commit/8dcaeba461659e033d10815a1fed23d8efcb97ee |
-| [pishen/sbt-emr-spark](https://github.com/pishen/sbt-emr-spark) | 26 | reported | https://github.com/pishen/sbt-emr-spark/issues/14 |
