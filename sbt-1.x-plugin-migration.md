@@ -102,7 +102,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [xuwei-k/sbt-class-diagram](https://github.com/xuwei-k/sbt-class-diagram) | 50 | released | addSbtPlugin("com.github.xuwei-k" % "sbt-class-diagram" % "0.2.1") |
 | [jodersky/sbt-jni](https://github.com/jodersky/sbt-jni) | 48 | released | addSbtPlugin("ch.jodersky" % "sbt-jni" % "1.3.0-M1") |
 | [ktoso/sbt-jol](https://github.com/ktoso/sbt-jol) | 48 | released |
-| [tototoshi/sbt-musical](https://github.com/tototoshi/sbt-musical) | 47 |
+| [tototoshi/sbt-musical](https://github.com/tototoshi/sbt-musical) | 47 | reported | https://github.com/tototoshi/sbt-musical/issues/6 |
 | [sbt/sbt-man](https://github.com/sbt/sbt-man) | 46 |
 | [ThoughtWorksInc/sbt-api-mappings](https://github.com/ThoughtWorksInc/sbt-api-mappings) | 45 | released | `addSbtPlugin("com.thoughtworks.sbt-api-mappings" % "sbt-api-mappings" % "2.0.0")` |
 | [softprops/less-sbt](https://github.com/softprops/less-sbt) | 45 |
