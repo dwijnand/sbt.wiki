@@ -58,7 +58,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [Tapad/sbt-docker-compose](https://github.com/Tapad/sbt-docker-compose) | 79 |
 | [scoverage/sbt-coveralls](https://github.com/scoverage/sbt-coveralls) | 77 |
 | [gatling/gatling-sbt](https://github.com/gatling/gatling-sbt) | 77 |  | https://github.com/gatling/gatling-sbt/pull/45 |
-| [sbt/sbt-boilerplate](https://github.com/sbt/sbt-boilerplate) | 76 | in progress | https://github.com/sbt/sbt-boilerplate/pull/24 |
+| [sbt/sbt-boilerplate](https://github.com/sbt/sbt-boilerplate) | 76 | released | `addSbtPlugin("io.spray" % "sbt-boilerplate" % "0.6.1")` |
 | [frugalmechanic/fm-sbt-s3-resolver](https://github.com/frugalmechanic/fm-sbt-s3-resolver) | 76 |
 | [dispalt/sbt-reactjs](https://github.com/dispalt/sbt-reactjs) | 75 |
 | [sbt/sbt-scalabuff](https://github.com/sbt/sbt-scalabuff) | 74 |
