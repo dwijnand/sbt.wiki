@@ -54,7 +54,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [gilt/sbt-aws-lambda](https://github.com/gilt/sbt-aws-lambda) | 88 | ?
 | [heroku/sbt-heroku](https://github.com/heroku/sbt-heroku) | 85 | reported | https://github.com/heroku/sbt-heroku/issues/38 |
 | [dwijnand/sbt-dynver](https://github.com/dwijnand/sbt-dynver) | 83 | released | `addSbtPlugin("com.dwijnand" % "sbt-dynver" % "2.0.0")` |
-| [sbt/sbt-unidoc](https://github.com/sbt/sbt-unidoc) | 83 | released | `addSbtPlugin("com.eed3si9n" % "sbt-unidoc" % "0.4.1") ` |
+| [sbt/sbt-unidoc](https://github.com/sbt/sbt-unidoc) | 83 | released | `addSbtPlugin("com.eed3si9n" % "sbt-unidoc" % "0.4.1")` |
 | [Tapad/sbt-docker-compose](https://github.com/Tapad/sbt-docker-compose) | 79 |
 | [scoverage/sbt-coveralls](https://github.com/scoverage/sbt-coveralls) | 77 |
 | [gatling/gatling-sbt](https://github.com/gatling/gatling-sbt) | 77 |  | https://github.com/gatling/gatling-sbt/pull/45 |
@@ -91,7 +91,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [skipoleschris/xsbt-cucumber-plugin](https://github.com/skipoleschris/xsbt-cucumber-plugin) | 54 |
 | [softprops/sbt-growl-plugin](https://github.com/softprops/sbt-growl-plugin) | 54 |
 | [sbt/sbt-dirty-money](https://github.com/sbt/sbt-dirty-money) | 53 |
-| [albuch/sbt-dependency-check](https://github.com/albuch/sbt-dependency-check) | 53 | released | addSbtPlugin("net.vonbuchholtz" % "sbt-dependency-check" % "0.1.10")
+| [albuch/sbt-dependency-check](https://github.com/albuch/sbt-dependency-check) | 53 | released | `addSbtPlugin("net.vonbuchholtz" % "sbt-dependency-check" % "0.1.10")` |
 | [JetBrains/sbt-structure](https://github.com/JetBrains/sbt-structure) | 53 |
 | [ArpNetworking/sbt-typescript](https://github.com/ArpNetworking/sbt-typescript) | 52 |
 | [bytedeco/sbt-javacv](https://github.com/bytedeco/sbt-javacv) | 51 |
@@ -99,8 +99,8 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [Verizon/sbt-rig](https://github.com/Verizon/sbt-rig) | 50 |
 | [unicredit/sbt-swagger-codegen](https://github.com/unicredit/sbt-swagger-codegen) | 50 |
 | [sbt/sbt-pom-reader](https://github.com/sbt/sbt-pom-reader) | 50 |
-| [xuwei-k/sbt-class-diagram](https://github.com/xuwei-k/sbt-class-diagram) | 50 | released | addSbtPlugin("com.github.xuwei-k" % "sbt-class-diagram" % "0.2.1") |
-| [jodersky/sbt-jni](https://github.com/jodersky/sbt-jni) | 48 | released | addSbtPlugin("ch.jodersky" % "sbt-jni" % "1.3.0-M1") |
+| [xuwei-k/sbt-class-diagram](https://github.com/xuwei-k/sbt-class-diagram) | 50 | released | `addSbtPlugin("com.github.xuwei-k" % "sbt-class-diagram" % "0.2.1")` |
+| [jodersky/sbt-jni](https://github.com/jodersky/sbt-jni) | 48 | released | `addSbtPlugin("ch.jodersky" % "sbt-jni" % "1.3.0-M1")` |
 | [ktoso/sbt-jol](https://github.com/ktoso/sbt-jol) | 48 | released |
 | [tototoshi/sbt-musical](https://github.com/tototoshi/sbt-musical) | 47 | reported | https://github.com/tototoshi/sbt-musical/issues/6 |
 | [sbt/sbt-man](https://github.com/sbt/sbt-man) | 46 |
