@@ -57,7 +57,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [sbt/sbt-unidoc](https://github.com/sbt/sbt-unidoc) | 83 | released | `addSbtPlugin("com.eed3si9n" % "sbt-unidoc" % "0.4.1") ` |
 | [Tapad/sbt-docker-compose](https://github.com/Tapad/sbt-docker-compose) | 79 |
 | [scoverage/sbt-coveralls](https://github.com/scoverage/sbt-coveralls) | 77 |
-| [gatling/gatling-sbt](https://github.com/gatling/gatling-sbt) | 77 |
+| [gatling/gatling-sbt](https://github.com/gatling/gatling-sbt) | 77 |  | https://github.com/gatling/gatling/issues/3344 |
 | [sbt/sbt-boilerplate](https://github.com/sbt/sbt-boilerplate) | 76 | in progress | https://github.com/sbt/sbt-boilerplate/pull/24 |
 | [frugalmechanic/fm-sbt-s3-resolver](https://github.com/frugalmechanic/fm-sbt-s3-resolver) | 76 |
 | [dispalt/sbt-reactjs](https://github.com/dispalt/sbt-reactjs) | 75 |
