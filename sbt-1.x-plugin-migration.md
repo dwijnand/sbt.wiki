@@ -122,7 +122,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [tototoshi/sbt-slick-codegen](https://github.com/tototoshi/sbt-slick-codegen) | 35 |  | https://github.com/tototoshi/sbt-slick-codegen/pull/14 |
 | [sbt/sbt-multi-jvm](https://github.com/sbt/sbt-multi-jvm) | 35 | merged | https://github.com/sbt/sbt-multi-jvm/pull/34/files |
 | [Verizon/sbt-blockade](https://github.com/Verizon/sbt-blockade) | 33 |
-| [tkawachi/sbt-lock](https://github.com/tkawachi/sbt-lock) | 33 |
+| [tkawachi/sbt-lock](https://github.com/tkawachi/sbt-lock) | 33 | | https://github.com/tkawachi/sbt-lock/pull/19 |
 | [sbt/findbugs4sbt](https://github.com/sbt/findbugs4sbt) | 33 |
 | [sbt/sbt-s3](https://github.com/sbt/sbt-s3) | 33 | PR available | https://github.com/sbt/sbt-s3/pull/40
 | [kavedaa/sbt-javafx](https://github.com/kavedaa/sbt-javafx) | 32 |
