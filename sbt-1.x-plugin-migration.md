@@ -131,7 +131,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [sbt/sbt-osgi](https://github.com/sbt/sbt-osgi) | 30 |
 | [backchatio/xsbt-scalate-generate](https://github.com/backchatio/xsbt-scalate-generate) | 30 |
 | [laughedelic/literator](https://github.com/laughedelic/literator) | 30 |
-| [dwijnand/sbt-travisci](https://github.com/dwijnand/sbt-travisci) | 29 |
+| [dwijnand/sbt-travisci](https://github.com/dwijnand/sbt-travisci) | 29 | released | `addSbtPlugin("com.dwijnand" % "sbt-travisci" % "1.1.0")` |
 | [thricejamie/sbt-meow](https://github.com/thricejamie/sbt-meow) | 29 |
 | [alexarchambault/sbt-notebook](https://github.com/alexarchambault/sbt-notebook) | 29 |
 | [thesamet/sbt-protoc](https://github.com/thesamet/sbt-protoc) | 29 |
