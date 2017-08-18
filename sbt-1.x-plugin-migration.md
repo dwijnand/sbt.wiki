@@ -134,7 +134,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [dwijnand/sbt-travisci](https://github.com/dwijnand/sbt-travisci) | 29 | released | `addSbtPlugin("com.dwijnand" % "sbt-travisci" % "1.1.0")` |
 | [thricejamie/sbt-meow](https://github.com/thricejamie/sbt-meow) | 29 |
 | [alexarchambault/sbt-notebook](https://github.com/alexarchambault/sbt-notebook) | 29 |
-| [thesamet/sbt-protoc](https://github.com/thesamet/sbt-protoc) | 29 |
+| [thesamet/sbt-protoc](https://github.com/thesamet/sbt-protoc) | 29 | | `addSbtPlugin("com.thesamet" % "sbt-protoc" % "0.99.12-rc5")` |
 | [romanowski/hoarder](https://github.com/romanowski/hoarder) | 28 |
 | [fommil/sbt-big-project](https://github.com/fommil/sbt-big-project) | 27 |
 | [Geal/sbt-clojure](https://github.com/Geal/sbt-clojure) | 27 |
