@@ -162,7 +162,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [xitrum-framework/xitrum-package](https://github.com/xitrum-framework/xitrum-package) | 19 |
 | [wookietreiber/sbt-scaliterate](https://github.com/wookietreiber/sbt-scaliterate) | 18 |
 | [guardian/sbt-teamcity-test-reporting-plugin](https://github.com/guardian/sbt-teamcity-test-reporting-plugin) | 18 |
-| [scalatra/scalatra-sbt](https://github.com/scalatra/scalatra-sbt) | 17 | blocked | on xsbt-web-plugin: https://github.com/scalatra/scalatra-sbt/issues/34 |
+| [scalatra/scalatra-sbt](https://github.com/scalatra/scalatra-sbt) | 17 | | https://github.com/scalatra/scalatra-sbt/issues/34 |
 | [ijuma/junit_xml_listener](https://github.com/ijuma/junit_xml_listener) | 17 |
 | [dcaoyuan/nbsbt](https://github.com/dcaoyuan/nbsbt) | 17 |
 | [bigtoast/sbt-thrift](https://github.com/bigtoast/sbt-thrift) | 16 |
