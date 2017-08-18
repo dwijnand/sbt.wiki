@@ -142,7 +142,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [pishen/sbt-emr-spark](https://github.com/pishen/sbt-emr-spark) | 26 | reported | https://github.com/pishen/sbt-emr-spark/issues/14 |
 | [sbt/sbt-unique-version](https://github.com/sbt/sbt-unique-version) | 24 |
 | [etsy/sbt-checkstyle-plugin](https://github.com/etsy/sbt-checkstyle-plugin) | 24 |
-| [tototoshi/sbt-build-files-watcher](https://github.com/tototoshi/sbt-build-files-watcher) | 23 |
+| [tototoshi/sbt-build-files-watcher](https://github.com/tototoshi/sbt-build-files-watcher) | 23 | | https://github.com/tototoshi/sbt-build-files-watcher/pull/9 |
 | [localytics/sbt-s3](https://github.com/localytics/sbt-s3) | 23 |
 | [sbt/sbt-license-report](https://github.com/sbt/sbt-license-report) | 23 | in progress | https://github.com/sbt/sbt-license-report/pull/36 |
 | [dwijnand/sbt-project-graph](https://github.com/dwijnand/sbt-project-graph) | 22 |
