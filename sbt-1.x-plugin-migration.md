@@ -119,7 +119,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [Gekkio/sbt-jrebel-plugin](https://github.com/Gekkio/sbt-jrebel-plugin) | 38 |
 | [timperrett/sbt-cloudbees-plugin](https://github.com/timperrett/sbt-cloudbees-plugin) | 36 |
 | [scalacenter/sbt-release-early](https://github.com/scalacenter/sbt-release-early) | 36 |
-| [tototoshi/sbt-slick-codegen](https://github.com/tototoshi/sbt-slick-codegen) | 35 |
+| [tototoshi/sbt-slick-codegen](https://github.com/tototoshi/sbt-slick-codegen) | 35 |  | https://github.com/tototoshi/sbt-slick-codegen/pull/14 |
 | [sbt/sbt-multi-jvm](https://github.com/sbt/sbt-multi-jvm) | 35 | merged | https://github.com/sbt/sbt-multi-jvm/pull/34/files |
 | [Verizon/sbt-blockade](https://github.com/Verizon/sbt-blockade) | 33 |
 | [tkawachi/sbt-lock](https://github.com/tkawachi/sbt-lock) | 33 |
