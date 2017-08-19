@@ -45,7 +45,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [typesafehub/migration-manager](https://github.com/typesafehub/migration-manager) | 131 | released | `addSbtPlugin("com.typesafe" % "sbt-mima-plugin" % "0.1.17")` |
 | [sbt/sbt-protobuf](https://github.com/sbt/sbt-protobuf) | 130 | released |`addSbtPlugin("com.github.gseitz" % "sbt-protobuf" % "0.6.2")` |
 | [sbt/sbt-site](https://github.com/sbt/sbt-site) | 129 | released | `addSbtPlugin("com.typesafe.sbt" % "sbt-site" % "1.3.0")` |
-| [tkawachi/sbt-doctest](https://github.com/tkawachi/sbt-doctest) | 119 | merged | https://github.com/tkawachi/sbt-doctest/pull/96 |
+| [tkawachi/sbt-doctest](https://github.com/tkawachi/sbt-doctest) | 119 | released | `addSbtPlugin("com.github.tkawachi" % "sbt-doctest" % "0.7.0")` |
 | [roboscala/sbt-robovm](https://github.com/roboscala/sbt-robovm) | 108 | ? |
 | [scalastyle/scalastyle-sbt-plugin](https://github.com/scalastyle/scalastyle-sbt-plugin) | 107 | merged | https://github.com/scalastyle/scalastyle-sbt-plugin/issues/62 |
 | [47deg/sbt-microsites](https://github.com/47deg/sbt-microsites) | 106 | ? |
