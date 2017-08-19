@@ -257,3 +257,4 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [maichler/sbt-jupiter-interface](https://github.com/maichler/sbt-jupiter-interface) | 0 |
 | [ssanj/sbt-scuggest](https://github.com/ssanj/sbt-scuggest) | 0 |
 | [reactific/sbt-reactific](https://github.com/reactific/sbt-reactific) | 0 | In Progress | https://github.com/reactific/sbt-reactific/commit/8dcaeba461659e033d10815a1fed23d8efcb97ee |
+| [madoushi/sbt-sass](https://github.com/madoushi/sbt-sass) | 30 | In Progress | https://github.com/madoushi/sbt-sass/issues/9 (depends on sbt-web) |
