@@ -131,6 +131,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [sbt/sbt-osgi](https://github.com/sbt/sbt-osgi) | 30 | | https://github.com/sbt/sbt-osgi/issues/40 |
 | [backchatio/xsbt-scalate-generate](https://github.com/backchatio/xsbt-scalate-generate) | 30 |
 | [laughedelic/literator](https://github.com/laughedelic/literator) | 30 |
+| [madoushi/sbt-sass](https://github.com/madoushi/sbt-sass) | 30 | In Progress | https://github.com/madoushi/sbt-sass/issues/9 (depends on sbt-web) |
 | [dwijnand/sbt-travisci](https://github.com/dwijnand/sbt-travisci) | 29 | released | `addSbtPlugin("com.dwijnand" % "sbt-travisci" % "1.1.0")` |
 | [thricejamie/sbt-meow](https://github.com/thricejamie/sbt-meow) | 29 |
 | [alexarchambault/sbt-notebook](https://github.com/alexarchambault/sbt-notebook) | 29 |
@@ -257,4 +258,3 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [maichler/sbt-jupiter-interface](https://github.com/maichler/sbt-jupiter-interface) | 0 |
 | [ssanj/sbt-scuggest](https://github.com/ssanj/sbt-scuggest) | 0 |
 | [reactific/sbt-reactific](https://github.com/reactific/sbt-reactific) | 0 | In Progress | https://github.com/reactific/sbt-reactific/commit/8dcaeba461659e033d10815a1fed23d8efcb97ee |
-| [madoushi/sbt-sass](https://github.com/madoushi/sbt-sass) | 30 | In Progress | https://github.com/madoushi/sbt-sass/issues/9 (depends on sbt-web) |
