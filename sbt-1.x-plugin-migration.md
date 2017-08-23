@@ -47,7 +47,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [sbt/sbt-site](https://github.com/sbt/sbt-site) | 129 | released | `addSbtPlugin("com.typesafe.sbt" % "sbt-site" % "1.3.0")` |
 | [tkawachi/sbt-doctest](https://github.com/tkawachi/sbt-doctest) | 119 | released | `addSbtPlugin("com.github.tkawachi" % "sbt-doctest" % "0.7.0")` |
 | [roboscala/sbt-robovm](https://github.com/roboscala/sbt-robovm) | 108 | ? |
-| [scalastyle/scalastyle-sbt-plugin](https://github.com/scalastyle/scalastyle-sbt-plugin) | 107 | merged | https://github.com/scalastyle/scalastyle-sbt-plugin/issues/62 |
+| [scalastyle/scalastyle-sbt-plugin](https://github.com/scalastyle/scalastyle-sbt-plugin) | 107 | released | `addSbtPlugin("org.scalastyle" %% "scalastyle-sbt-plugin" % "1.0.0")` |
 | [47deg/sbt-microsites](https://github.com/47deg/sbt-microsites) | 106 | ? |
 | [sbt/sbt-header](https://github.com/sbt/sbt-header) | 102 | released | `addSbtPlugin("de.heikoseeberger" % "sbt-header" % "3.0.0")` |
 | [sbt/sbt-groll](https://github.com/sbt/sbt-groll) | 97 | released |`addSbtPlugin("de.heikoseeberger" % "sbt-groll" % "6.0.0")` |
