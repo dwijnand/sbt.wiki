@@ -84,7 +84,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [gilt/sbt-dependency-graph-sugar](https://github.com/gilt/sbt-dependency-graph-sugar) | 58 |
 | [arktekk/sbt-aether-deploy](https://github.com/arktekk/sbt-aether-deploy) | 57 |
 | [saurfang/sbt-spark-submit](https://github.com/saurfang/sbt-spark-submit) | 55 |
-| [sbt/sbt-proguard](https://github.com/sbt/sbt-proguard) | 55 |
+| [sbt/sbt-proguard](https://github.com/sbt/sbt-proguard) | 55 | ? | https://github.com/sbt/sbt-proguard/pull/19 |
 | [jenkinsci/sbt-plugin](https://github.com/jenkinsci/sbt-plugin) | 55 |
 | [softprops/coffeescripted-sbt](https://github.com/softprops/coffeescripted-sbt) | 55 |
 | [dscleaver/sbt-quickfix](https://github.com/dscleaver/sbt-quickfix) | 54 |
