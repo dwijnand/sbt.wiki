@@ -29,7 +29,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [sbt/sbt-buildinfo](https://github.com/sbt/sbt-buildinfo) | 307 | released | `addSbtPlugin("com.eed3si9n" % "sbt-buildinfo" % "0.7.0")` |
 | [xerial/sbt-pack](https://github.com/xerial/sbt-pack) | 292 | released | `addSbtPlugin("org.xerial.sbt" % "sbt-pack" % "0.9.0")` |
 | [dcaoyuan/nbscala](https://github.com/dcaoyuan/nbscala) | 242 | ? |
-| [eed3si9n/scalaxb](https://github.com/eed3si9n/scalaxb) | 241 | ? |
+| [eed3si9n/scalaxb](https://github.com/eed3si9n/scalaxb) | 241 | released | `addSbtPlugin("org.scalaxb" % "sbt-scalaxb" % "1.5.2")` |
 | [sbt/sbt-onejar](https://github.com/sbt/sbt-onejar) | 224 | ? | https://github.com/sbt/sbt-onejar/pull/34 |
 | [sbt/sbt-git](https://github.com/sbt/sbt-git) | 223 | released |`addSbtPlugin("com.typesafe.sbt" % "sbt-git" % "0.9.3")` |
 | [sbt/sbt-scalariform](https://github.com/sbt/sbt-scalariform) | 214 | released | `addSbtPlugin("org.scalariform" % "sbt-scalariform" % "1.8.0")` |
