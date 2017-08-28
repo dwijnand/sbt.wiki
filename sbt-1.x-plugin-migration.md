@@ -24,7 +24,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [ktoso/sbt-jmh](https://github.com/ktoso/sbt-jmh) | 382 | released | `addSbtPlugin("pl.project13.scala" % "sbt-jmh" % "0.2.27")` |
 | [rtimush/sbt-updates](https://github.com/rtimush/sbt-updates) | 347 | released | `addSbtPlugin("com.timushev.sbt" % "sbt-updates" % "0.3.1")` |
 | [earldouglas/xsbt-web-plugin](https://github.com/earldouglas/xsbt-web-plugin) | 346 | released | `addSbtPlugin("com.earldouglas" % "xsbt-web-plugin" % "4.0.0")`|
-| [scoverage/sbt-scoverage](https://github.com/scoverage/sbt-scoverage) | 336 | merged | https://github.com/scoverage/sbt-scoverage/pull/229 |
+| [scoverage/sbt-scoverage](https://github.com/scoverage/sbt-scoverage) | 336 | released | `addSbtPlugin("org.scoverage" % "sbt-scoverage" % "1.5.1")` |
 | [sbt/sbt-web](https://github.com/sbt/sbt-web) | 311 | released | `addSbtPlugin("com.typesafe.sbt" %% "sbt-web" % "1.4.2")` |
 | [sbt/sbt-buildinfo](https://github.com/sbt/sbt-buildinfo) | 307 | released | `addSbtPlugin("com.eed3si9n" % "sbt-buildinfo" % "0.7.0")` |
 | [xerial/sbt-pack](https://github.com/xerial/sbt-pack) | 292 | released | `addSbtPlugin("org.xerial.sbt" % "sbt-pack" % "0.9.0")` |
