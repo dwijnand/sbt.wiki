@@ -63,7 +63,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [frugalmechanic/fm-sbt-s3-resolver](https://github.com/frugalmechanic/fm-sbt-s3-resolver) | 76 |
 | [dispalt/sbt-reactjs](https://github.com/dispalt/sbt-reactjs) | 75 |
 | [sbt/sbt-scalabuff](https://github.com/sbt/sbt-scalabuff) | 74 |
-| [sbt/sbt-pgp](https://github.com/sbt/sbt-pgp) | 74 | released (M) | `addSbtPlugin("com.jsuereth" % "sbt-pgp" % "1.1.0-M1")` |
+| [sbt/sbt-pgp](https://github.com/sbt/sbt-pgp) | 74 | released (M) | `addSbtPlugin("com.jsuereth" % "sbt-pgp" % "1.1.0")` |
 | [sbt/jacoco4sbt](https://github.com/sbt/jacoco4sbt) | 74 |
 | [sbt/sbt-doge](https://github.com/sbt/sbt-doge) | 73 | superseded | now part of sbt |
 | [ohnosequences/sbt-s3-resolver](https://github.com/ohnosequences/sbt-s3-resolver) | 72 |
