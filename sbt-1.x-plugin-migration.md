@@ -130,7 +130,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [kavedaa/sbt-javafx](https://github.com/kavedaa/sbt-javafx) | 32 |
 | [sbt/cpd4sbt](https://github.com/sbt/cpd4sbt) | 32 |
 | [kalmanb/sbt-ctags](https://github.com/kalmanb/sbt-ctags) | 32 |
-| [sbt/sbt-osgi](https://github.com/sbt/sbt-osgi) | 30 | | https://github.com/sbt/sbt-osgi/issues/40 |
+| [sbt/sbt-osgi](https://github.com/sbt/sbt-osgi) | 32 | released | https://github.com/sbt/sbt-osgi/issues/40 |
 | [backchatio/xsbt-scalate-generate](https://github.com/backchatio/xsbt-scalate-generate) | 30 |
 | [laughedelic/literator](https://github.com/laughedelic/literator) | 30 |
 | [madoushi/sbt-sass](https://github.com/madoushi/sbt-sass) | 30 | In Progress | https://github.com/madoushi/sbt-sass/issues/9 (depends on sbt-web) |
