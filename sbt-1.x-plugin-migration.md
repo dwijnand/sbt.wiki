@@ -115,6 +115,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [philcali/sbt-lwjgl-plugin](https://github.com/philcali/sbt-lwjgl-plugin) | 42 |
 | [earldouglas/sbt-frege](https://github.com/earldouglas/sbt-frege) | 39 |
 | [Lifty/lifty](https://github.com/Lifty/lifty) | 39 |
+| [irundaia/sbt-sassify](https://github.com/irundaia/sbt-sassify) | 39 | in progress | https://github.com/irundaia/sbt-sassify/pull/27 
 | [localytics/sbt-dynamodb](https://github.com/localytics/sbt-dynamodb) | 38 |
 | [remeniuk/sbt-netbeans-plugin](https://github.com/remeniuk/sbt-netbeans-plugin) | 38 |
 | [Gekkio/sbt-jrebel-plugin](https://github.com/Gekkio/sbt-jrebel-plugin) | 38 |
