@@ -29,3 +29,5 @@
 ### Additional links/info
 
 * https://bintray.com/sbt/notifications
+
+Search across modules: https://github.com/search?utf8=%E2%9C%93&q=repo%3Asbt%2Fsbt+repo%3Asbt%2Fzinc+repo%3Asbt%2Flibrarymanagement+repo%3Asbt%2Futil+repo%3Asbt%2Fio+fileToRichFile&type=Code
