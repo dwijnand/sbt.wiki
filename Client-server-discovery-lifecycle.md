@@ -1,1 +1,1 @@
-For older discussion see [XArchived:-Client-server-discovery-lifecycle]
+For older discussion see [XArchived: Client server discovery lifecycle](./XArchived:-Client-server-discovery-lifecycle)
