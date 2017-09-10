@@ -1,0 +1,1 @@
+For older discussion see [XArchived:-Client-server-discovery-lifecycle]
