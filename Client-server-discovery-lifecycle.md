@@ -15,7 +15,8 @@ This file will be placed under `$cwd/project/target/`.
 
 ```
 {
-   "url": "tcp://127.0.0.0:xxxx"
+   "url": "tcp://127.0.0.0:xxxx",
+   "token": "****"
 }
 ```
 
