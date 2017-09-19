@@ -48,7 +48,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [tkawachi/sbt-doctest](https://github.com/tkawachi/sbt-doctest) | 119 | released | `addSbtPlugin("com.github.tkawachi" % "sbt-doctest" % "0.7.0")` |
 | [roboscala/sbt-robovm](https://github.com/roboscala/sbt-robovm) | 108 | ? |
 | [scalastyle/scalastyle-sbt-plugin](https://github.com/scalastyle/scalastyle-sbt-plugin) | 107 | released | `addSbtPlugin("org.scalastyle" %% "scalastyle-sbt-plugin" % "1.0.0")` |
-| [47deg/sbt-microsites](https://github.com/47deg/sbt-microsites) | 106 | ? |
+| [47deg/sbt-microsites](https://github.com/47deg/sbt-microsites) | 106 | released | `addSbtPlugin("com.47deg"  % "sbt-microsites" % "0.7.0")`
 | [sbt/sbt-header](https://github.com/sbt/sbt-header) | 102 | released | `addSbtPlugin("de.heikoseeberger" % "sbt-header" % "3.0.0")` |
 | [sbt/sbt-groll](https://github.com/sbt/sbt-groll) | 97 | released |`addSbtPlugin("de.heikoseeberger" % "sbt-groll" % "6.0.0")` |
 | [ceedubs/sbt-ctags](https://github.com/ceedubs/sbt-ctags) | 90 | ?
