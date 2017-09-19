@@ -184,7 +184,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [ThoughtWorksInc/sbt-scala-js-map](https://github.com/ThoughtWorksInc/sbt-scala-js-map) | 12 |
 | [ritschwumm/xsbt-webstart](https://github.com/ritschwumm/xsbt-webstart) | 12 |
 | [lloydmeta/sbt-opencv](https://github.com/lloydmeta/sbt-opencv) | 11 |
-| [johanandren/sbt-taglist](https://github.com/johanandren/sbt-taglist) | 11 |
+| [johanandren/sbt-taglist](https://github.com/johanandren/sbt-taglist) | 11 | released | `addSbtPlugin("com.markatta" % "sbt-taglist" % "1.4.0")`
 | [todesking/sbt-conflict-classes](https://github.com/todesking/sbt-conflict-classes) | 11 | | https://github.com/todesking/sbt-conflict-classes/pull/3 |
 | [tptodorov/sbt-cloudformation](https://github.com/tptodorov/sbt-cloudformation) | 11 |
 | [localytics/sbt-sqs](https://github.com/localytics/sbt-sqs) | 11 |
