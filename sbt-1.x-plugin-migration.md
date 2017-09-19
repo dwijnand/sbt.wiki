@@ -202,7 +202,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [reikje/npt](https://github.com/reikje/npt) | 8 |
 | [scalatra/sbt-requirejs](https://github.com/scalatra/sbt-requirejs) | 8 |
 | [sqality/sbt-scct](https://github.com/sqality/sbt-scct) | 8 |
-| [sbt/sbt-testng](https://github.com/sbt/sbt-testng) | 8 |
+| [sbt/sbt-testng](https://github.com/sbt/sbt-testng) | 8 | released | `addSbtPlugin("de.johoop" % "sbt-testng-plugin" % "3.1.1"`
 | [ktoso/sbt-jcstress](https://github.com/ktoso/sbt-jcstress) | 8 | released |
 | [typesafehub/sbt-java-formatter](https://github.com/typesafehub/sbt-java-formatter) | 8 | released |
 | [ngs-doo/dsl-compiler-client](https://github.com/ngs-doo/dsl-compiler-client) | 7 |
