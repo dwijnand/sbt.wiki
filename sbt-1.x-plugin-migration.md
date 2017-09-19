@@ -56,7 +56,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [heroku/sbt-heroku](https://github.com/heroku/sbt-heroku) | 85 | released | `addSbtPlugin("com.heroku" % "sbt-heroku" % "2.0.0")` |
 | [dwijnand/sbt-dynver](https://github.com/dwijnand/sbt-dynver) | 83 | released | `addSbtPlugin("com.dwijnand" % "sbt-dynver" % "2.0.0")` |
 | [sbt/sbt-unidoc](https://github.com/sbt/sbt-unidoc) | 83 | released | `addSbtPlugin("com.eed3si9n" % "sbt-unidoc" % "0.4.1")` |
-| [Tapad/sbt-docker-compose](https://github.com/Tapad/sbt-docker-compose) | 79 |
+| [Tapad/sbt-docker-compose](https://github.com/Tapad/sbt-docker-compose) | 79 | released | `addSbtPlugin("com.tapad" % "sbt-docker-compose" % "1.0.28")`
 | [scoverage/sbt-coveralls](https://github.com/scoverage/sbt-coveralls) | 77 |
 | [gatling/gatling-sbt](https://github.com/gatling/gatling-sbt) | 77 | released | `addSbtPlugin("io.gatling" % "gatling-sbt" % "2.2.2")` |
 | [sbt/sbt-boilerplate](https://github.com/sbt/sbt-boilerplate) | 76 | released | `addSbtPlugin("io.spray" % "sbt-boilerplate" % "0.6.1")` |
