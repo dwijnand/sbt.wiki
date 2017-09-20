@@ -159,7 +159,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [reaktor/sbt-deploy](https://github.com/reaktor/sbt-deploy) | 21 |
 | [kamon-io/sbt-aspectj-runner](https://github.com/kamon-io/sbt-aspectj-runner) | 21 | in progress | https://github.com/kamon-io/sbt-aspectj-runner/pull/12 |
 | [oedura/scavro](https://github.com/oedura/scavro) | 20 |
-| [ihji/sbt-antlr4](https://github.com/ihji/sbt-antlr4) | 20 |
+| [ihji/sbt-antlr4](https://github.com/ihji/sbt-antlr4) | 20 | released | `addSbtPlugin("com.simplytyped" % "sbt-antlr4" % "0.8.0")` + `enablePlugins(Antlr4Plugin)`|
 | [choucrifahed/sbt-elm](https://github.com/choucrifahed/sbt-elm) | 20 |
 | [cdietze/sbt-gwt-plugin](https://github.com/cdietze/sbt-gwt-plugin) | 20 |
 | [yoshiyoshifujii/sbt-aws-serverless](https://github.com/yoshiyoshifujii/sbt-aws-serverless) | 20 |
