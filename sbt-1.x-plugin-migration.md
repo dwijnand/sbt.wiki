@@ -149,7 +149,7 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [etsy/sbt-checkstyle-plugin](https://github.com/etsy/sbt-checkstyle-plugin) | 24 | in progress | https://github.com/etsy/sbt-checkstyle-plugin/pull/28 |
 | [tototoshi/sbt-build-files-watcher](https://github.com/tototoshi/sbt-build-files-watcher) | 23 | | https://github.com/tototoshi/sbt-build-files-watcher/pull/9 |
 | [localytics/sbt-s3](https://github.com/localytics/sbt-s3) | 23 |
-| [sbt/sbt-license-report](https://github.com/sbt/sbt-license-report) | 23 | merged | https://github.com/sbt/sbt-license-report/pull/36 |
+| [sbt/sbt-license-report](https://github.com/sbt/sbt-license-report) | 23 | released | `addSbtPlugin("com.typesafe.sbt" % "sbt-license-report" % "1.2.0")` |
 | [dwijnand/sbt-project-graph](https://github.com/dwijnand/sbt-project-graph) | 22 |
 | [sbt/sbt-slash](https://github.com/sbt/sbt-slash) | 22 |
 | [sqs/sbt-elasticbeanstalk](https://github.com/sqs/sbt-elasticbeanstalk) | 22 |
