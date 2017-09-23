@@ -113,9 +113,9 @@ The third column is either the available sbt 1.x plugin or a note the status of 
 | [CSUG/sbt-one-log](https://github.com/CSUG/sbt-one-log) | 44 |
 | [jrudolph/sbt-cross-building](https://github.com/jrudolph/sbt-cross-building) | 43 | superseded | use sbt 0.13.16 |
 | [philcali/sbt-lwjgl-plugin](https://github.com/philcali/sbt-lwjgl-plugin) | 42 |
+| [irundaia/sbt-sassify](https://github.com/irundaia/sbt-sassify) | 42 | released | `addSbtPlugin("org.irundaia.sbt" % "sbt-sassify" % "1.4.10")`
 | [earldouglas/sbt-frege](https://github.com/earldouglas/sbt-frege) | 39 |
-| [Lifty/lifty](https://github.com/Lifty/lifty) | 39 |
-| [irundaia/sbt-sassify](https://github.com/irundaia/sbt-sassify) | 39 | in progress | https://github.com/irundaia/sbt-sassify/pull/27 
+| [Lifty/lifty](https://github.com/Lifty/lifty) | 39 | 
 | [localytics/sbt-dynamodb](https://github.com/localytics/sbt-dynamodb) | 38 | released | `addSbtPlugin("com.localytics" % "sbt-dynamodb" % "2.0.0")` |
 | [remeniuk/sbt-netbeans-plugin](https://github.com/remeniuk/sbt-netbeans-plugin) | 38 |
 | [Gekkio/sbt-jrebel-plugin](https://github.com/Gekkio/sbt-jrebel-plugin) | 38 |
