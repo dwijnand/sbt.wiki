@@ -24,7 +24,7 @@
 * https://github.com/sbt/zinc/pulls
 * https://github.com/sbt/zinc/releases
 * https://bintray.com/sbt/maven-releases/zinc
-* 1.0.0
+* 1.0.2
 
 ### [sbt/sbt](https://github.com/sbt/sbt)
 
