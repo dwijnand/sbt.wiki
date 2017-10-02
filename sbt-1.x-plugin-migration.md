@@ -106,6 +106,7 @@
 | [joescii/sbt-js-test](https://github.com/joescii/sbt-js-test)                                                           |   10 | ?           | ? |
 | [stefri/sbt-emberjs](https://github.com/stefri/sbt-emberjs)                                                             |   10 | ?           | ? |
 | [josephearl/sbt-findbugs](https://github.com/josephearl/sbt-findbugs)                                                   |   10 | ?           | ? |
+| [gilt/sbt-aspectjweaver](https://github.com/gilt/sbt-aspectjweaver)                                                     |   10 | reported    | ? |
 | [qifun/sbt-haxe](https://github.com/qifun/sbt-haxe)                                                                     |    9 | ?           | ? |
 | [softprops/jot](https://github.com/softprops/jot)                                                                       |    9 | ?           | ? |
 | [whysoserious/sbt-process-runner](https://github.com/whysoserious/sbt-process-runner)                                   |    9 | ?           | ? |
@@ -268,3 +269,4 @@
 | [xerial/sbt-jcheckstyle](https://github.com/xerial/sbt-jcheckstyle)                       |     4 | `addSbtPlugin("org.xerial.sbt" % "sbt-jcheckstyle" % "0.2.0")`                        |
 | [cuzfrog/sbt-tmpfs](https://github.com/cuzfrog/sbt-tmpfs)                                 |     3 | `addSbtPlugin("com.github.cuzfrog" % "sbt-tmpfs" % "0.3.0")`                          |
 | [laughedelic/sbt-publish-more](https://github.com/laughedelic/sbt-publish-more)           |     1 | `addSbtPlugin("laughedelic" % "sbt-publish-more" % "0.1.0")`                          |
+
