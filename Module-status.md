@@ -26,6 +26,13 @@
 * https://bintray.com/sbt/maven-releases/zinc
 * 1.0.0
 
+### [sbt/sbt](https://github.com/sbt/sbt)
+
+* https://github.com/sbt/sbt/pulls
+* https://github.com/sbt/sbt/releases
+* https://bintray.com/sbt/maven-releases/sbt/
+* 1.0.2
+
 ### Additional links/info
 
 * https://bintray.com/sbt/notifications
