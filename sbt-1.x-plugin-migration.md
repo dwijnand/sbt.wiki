@@ -61,8 +61,8 @@
 | [sbt/sbt-scalabuff](https://github.com/sbt/sbt-scalabuff)                                                               |   74 | ?           | ? |
 | [sbt/sbt-pgp](https://github.com/sbt/sbt-pgp)                                                                           |   74 | released    | `addSbtPlugin("com.jsuereth" % "sbt-pgp" % "1.1.0")` |
 | [sbt/sbt-jacoco](https://github.com/sbt/sbt-jacoco)                                                                     |   74 | released    | `addSbtPlugin("org.scala-sbt", "sbt-jacoco", "3.0.0")` (formerly `jacoco4sbt`) |
-| [sbt/sbt-doge](https://github.com/sbt/sbt-doge)                                                                         |   73 | superseded  | now part of sbt |
-| [ohnosequences/sbt-s3-resolver](https://github.com/ohnosequences/sbt-s3-resolver)                                       |   72 | released    | `addSbtPlugin("ohnosequences" % "sbt-s3-resolver" % "0.17.0")`
+| [sbt/sbt-doge](https://github.com/sbt/sbt-doge)                                                                         |   74 | superseded  | now part of sbt |
+| [ohnosequences/sbt-s3-resolver](https://github.com/ohnosequences/sbt-s3-resolver)                                       |   74 | released    | `addSbtPlugin("ohnosequences" % "sbt-s3-resolver" % "0.18.0")` |
 | [shivawu/sbt-maven-plugin](https://github.com/shivawu/sbt-maven-plugin)                                                 |   70 | ?           | ? |
 | [agemooij/sbt-prompt](https://github.com/agemooij/sbt-prompt)                                                           |   70 | released    | `addSbtPlugin("com.scalapenos" % "sbt-prompt" % "1.0.2")`
 | [gilt/sbt-newrelic](https://github.com/gilt/sbt-newrelic)                                                               |   69 | released    | `addSbtPlugin("com.gilt.sbt" % "sbt-newrelic" % "0.2.1")`
@@ -146,6 +146,7 @@
 | [tototoshi/sbt-build-files-watcher](https://github.com/tototoshi/sbt-build-files-watcher)                               |   23 | merged      | https://github.com/tototoshi/sbt-build-files-watcher/pull/9 |
 | [localytics/sbt-s3](https://github.com/localytics/sbt-s3)                                                               |   23 | ?           | ? |
 | [sbt/sbt-license-report](https://github.com/sbt/sbt-license-report)                                                     |   23 | released    | `addSbtPlugin("com.typesafe.sbt" % "sbt-license-report" % "1.2.0")` |
+| [ohnosequences/sbt-github-release](https://github.com/ohnosequences/sbt-github-release)                                       |   22 | released    | `addSbtPlugin("ohnosequences" % "sbt-github-release" % "0.5.0")` |
 | [dwijnand/sbt-project-graph](https://github.com/dwijnand/sbt-project-graph)                                             |   22 | ?           | ? |
 | [sbt/sbt-slash](https://github.com/sbt/sbt-slash)                                                                       |   22 | ?           | ? |
 | [sqs/sbt-elasticbeanstalk](https://github.com/sqs/sbt-elasticbeanstalk)                                                 |   22 | ?           | ? |
@@ -244,6 +245,7 @@
 | [btd/sbt-less-plugin](https://github.com/btd/sbt-less-plugin)                                                           |    2 | ?           | ? |
 | [earldouglas/sbt-heroku-deploy](https://github.com/earldouglas/sbt-heroku-deploy)                                       |    2 | ?           | ? |
 | [idio/sbt-assembly-log4j2](https://github.com/idio/sbt-assembly-log4j2)                                                 |    2 | ?           | ? |
+| [laughedelic/sbt-publish-more](https://github.com/laughedelic/sbt-publish-more)                                  |    1 | released    | `addSbtPlugin("laughedelic" % "sbt-publish-more" % "0.1.0")` |
 | [lloydmeta/sbt-javacpp](https://github.com/lloydmeta/sbt-javacpp)                                                       |    1 | ?           | ? |
 | [nyavro/spi-plugin](https://github.com/nyavro/spi-plugin)                                                               |    1 | ?           | ? |
 | [reikje/sbt-planout4j](https://github.com/reikje/sbt-planout4j)                                                         |    1 | ?           | ? |
