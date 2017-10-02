@@ -218,7 +218,7 @@
 | [sbt/sbt-boilerplate](https://github.com/sbt/sbt-boilerplate)                             |    76 | `addSbtPlugin("io.spray" % "sbt-boilerplate" % "0.6.1")`                              |
 | [frugalmechanic/fm-sbt-s3-resolver](https://github.com/frugalmechanic/fm-sbt-s3-resolver) |    78 | `addSbtPlugin("com.frugalmechanic" % "fm-sbt-s3-resolver" % "0.12.0")`                |
 | [sbt/sbt-pgp](https://github.com/sbt/sbt-pgp)                                             |    74 | `addSbtPlugin("com.jsuereth" % "sbt-pgp" % "1.1.0")`                                  |
-| [sbt/sbt-jacoco](https://github.com/sbt/sbt-jacoco)                                       |    74 | `addSbtPlugin("com.github.sbt", "sbt-jacoco", "3.0.1")` (formerly `jacoco4sbt`)       |
+| [sbt/sbt-jacoco](https://github.com/sbt/sbt-jacoco)                                       |    74 | `addSbtPlugin("com.github.sbt" % "sbt-jacoco" % "3.0.1")` (formerly `jacoco4sbt`)       |
 | [ohnosequences/sbt-s3-resolver](https://github.com/ohnosequences/sbt-s3-resolver)         |    74 | `addSbtPlugin("ohnosequences" % "sbt-s3-resolver" % "0.18.0")`                        |
 | [agemooij/sbt-prompt](https://github.com/agemooij/sbt-prompt)                             |    70 | `addSbtPlugin("com.scalapenos" % "sbt-prompt" % "1.0.2")`                             |
 | [gilt/sbt-newrelic](https://github.com/gilt/sbt-newrelic)                                 |    69 | `addSbtPlugin("com.gilt.sbt" % "sbt-newrelic" % "0.2.1")`                             |
