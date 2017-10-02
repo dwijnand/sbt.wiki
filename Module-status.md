@@ -3,14 +3,14 @@
 * https://github.com/sbt/io/pulls
 * https://github.com/sbt/io/releases
 * https://bintray.com/sbt/maven-releases/io
-* 1.0.0
+* 1.1.0 and 1.0.1
 
 ### [sbt/util](https://github.com/sbt/util)
 
 * https://github.com/sbt/util/pulls
 * https://github.com/sbt/util/releases
 * https://bintray.com/sbt/maven-releases/util
-* 1.0.0
+* 1.0.1
 
 ### [sbt/librarymanagement](https://github.com/sbt/librarymanagement)
 
