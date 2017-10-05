@@ -2,7 +2,6 @@
 
 | GitHub Page                                                                                                             |Stars | Status      | Details                                                                                                                                                            |
 |-------------------------------------------------------------------------------------------------------------------------|-----:| -----------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [playframework/playframework](https://github.com/playframework/playframework)                                           | 9597 | in progress | Tracked in https://github.com/playframework/playframework/issues/7261, WIP branch in https://github.com/playframework/playframework/pull/7830, pending sbt-web etc |
 | [scala-native/scala-native](https://github.com/scala-native/scala-native)                                               | 2935 | reported    | https://github.com/scala-native/scala-native/issues/915                  |
 | [mpeltonen/sbt-idea](https://github.com/mpeltonen/sbt-idea)                                                             | 1085 | superseded  | IDEA import feature replaces this plugin                                 |
 | [jrudolph/sbt-dependency-graph](https://github.com/jrudolph/sbt-dependency-graph)                                       |  783 | in progress | https://github.com/jrudolph/sbt-dependency-graph/issues/134 and https://github.com/jrudolph/sbt-dependency-graph/commits/w/sbt-1.0.0-M4-support |
@@ -174,6 +173,7 @@
 
 | GitHub Page                                                                               | Stars | Details                                                                               |
 |-------------------------------------------------------------------------------------------|------:|---------------------------------------------------------------------------------------|
+| [playframework/playframework](https://github.com/playframework/playframework)             |  9753 | `addSbtPlugin("com.typesafe.play" % "sbt-plugin" % "2.6.6")`                          |
 | [scala-js/scala-js](https://github.com/scala-js/scala-js)                                 |  3053 | `addSbtPlugin("org.scala-js" % "sbt-scalajs" % "0.6.19")`                             |
 | [sbt/sbt-assembly](https://github.com/sbt/sbt-assembly)                                   |  1092 | `addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "0.14.5")`                            |
 | [coursier/coursier](https://github.com/coursier/coursier)                                 |   966 | `addSbtPlugin("io.get-coursier" % "sbt-coursier" % "1.0.0-RC11")`                     |
@@ -186,6 +186,7 @@
 | [tpolecat/tut](https://github.com/tpolecat/tut)                                           |   398 | `addSbtPlugin("org.tpolecat" % "tut-plugin" % "0.6.0")`                               |
 | [sbt/sbt-release](https://github.com/sbt/sbt-release)                                     |   393 | `addSbtPlugin("com.github.gseitz" % "sbt-release" % "1.0.6")`                         |
 | [ktoso/sbt-jmh](https://github.com/ktoso/sbt-jmh)                                         |   382 | `addSbtPlugin("pl.project13.scala" % "sbt-jmh" % "0.2.27")`                           |
+| [twirl](https://github.com/playframework/twirl)                                           |   360 | `addSbtPlugin("com.typesafe.sbt" % "sbt-twirl" % "1.3.12")`                           |
 | [rtimush/sbt-updates](https://github.com/rtimush/sbt-updates)                             |   347 | `addSbtPlugin("com.timushev.sbt" % "sbt-updates" % "0.3.1")`                          |
 | [earldouglas/xsbt-web-plugin](https://github.com/earldouglas/xsbt-web-plugin)             |   346 | `addSbtPlugin("com.earldouglas" % "xsbt-web-plugin" % "4.0.0")`                       |
 | [scoverage/sbt-scoverage](https://github.com/scoverage/sbt-scoverage)                     |   336 | `addSbtPlugin("org.scoverage" % "sbt-scoverage" % "1.5.1")`                           |
@@ -259,7 +260,7 @@
 | [scalatra/scalatra-sbt](https://github.com/scalatra/scalatra-sbt)                         |    17 | `addSbtPlugin("org.scalatra.sbt" % "sbt-scalatra" % "1.0.0")`                         |
 | [xerial/sbt-sql](https://github.com/xerial/sbt-sql)                                       |    15 | `addSbtPlugin("org.xerial.sbt" % "sbt-sql" % "0.7")`                                  |
 | [sbt/sbt-javaagent](https://github.com/sbt/sbt-javaagent)                                 |    14 | `addSbtPlugin("com.lightbend.sbt" % "sbt-javaagent" % "0.1.3")`                       |
-| [otrebski/sbt-flaky](https://github.com/otrebski/sbt-flaky)                               |    14 | `addSbtPlugin("pl.otrebski" % "sbt-flaky" % "0.13")                                   | <!-- TODO website -->
+| [otrebski/sbt-flaky](https://github.com/otrebski/sbt-flaky)                               |    14 | `addSbtPlugin("pl.otrebski" % "sbt-flaky" % "0.13")`                                   | <!-- TODO website -->
 | [johanandren/sbt-taglist](https://github.com/johanandren/sbt-taglist)                     |    11 | `addSbtPlugin("com.markatta" % "sbt-taglist" % "1.4.0")`                              |
 | [sbt/sbt-testng](https://github.com/sbt/sbt-testng)                                       |     8 | `addSbtPlugin("de.johoop" % "sbt-testng-plugin" % "3.1.1"`                            |
 | [ktoso/sbt-jcstress](https://github.com/ktoso/sbt-jcstress)                               |     8 | `addSbtPlugin("pl.project13.sbt" % "sbt-jcstress" % "0.2.0")`                         |
