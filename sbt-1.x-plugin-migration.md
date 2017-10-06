@@ -11,7 +11,7 @@
 | [sbt/sbt-onejar](https://github.com/sbt/sbt-onejar)                                                                     |  224 | merged      | https://github.com/sbt/sbt-onejar/pull/34 |
 | [sbt/sbt-start-script](https://github.com/sbt/sbt-start-script)                                                         |  149 | superseded  | use sbt-native-packager instead |
 | [softprops/np](https://github.com/softprops/np)                                                                         |  148 | supersed?   | use sbt new? |
-| [roboscala/sbt-robovm](https://github.com/roboscala/sbt-robovm)                                                         |  108 | ?           |
+| [roboscala/sbt-robovm](https://github.com/roboscala/sbt-robovm)                                                         |  108 | dead        | [RoboVM Winding Down](https://robovm.com/robovm-winding-down/)
 | [ceedubs/sbt-ctags](https://github.com/ceedubs/sbt-ctags)                                                               |   90 | ?           | ? |
 | [gilt/sbt-aws-lambda](https://github.com/gilt/sbt-aws-lambda)                                                           |   88 | ?           | ? |
 | [dispalt/sbt-reactjs](https://github.com/dispalt/sbt-reactjs)                                                           |   75 | ?           | ? |
