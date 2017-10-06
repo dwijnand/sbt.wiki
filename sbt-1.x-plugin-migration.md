@@ -9,6 +9,7 @@
 | [scala-android/sbt-android](https://github.com/scala-android/sbt-android)                                               |  653 | reported    | https://github.com/scala-android/sbt-android/issues/311 |
 | [jberkel/android-plugin](https://github.com/jberkel/android-plugin)                                                     |  496 | superseded  | use sbt-android |
 | [play2war/play2-war-plugin](https://github.com/play2war/play2-war-plugin)                                               |  449 | ?           |
+| [pact-jvm](https://github.com/DiUS/pact-jvm)                                                                            |  407 | ?           |
 | [dcaoyuan/nbscala](https://github.com/dcaoyuan/nbscala)                                                                 |  242 | ?           |
 | [sbt/sbt-onejar](https://github.com/sbt/sbt-onejar)                                                                     |  224 | merged      | https://github.com/sbt/sbt-onejar/pull/34 |
 | [iheartradio/play-swagger](https://github.com/iheartradio/play-swagger)                                                 |  208 | in progress | https://github.com/iheartradio/play-swagger/pull/169 |
