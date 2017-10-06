@@ -11,6 +11,7 @@
 | [play2war/play2-war-plugin](https://github.com/play2war/play2-war-plugin)                                               |  449 | ?           |
 | [dcaoyuan/nbscala](https://github.com/dcaoyuan/nbscala)                                                                 |  242 | ?           |
 | [sbt/sbt-onejar](https://github.com/sbt/sbt-onejar)                                                                     |  224 | merged      | https://github.com/sbt/sbt-onejar/pull/34 |
+| [iheartradio/play-swagger](https://github.com/iheartradio/play-swagger)                                                 |  208 | in progress | https://github.com/iheartradio/play-swagger/pull/169 |
 | [sbt/sbt-start-script](https://github.com/sbt/sbt-start-script)                                                         |  149 | superseded  | use sbt-native-packager instead |
 | [softprops/np](https://github.com/softprops/np)                                                                         |  148 | supersed?   | use sbt new? |
 | [roboscala/sbt-robovm](https://github.com/roboscala/sbt-robovm)                                                         |  108 | dead        | [RoboVM Winding Down](https://robovm.com/robovm-winding-down/)
