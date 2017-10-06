@@ -8,6 +8,7 @@
 | [jrudolph/sbt-dependency-graph](https://github.com/jrudolph/sbt-dependency-graph)                                       |  783 | in progress | https://github.com/jrudolph/sbt-dependency-graph/issues/134 and https://github.com/jrudolph/sbt-dependency-graph/commits/w/sbt-1.0.0-M4-support |
 | [scala-android/sbt-android](https://github.com/scala-android/sbt-android)                                               |  653 | reported    | https://github.com/scala-android/sbt-android/issues/311 |
 | [jberkel/android-plugin](https://github.com/jberkel/android-plugin)                                                     |  496 | superseded  | use sbt-android |
+| [play2war/play2-war-plugin](https://github.com/play2war/play2-war-plugin)                                               |  449 | ?           |
 | [dcaoyuan/nbscala](https://github.com/dcaoyuan/nbscala)                                                                 |  242 | ?           |
 | [sbt/sbt-onejar](https://github.com/sbt/sbt-onejar)                                                                     |  224 | merged      | https://github.com/sbt/sbt-onejar/pull/34 |
 | [sbt/sbt-start-script](https://github.com/sbt/sbt-start-script)                                                         |  149 | superseded  | use sbt-native-packager instead |
