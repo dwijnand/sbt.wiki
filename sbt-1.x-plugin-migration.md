@@ -274,6 +274,7 @@
 | [typesafehub/sbt-java-formatter](https://github.com/typesafehub/sbt-java-formatter)       |     8 | `addSbtPlugin("com.lightbend.sbt" % "sbt-java-formatter" % "0.3.0")`                  |
 | [fiadliel/sbt-partial-unification](https://github.com/fiadliel/sbt-partial-unification)   |     7 | `addSbtPlugin("org.lyranthe.sbt" % "partial-unification" % "1.1.0")`                  |
 | [alonsodomin/sbt-spark](https://github.com/alonsodomin/sbt-spark)                         |     5 | `addSbtPlugin("com.github.alonsodomin" % "sbt-spark" % "0.1.0")`                      |
+| [joost-de-vries/sbt-tslint](https://github.com/joost-de-vries/sbt-tslint)                 |     5 | `addSbtPlugin("name.de-vries" % "sbt-tslint" % "5.7.0")`                              |
 | [xerial/sbt-jcheckstyle](https://github.com/xerial/sbt-jcheckstyle)                       |     4 | `addSbtPlugin("org.xerial.sbt" % "sbt-jcheckstyle" % "0.2.0")`                        |
 | [cuzfrog/sbt-tmpfs](https://github.com/cuzfrog/sbt-tmpfs)                                 |     3 | `addSbtPlugin("com.github.cuzfrog" % "sbt-tmpfs" % "0.3.0")`                          |
 | [laughedelic/sbt-publish-more](https://github.com/laughedelic/sbt-publish-more)           |     1 | `addSbtPlugin("laughedelic" % "sbt-publish-more" % "0.1.0")`                          |
