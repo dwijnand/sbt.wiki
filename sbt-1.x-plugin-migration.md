@@ -278,4 +278,5 @@
 | [xerial/sbt-jcheckstyle](https://github.com/xerial/sbt-jcheckstyle)                       |     4 | `addSbtPlugin("org.xerial.sbt" % "sbt-jcheckstyle" % "0.2.0")`                        |
 | [cuzfrog/sbt-tmpfs](https://github.com/cuzfrog/sbt-tmpfs)                                 |     3 | `addSbtPlugin("com.github.cuzfrog" % "sbt-tmpfs" % "0.3.0")`                          |
 | [laughedelic/sbt-publish-more](https://github.com/laughedelic/sbt-publish-more)           |     1 | `addSbtPlugin("laughedelic" % "sbt-publish-more" % "0.1.0")`                          |
+| [joost-de-vries/sbt-jasmine](https://github.com/joost-de-vries/sbt-jasmine)               |     0 | `addSbtPlugin("name.de-vries" % "sbt-jasmine" % "0.0.4")`                             |
 
