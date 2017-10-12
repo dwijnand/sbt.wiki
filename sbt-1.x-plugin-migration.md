@@ -50,7 +50,7 @@
 | [softprops/less-sbt](https://github.com/softprops/less-sbt)                                                             |   45 | ?           | ? |
 | [steppenwells/sbt-sh](https://github.com/steppenwells/sbt-sh)                                                           |   44 | ?           | ? |
 | [alexarchambault/sbt-ammonite](https://github.com/alexarchambault/sbt-ammonite)                                         |   44 | ?           | ? |
-| [CSUG/sbt-one-log](https://github.com/CSUG/sbt-one-log)                                                                 |   44 | ?           | ? |
+| [CSUG/sbt-one-log](https://github.com/CSUG/sbt-one-log)                                                                 |   44 | in progress           | [https://github.com/CSUG/sbt-one-log/issues/13](https://github.com/CSUG/sbt-one-log/issues/13) |
 | [jrudolph/sbt-cross-building](https://github.com/jrudolph/sbt-cross-building)                                           |   43 | superseded  | use sbt 0.13.16 |
 | [philcali/sbt-lwjgl-plugin](https://github.com/philcali/sbt-lwjgl-plugin)                                               |   42 | ?           | ? |
 | [earldouglas/sbt-frege](https://github.com/earldouglas/sbt-frege)                                                       |   39 | ?           | ? |
