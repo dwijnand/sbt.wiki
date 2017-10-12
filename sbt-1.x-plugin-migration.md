@@ -177,6 +177,8 @@
 | [ssanj/sbt-scuggest](https://github.com/ssanj/sbt-scuggest)                                                             |    0 | ?           | ? |
 | [reactific/sbt-reactific](https://github.com/reactific/sbt-reactific)                                                   |    0 | In Progress | https://github.com/reactific/sbt-reactific/commit/8dcaeba461659e033d10815a1fed23d8efcb97ee |
 
+[Scaladex Querry](https://index.scala-lang.org/search?q=sbtVersion%3A0.13+AND+NOT+sbtVersion%3A1.0)
+
 ## Completed
 
 | GitHub Page                                                                               | Stars | Details                                                                               |
