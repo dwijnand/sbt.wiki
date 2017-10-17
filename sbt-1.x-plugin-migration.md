@@ -7,7 +7,7 @@
 | [lampepfl/dotty](https://github.com/lampepfl/dotty)                                                                     | 1927 | reported    | https://github.com/lampepfl/dotty/issues/3091 |
 | [lagom/lagom](https://github.com/lagom/lagom)                                                                           | 1551 | reported    | https://github.com/lagom/lagom/issues/932
 | [mpeltonen/sbt-idea](https://github.com/mpeltonen/sbt-idea)                                                             | 1085 | superseded  | IDEA import feature replaces this plugin                                 |
-| [jrudolph/sbt-dependency-graph](https://github.com/jrudolph/sbt-dependency-graph)                                       |  783 | in progress | https://github.com/jrudolph/sbt-dependency-graph/issues/134 and https://github.com/jrudolph/sbt-dependency-graph/commits/w/sbt-1.0.0-M4-support |
+| [jrudolph/sbt-dependency-graph](https://github.com/jrudolph/sbt-dependency-graph)                                       |  783 | in progress | https://github.com/jrudolph/sbt-dependency-graph/pull/140 |
 | [scala-android/sbt-android](https://github.com/scala-android/sbt-android)                                               |  653 | reported    | https://github.com/scala-android/sbt-android/issues/311 |
 | [jberkel/android-plugin](https://github.com/jberkel/android-plugin)                                                     |  496 | superseded  | use sbt-android |
 | [play2war/play2-war-plugin](https://github.com/play2war/play2-war-plugin)                                               |  449 | ?           |
