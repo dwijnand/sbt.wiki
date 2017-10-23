@@ -1,39 +1,49 @@
-### [sbt/io](https://github.com/sbt/io)
+## [sbt/io](https://github.com/sbt/io)
 
 * https://github.com/sbt/io/pulls
 * https://github.com/sbt/io/releases
 * https://bintray.com/sbt/maven-releases/io
-* 1.1.0 and 1.0.1
 
-### [sbt/util](https://github.com/sbt/util)
+### stable branch 1.0.x
+
+* 1.0.1
+
+### dev branch
+
+* 1.1.0 
+
+contains POSIX permission changes.
+
+
+## [sbt/util](https://github.com/sbt/util)
 
 * https://github.com/sbt/util/pulls
 * https://github.com/sbt/util/releases
 * https://bintray.com/sbt/maven-releases/util
 * 1.0.2
 
-### [sbt/librarymanagement](https://github.com/sbt/librarymanagement)
+## [sbt/librarymanagement](https://github.com/sbt/librarymanagement)
 
 * https://github.com/sbt/librarymanagement/pulls
 * https://github.com/sbt/librarymanagement/releases
 * https://bintray.com/sbt/maven-releases/librarymanagement
 * 1.0.2
 
-### [sbt/zinc](https://github.com/sbt/zinc)
+## [sbt/zinc](https://github.com/sbt/zinc)
 
 * https://github.com/sbt/zinc/pulls
 * https://github.com/sbt/zinc/releases
 * https://bintray.com/sbt/maven-releases/zinc
 * 1.0.2
 
-### [sbt/sbt](https://github.com/sbt/sbt)
+## [sbt/sbt](https://github.com/sbt/sbt)
 
 * https://github.com/sbt/sbt/pulls
 * https://github.com/sbt/sbt/releases
 * https://bintray.com/sbt/maven-releases/sbt/
 * 1.0.2
 
-### Additional links/info
+## Additional links/info
 
 * https://bintray.com/sbt/notifications
 
