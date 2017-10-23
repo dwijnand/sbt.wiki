@@ -8,7 +8,7 @@
 
 * 1.0.1
 
-### dev branch
+### dev branch 1.x
 
 * 1.1.0 
 
