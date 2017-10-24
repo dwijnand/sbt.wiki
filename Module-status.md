@@ -6,7 +6,10 @@
 
 ### stable branch 1.0.x
 
-* 1.0.1
+* 1.0.2
+
+https://github.com/sbt/io/releases/tag/v1.0.2
+
 
 ### dev branch 1.x
 
