@@ -106,7 +106,7 @@
 | [todesking/sbt-conflict-classes](https://github.com/todesking/sbt-conflict-classes)                                     |   11 | ?           | https://github.com/todesking/sbt-conflict-classes/pull/3 |
 | [tptodorov/sbt-cloudformation](https://github.com/tptodorov/sbt-cloudformation)                                         |   11 | ?           | ? |
 | [localytics/sbt-sqs](https://github.com/localytics/sbt-sqs)                                                             |   11 | ?           | ? |
-| [hochgi/sbt-cassandra](https://github.com/hochgi/sbt-cassandra)                                                         |   11 | ?           | ? |
+| [hochgi/sbt-cassandra](https://github.com/hochgi/sbt-cassandra)                                                         |   11 | reported    | ? |
 | [hmrc/sbt-bobby](https://github.com/hmrc/sbt-bobby)                                                                     |   10 | ?           | ? |
 | [joescii/sbt-js-test](https://github.com/joescii/sbt-js-test)                                                           |   10 | ?           | ? |
 | [stefri/sbt-emberjs](https://github.com/stefri/sbt-emberjs)                                                             |   10 | ?           | ? |
