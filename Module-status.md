@@ -49,7 +49,16 @@ We still need to release 1.0.3.
 * https://github.com/sbt/zinc/pulls
 * https://github.com/sbt/zinc/releases
 * https://bintray.com/sbt/maven-releases/zinc
+
+### stable branch 1.0.x
+
 * 1.0.2
+
+We still need to release 1.0.3.
+
+### dev branch 1.x
+
+* not yet released
 
 ## [sbt/sbt](https://github.com/sbt/sbt)
 
