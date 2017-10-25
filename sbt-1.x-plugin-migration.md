@@ -91,7 +91,7 @@
 | [ijuma/junit_xml_listener](https://github.com/ijuma/junit_xml_listener)                                                 |   17 | ?           | ? |
 | [dcaoyuan/nbsbt](https://github.com/dcaoyuan/nbsbt)                                                                     |   17 | ?           | ? |
 | [bigtoast/sbt-thrift](https://github.com/bigtoast/sbt-thrift)                                                           |   16 | ?           | ? |
-| [fedragon/sbt-todolist](https://github.com/fedragon/sbt-todolist)                                                       |   16 | ?           | ? |
+| [fedragon/sbt-todolist](https://github.com/fedragon/sbt-todolist)                                                       |   16 | in progress           | ? |
 | [timetotrade/sbt-build-info-conf](https://github.com/timetotrade/sbt-build-info-conf)                                   |   15 | ?           | ? |
 | [sbt/sbt-xjc](https://github.com/sbt/sbt-xjc)                                                                           |   15 | reported    | https://github.com/sbt/sbt-xjc/issues/21 |
 | [etsy/sbt-compile-quick-plugin](https://github.com/etsy/sbt-compile-quick-plugin)                                       |   15 | ?           | ? |
