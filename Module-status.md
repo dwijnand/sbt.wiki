@@ -23,6 +23,9 @@ contains POSIX permission changes.
 * https://github.com/sbt/util/pulls
 * https://github.com/sbt/util/releases
 * https://bintray.com/sbt/maven-releases/util
+
+### only one branch 1.x
+
 * 1.0.2
 
 ## [sbt/librarymanagement](https://github.com/sbt/librarymanagement)
