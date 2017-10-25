@@ -33,7 +33,16 @@ contains POSIX permission changes.
 * https://github.com/sbt/librarymanagement/pulls
 * https://github.com/sbt/librarymanagement/releases
 * https://bintray.com/sbt/maven-releases/librarymanagement
+
+### stable branch 1.0.x
+
 * 1.0.2
+
+We still need to release 1.0.3.
+
+### dev branch 1.x
+
+* not yet released
 
 ## [sbt/zinc](https://github.com/sbt/zinc)
 
