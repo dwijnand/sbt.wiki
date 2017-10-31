@@ -20,7 +20,7 @@
 | [roboscala/sbt-robovm](https://github.com/roboscala/sbt-robovm)                                                         |  108 | dead        | [RoboVM Winding Down](https://robovm.com/robovm-winding-down/)
 | [sbt/sbt-atmos](https://github.com/sbt/sbt-atmos)                                                                       |  103 | ?           | ? |
 | [ceedubs/sbt-ctags](https://github.com/ceedubs/sbt-ctags)                                                               |   90 | ?           | ? |
-| [gilt/sbt-aws-lambda](https://github.com/gilt/sbt-aws-lambda)                                                           |   88 | reported           | https://github.com/gilt/sbt-aws-lambda/issues/38 |
+| [gilt/sbt-aws-lambda](https://github.com/gilt/sbt-aws-lambda)                                                           |   88 | in progress           | https://github.com/gilt/sbt-aws-lambda/pull/39 |
 | [dispalt/sbt-reactjs](https://github.com/dispalt/sbt-reactjs)                                                           |   75 | ?           | ? |
 | [sbt/sbt-scalabuff](https://github.com/sbt/sbt-scalabuff)                                                               |   74 | ?           | ? |
 | [sbt/sbt-doge](https://github.com/sbt/sbt-doge)                                                                         |   74 | superseded  | now part of sbt |
@@ -283,4 +283,3 @@
 | [joost-de-vries/sbt-jasmine](https://github.com/joost-de-vries/sbt-jasmine)               |     0 | `addSbtPlugin("name.de-vries" % "sbt-jasmine" % "0.0.4")`                             |
 | [bytedeco/sbt-javacv](https://github.com/bytedeco/sbt-javacv)                             |    58 | `addSbtPlugin("org.bytedeco" % "sbt-javacv" % "1.15")`                                |
 | [bytedeco/sbt-javacpp](https://github.com/bytedeco/sbt-javacpp)                           |    17 | `addSbtPlugin("org.bytedeco" % "sbt-javacpp" % "1.11")`                               |
-
