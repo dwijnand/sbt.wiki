@@ -21,7 +21,7 @@
 | [roboscala/sbt-robovm](https://github.com/roboscala/sbt-robovm)                                                         |  108 | dead        | [RoboVM Winding Down](https://robovm.com/robovm-winding-down/)
 | [sbt/sbt-atmos](https://github.com/sbt/sbt-atmos)                                                                       |  103 | ?           | ? |
 | [ceedubs/sbt-ctags](https://github.com/ceedubs/sbt-ctags)                                                               |   90 | ?           | ? |
-| [gilt/sbt-aws-lambda](https://github.com/gilt/sbt-aws-lambda)                                                           |   88 | in progress           | https://github.com/gilt/sbt-aws-lambda/pull/39 |
+| [gilt/sbt-aws-lambda](https://github.com/gilt/sbt-aws-lambda)                                                           |   88 | merged      | since version 0.5.0 |
 | [dispalt/sbt-reactjs](https://github.com/dispalt/sbt-reactjs)                                                           |   75 | ?           | ? |
 | [sbt/sbt-scalabuff](https://github.com/sbt/sbt-scalabuff)                                                               |   74 | ?           | ? |
 | [sbt/sbt-doge](https://github.com/sbt/sbt-doge)                                                                         |   74 | superseded  | now part of sbt |
