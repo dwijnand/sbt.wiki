@@ -6,7 +6,7 @@
 | [flyway/flyway](https://github.com/flyway/flyway/issues/1741)                                                           | 2407 | in progress    | https://github.com/flyway/flyway/issues/1741 |
 | [lampepfl/dotty](https://github.com/lampepfl/dotty)                                                                     | 1927 | in progress    | https://github.com/lampepfl/dotty/issues/3091 |
 | [lagom/lagom](https://github.com/lagom/lagom)                                                                           | 1551 | reported    | https://github.com/lagom/lagom/issues/932
-| [foundweekends/giter8](https://github.com/foundweekends/giter8)                                                         | 1247 | reported    | https://github.com/foundweekends/giter8/issues/318                                                                                                    
+| [foundweekends/giter8](https://github.com/foundweekends/giter8)                                                         | 1247 | merged      | https://github.com/foundweekends/giter8/commit/19365ba310ba9f4509ae11b365f                                        
 | [mpeltonen/sbt-idea](https://github.com/mpeltonen/sbt-idea)                                                             | 1085 | superseded  | IDEA import feature replaces this plugin                                 |
 | [scala-android/sbt-android](https://github.com/scala-android/sbt-android)                                               |  653 | reported    | https://github.com/scala-android/sbt-android/issues/311 |
 | [jberkel/android-plugin](https://github.com/jberkel/android-plugin)                                                     |  496 | superseded  | use sbt-android |
