@@ -26,7 +26,7 @@ contains POSIX permission changes.
 
 ### stable branch
 
-* 1.0.2
+* 1.0.3
 
 ## [sbt/librarymanagement](https://github.com/sbt/librarymanagement)
 
