@@ -24,7 +24,7 @@ contains POSIX permission changes.
 * https://github.com/sbt/util/releases
 * https://bintray.com/sbt/maven-releases/util
 
-### only one branch 1.x
+### stable branch
 
 * 1.0.2
 
