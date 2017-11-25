@@ -36,7 +36,7 @@ contains POSIX permission changes.
 
 ### stable branch 1.0.x
 
-* 1.0.3
+* 1.0.4
 
 ### dev branch 1.x
 
