@@ -50,7 +50,7 @@ contains POSIX permission changes.
 
 ### stable branch 1.0.x
 
-* 1.0.4
+* 1.0.5
 
 ### dev branch 1.x
 
@@ -61,7 +61,7 @@ contains POSIX permission changes.
 * https://github.com/sbt/sbt/pulls
 * https://github.com/sbt/sbt/releases
 * https://bintray.com/sbt/maven-releases/sbt/
-* 1.0.2
+* 1.0.4
 
 ## Additional links/info
 
