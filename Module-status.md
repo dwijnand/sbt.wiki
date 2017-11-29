@@ -65,7 +65,12 @@ contains POSIX permission changes.
 * https://github.com/sbt/sbt/pulls
 * https://github.com/sbt/sbt/releases
 * https://bintray.com/sbt/maven-releases/sbt/
+
+### stable branch 1.0.x
+
 * 1.0.4
+
+### dev branch 1.x
 
 ## Additional links/info
 
