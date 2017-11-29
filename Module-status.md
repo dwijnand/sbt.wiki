@@ -13,7 +13,7 @@ https://github.com/sbt/io/releases/tag/v1.0.2
 
 ### dev branch 1.x
 
-* 1.1.0 
+* 1.1.1
 
 contains POSIX permission changes.
 
