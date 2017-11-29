@@ -28,6 +28,10 @@ contains POSIX permission changes.
 
 * 1.0.3
 
+### dev branch 1.x
+
+* 1.1.0
+
 ## [sbt/librarymanagement](https://github.com/sbt/librarymanagement)
 
 * https://github.com/sbt/librarymanagement/pulls
