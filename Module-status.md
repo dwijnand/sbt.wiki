@@ -44,7 +44,7 @@ contains POSIX permission changes.
 
 ### dev branch 1.x
 
-* not yet released
+* 1.1.0
 
 ## [sbt/zinc](https://github.com/sbt/zinc)
 
@@ -58,7 +58,7 @@ contains POSIX permission changes.
 
 ### dev branch 1.x
 
-* not yet released
+* 1.1.0-RC1
 
 ## [sbt/sbt](https://github.com/sbt/sbt)
 
