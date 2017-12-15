@@ -4,19 +4,11 @@
 * https://github.com/sbt/io/releases
 * https://bintray.com/sbt/maven-releases/io
 
-### stable branch 1.0.x
+### stable branch 1.1.x
 
-* 1.0.2
+* 1.1.2
 
-https://github.com/sbt/io/releases/tag/v1.0.2
-
-
-### dev branch 1.x
-
-* 1.1.1
-
-contains POSIX permission changes.
-
+https://github.com/sbt/io/releases/tag/v1.1.2
 
 ## [sbt/util](https://github.com/sbt/util)
 
