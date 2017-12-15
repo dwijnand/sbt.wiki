@@ -26,13 +26,9 @@ https://github.com/sbt/io/releases/tag/v1.1.2
 * https://github.com/sbt/librarymanagement/releases
 * https://bintray.com/sbt/maven-releases/librarymanagement
 
-### stable branch 1.0.x
+### stable branch 1.1.x
 
-* 1.0.4
-
-### dev branch 1.x
-
-* 1.1.0
+* 1.1.1
 
 ## [sbt/zinc](https://github.com/sbt/zinc)
 
