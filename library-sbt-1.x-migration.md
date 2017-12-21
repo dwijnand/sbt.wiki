@@ -14,7 +14,7 @@
 | [lihaoyi/Ammonite](https://github.com/lihaoyi/Ammonite)                                                                | 1500 | ?           |
 | [rickynils/scalacheck](https://github.com/rickynils/scalacheck)                                                        | 1297 | ?           |
 | [non/spire](https://github.com/non/spire)                                                                              | 1261 | ?           |
-| [circe/circe](https://github.com/circe/circe)                                                                          | 1140 | ?           |
+| [circe/circe](https://github.com/circe/circe)                                                                          | 1140 | completed   |
 | [lift/framework](https://github.com/lift/framework)                                                                    | 1122 | ?           |
 | [coursier/coursier](https://github.com/coursier/coursier)                                                              | 1114 | ?           |
 | [sksamuel/elastic4s](https://github.com/sksamuel/elastic4s)                                                            | 1052 | ?           |
