@@ -1,4 +1,4 @@
-This is the status of sbt 1.x migration of Scala community build, generated using https://github.com/eed3si9n/community-build-ranking
+This is the status of sbt 1.x migration of [Scala community builds](https://github.com/scala/community-builds), generated using https://github.com/eed3si9n/community-build-ranking
 
 | GitHub Page                                                                                                            |Stars | Status      | Details                                                                                                                                                            |
 |------------------------------------------------------------------------------------------------------------------------|-----:| -----------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
