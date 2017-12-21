@@ -16,7 +16,7 @@
 | [non/spire](https://github.com/non/spire)                                                                              | 1261 | ?           |
 | [circe/circe](https://github.com/circe/circe)                                                                          | 1140 | completed   |
 | [lift/framework](https://github.com/lift/framework)                                                                    | 1122 | ?           |
-| [coursier/coursier](https://github.com/coursier/coursier)                                                              | 1114 | ?           |
+| [coursier/coursier](https://github.com/coursier/coursier)                                                              | 1114 | in progress | https://github.com/coursier/coursier/pull/629 |
 | [sksamuel/elastic4s](https://github.com/sksamuel/elastic4s)                                                            | 1052 | ?           |
 | [sirthias/parboiled](https://github.com/sirthias/parboiled)                                                            | 1044 | ?           |
 | [json4s/json4s](https://github.com/json4s/json4s)                                                                      | 988 | ?           |
