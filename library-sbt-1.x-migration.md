@@ -3,37 +3,37 @@ This is the status of sbt 1.x migration of Scala community build.
 | GitHub Page                                                                                                            |Stars | Status      | Details                                                                                                                                                            |
 |------------------------------------------------------------------------------------------------------------------------|-----:| -----------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | [playframework/playframework](https://github.com/playframework/playframework)                                          | 9987 | ?           |
-| [akka/akka](https://github.com/akka/akka)                                                                              | 7980 | completed   |
-| [scalaz/scalaz](https://github.com/scalaz/scalaz)                                                                      | 3477 | completed   |
-| [sbt/sbt](https://github.com/sbt/sbt)                                                                                  | 3379 | completed   |
+| [akka/akka](https://github.com/akka/akka)                                                                              | 7980 | done   |
+| [scalaz/scalaz](https://github.com/scalaz/scalaz)                                                                      | 3477 | done   |
+| [sbt/sbt](https://github.com/sbt/sbt)                                                                                  | 3379 | done   |
 | [scala-js/scala-js](https://github.com/scala-js/scala-js)                                                              | 3218 | reported    | https://github.com/scala-js/scala-js/issues/3069 |
-| [scalanlp/breeze](https://github.com/scalanlp/breeze)                                                                  | 2326 | completed   |
-| [milessabin/shapeless](https://github.com/milessabin/shapeless)                                                        | 2314 | in progress | https://github.com/milessabin/shapeless/pull/744
-| [typelevel/cats](https://github.com/typelevel/cats)                                                                    | 2222 | in progress | https://github.com/typelevel/cats/pull/1919 |
-| [twitter/util](https://github.com/twitter/util)                                                                        | 1977 | completed   |
+| [scalanlp/breeze](https://github.com/scalanlp/breeze)                                                                  | 2326 | done   |
+| [milessabin/shapeless](https://github.com/milessabin/shapeless)                                                        | 2314 | wip | https://github.com/milessabin/shapeless/pull/744
+| [typelevel/cats](https://github.com/typelevel/cats)                                                                    | 2222 | wip | https://github.com/typelevel/cats/pull/1919 |
+| [twitter/util](https://github.com/twitter/util)                                                                        | 1977 | done   |
 | [slick/slick](https://github.com/slick/slick)                                                                          | 1953 | ?           |
 | [lagom/lagom](https://github.com/lagom/lagom)                                                                          | 1684 | ?           |
 | [lihaoyi/Ammonite](https://github.com/lihaoyi/Ammonite)                                                                | 1500 | ?           |
-| [rickynils/scalacheck](https://github.com/rickynils/scalacheck)                                                        | 1297 | in progress | https://github.com/rickynils/scalacheck/pull/366 |
+| [rickynils/scalacheck](https://github.com/rickynils/scalacheck)                                                        | 1297 | wip | https://github.com/rickynils/scalacheck/pull/366 |
 | [non/spire](https://github.com/non/spire)                                                                              | 1261 | ?           |
-| [circe/circe](https://github.com/circe/circe)                                                                          | 1140 | completed   |
+| [circe/circe](https://github.com/circe/circe)                                                                          | 1140 | done   |
 | [lift/framework](https://github.com/lift/framework)                                                                    | 1122 | ?           |
-| [coursier/coursier](https://github.com/coursier/coursier)                                                              | 1114 | in progress | https://github.com/coursier/coursier/pull/629 |
+| [coursier/coursier](https://github.com/coursier/coursier)                                                              | 1114 | wip | https://github.com/coursier/coursier/pull/629 |
 | [sksamuel/elastic4s](https://github.com/sksamuel/elastic4s)                                                            | 1052 | ?           |
 | [sirthias/parboiled](https://github.com/sirthias/parboiled)                                                            | 1044 | ?           |
-| [json4s/json4s](https://github.com/json4s/json4s)                                                                      | 988 | completed   |
+| [json4s/json4s](https://github.com/json4s/json4s)                                                                      | 988 | done   |
 | [pathikrit/better-files](https://github.com/pathikrit/better-files)                                                    | 971 | ?           |
 | [functional-streams-for-scala/fs2](https://github.com/functional-streams-for-scala/fs2)                                | 946 | ?           |
-| [monix/monix](https://github.com/monix/monix)                                                                          | 943 | in progress | https://github.com/monix/monix/pull/463 |
-| [http4s/http4s](https://github.com/http4s/http4s)                                                                      | 926 | completed   |
+| [monix/monix](https://github.com/monix/monix)                                                                          | 943 | wip | https://github.com/monix/monix/pull/463 |
+| [http4s/http4s](https://github.com/http4s/http4s)                                                                      | 926 | done   |
 | [julien-truffaut/Monocle](https://github.com/julien-truffaut/Monocle)                                                  | 868 | ?           |
-| [scalikejdbc/scalikejdbc](https://github.com/scalikejdbc/scalikejdbc)                                                  | 842 | completed   |
+| [scalikejdbc/scalikejdbc](https://github.com/scalikejdbc/scalikejdbc)                                                  | 842 | done   |
 | [scala/scala-async](https://github.com/scala/scala-async)                                                              | 832 | ?           |
 | [scopt/scopt](https://github.com/scopt/scopt)                                                                          | 823 | ?           |
 | [nscala-time/nscala-time](https://github.com/nscala-time/nscala-time)                                                  | 735 | ?           |
 | [scalaj/scalaj-http](https://github.com/scalaj/scalaj-http)                                                            | 715 | ?           |
 | [spray/spray-json](https://github.com/spray/spray-json)                                                                | 700 | ?           |
-| [unfiltered/unfiltered](https://github.com/unfiltered/unfiltered)                                                      | 693 | completed   |
+| [unfiltered/unfiltered](https://github.com/unfiltered/unfiltered)                                                      | 693 | done   |
 | [scalatest/scalatest](https://github.com/scalatest/scalatest)                                                          | 626 | ?           |
 | [etorreborre/specs2](https://github.com/etorreborre/specs2)                                                            | 601 | ?           |
 | [lihaoyi/fastparse](https://github.com/lihaoyi/fastparse)                                                              | 577 | ?           |
@@ -41,14 +41,14 @@ This is the status of sbt 1.x migration of Scala community build.
 | [scalameta/scalameta](https://github.com/scalameta/scalameta)                                                          | 570 | ?           |
 | [sirthias/parboiled2](https://github.com/sirthias/parboiled2)                                                          | 548 | ?           |
 | [scalameta/scalafmt](https://github.com/scalameta/scalafmt)                                                            | 542 | ?           |
-| [akka/akka-http](https://github.com/akka/akka-http)                                                                    | 540 | in progress |
+| [akka/akka-http](https://github.com/akka/akka-http)                                                                    | 540 | wip |
 | [lihaoyi/scalatags](https://github.com/lihaoyi/scalatags)                                                              | 534 | ?           |
 | [scalastyle/scalastyle](https://github.com/scalastyle/scalastyle)                                                      | 527 | ?           |
 | [scalapb/ScalaPB](https://github.com/scalapb/ScalaPB)                                                                  | 526 | ?           |
 | [scodec/scodec](https://github.com/scodec/scodec)                                                                      | 523 | ?           |
 | [pureconfig/pureconfig](https://github.com/pureconfig/pureconfig)                                                      | 513 | ?           |
 | [typesafehub/scala-logging](https://github.com/typesafehub/scala-logging)                                              | 504 | ?           |
-| [scala-ide/scalariform](https://github.com/scala-ide/scalariform)                                                      | 465 | completed   |
+| [scala-ide/scalariform](https://github.com/scala-ide/scalariform)                                                      | 465 | done   |
 | [non/kind-projector](https://github.com/non/kind-projector)                                                            | 442 | ?           |
 | [argonaut-io/argonaut](https://github.com/argonaut-io/argonaut)                                                        | 429 | ?           |
 | [tpolecat/tut](https://github.com/tpolecat/tut)                                                                        | 427 | ?           |
@@ -57,7 +57,7 @@ This is the status of sbt 1.x migration of Scala community build.
 | [scalameter/scalameter](https://github.com/scalameter/scalameter)                                                      | 370 | ?           |
 | [scallop/scallop](https://github.com/scallop/scallop)                                                                  | 358 | ?           |
 | [FasterXML/jackson-module-scala](https://github.com/FasterXML/jackson-module-scala)                                    | 337 | ?           |
-| [softwaremill/akka-http-session](https://github.com/softwaremill/akka-http-session)                                    | 331 | completed   |
+| [softwaremill/akka-http-session](https://github.com/softwaremill/akka-http-session)                                    | 331 | done   |
 | [paulbutcher/ScalaMock](https://github.com/paulbutcher/ScalaMock)                                                      | 328 | ?           |
 | [lihaoyi/autowire](https://github.com/lihaoyi/autowire)                                                                | 299 | ?           |
 | [lihaoyi/upickle](https://github.com/lihaoyi/upickle)                                                                  | 292 | ?           |
@@ -68,37 +68,37 @@ This is the status of sbt 1.x migration of Scala community build.
 | [typelevel/algebra](https://github.com/typelevel/algebra)                                                              | 277 | ?           |
 | [scala/scala-java8-compat](https://github.com/scala/scala-java8-compat)                                                | 272 | ?           |
 | [lihaoyi/utest](https://github.com/lihaoyi/utest)                                                                      | 263 | ?           |
-| [lihaoyi/Scalatex](https://github.com/lihaoyi/Scalatex)                                                                | 249 | completed   |
+| [lihaoyi/Scalatex](https://github.com/lihaoyi/Scalatex)                                                                | 249 | done   |
 | [scalacenter/scalafix](https://github.com/scalacenter/scalafix)                                                        | 213 | ?           |
-| [typelevel/cats-effect](https://github.com/typelevel/cats-effect)                                                      | 206 | completed   |
+| [typelevel/cats-effect](https://github.com/typelevel/cats-effect)                                                      | 206 | done   |
 | [akka/akka-persistence-cassandra](https://github.com/akka/akka-persistence-cassandra)                                  | 202 | ?           |
 | [nbronson/scala-stm](https://github.com/nbronson/scala-stm)                                                            | 197 | ?           |
-| [ornicar/scalachess](https://github.com/ornicar/scalachess)                                                            | 193 | completed   |
+| [ornicar/scalachess](https://github.com/ornicar/scalachess)                                                            | 193 | done   |
 | [scalaprops/scalaprops](https://github.com/scalaprops/scalaprops)                                                      | 191 | ?           |
 | [tpolecat/atto](https://github.com/tpolecat/atto)                                                                      | 182 | completed   |
 | [lihaoyi/acyclic](https://github.com/lihaoyi/acyclic)                                                                  | 181 | ?           |
 | [underscoreio/doodle](https://github.com/underscoreio/doodle)                                                          | 159 | ?           |
-| [lomigmegard/akka-http-cors](https://github.com/lomigmegard/akka-http-cors)                                            | 150 | completed   |
+| [lomigmegard/akka-http-cors](https://github.com/lomigmegard/akka-http-cors)                                            | 150 | done   |
 | [kxbmap/configs](https://github.com/kxbmap/configs)                                                                    | 147 | ?           |
 | [lightbend/migration-manager](https://github.com/lightbend/migration-manager)                                          | 146 | ?           |
 | [typelevel/machinist](https://github.com/typelevel/machinist)                                                          | 145 | ?           |
 | [rssh/scala-gopher](https://github.com/rssh/scala-gopher)                                                              | 143 | ?           |
-| [typelevel/discipline](https://github.com/typelevel/discipline)                                                        | 138 | completed   |
+| [typelevel/discipline](https://github.com/typelevel/discipline)                                                        | 138 | done   |
 | [alexarchambault/scalacheck-shapeless](https://github.com/alexarchambault/scalacheck-shapeless)                        | 136 | ?           |
 | [alexarchambault/case-app](https://github.com/alexarchambault/case-app)                                                | 132 | ?           |
 | [scala-records/scala-records](https://github.com/scala-records/scala-records)                                          | 129 | ?           |
 | [http4s/blaze](https://github.com/http4s/blaze)                                                                        | 129 | ?           |
 | [lightbend/paradox](https://github.com/lightbend/paradox)                                                              | 128 | ?           |
 | [playframework/play-json](https://github.com/playframework/play-json)                                                  | 127 | ?           |
-| [sbt/zinc](https://github.com/sbt/zinc)                                                                                | 126 | completed   |
+| [sbt/zinc](https://github.com/sbt/zinc)                                                                                | 126 | done   |
 | [japgolly/nyaya](https://github.com/japgolly/nyaya)                                                                    | 119 | ?           |
 | [scalamacros/paradise](https://github.com/scalamacros/paradise)                                                        | 133 | ?           |
 | [lihaoyi/fansi](https://github.com/lihaoyi/fansi)                                                                      | 117 | ?           |
 | [scalacenter/scaladex](https://github.com/scalacenter/scaladex)                                                        | 111 | ?           |
-| [Log4s/log4s](https://github.com/Log4s/log4s)                                                                          | 98  | completed   |
+| [Log4s/log4s](https://github.com/Log4s/log4s)                                                                          | 98  | done   |
 | [eed3si9n/gigahorse](https://github.com/eed3si9n/gigahorse)                                                            | 87  | ?           |
 | [playframework/play-ws](https://github.com/playframework/play-ws)                                                      | 83  | ?           |
-| [monix/minitest](https://github.com/monix/minitest)                                                                    | 79  | completed   |
+| [monix/minitest](https://github.com/monix/minitest)                                                                    | 79  | done   |
 | [47deg/github4s](https://github.com/47deg/github4s)                                                                    | 78  | ?           |
 | [harrah/sbinary](https://github.com/harrah/sbinary)                                                                    | 78  | ?           |
 | [milessabin/macro-compat](https://github.com/milessabin/macro-compat)                                                  | 71  | ?           |
@@ -112,25 +112,25 @@ This is the status of sbt 1.x migration of Scala community build.
 | [scala/scala-continuations](https://github.com/scala/scala-continuations)                                              | 45  | ?           |
 | [lightbend/ssl-config](https://github.com/lightbend/ssl-config)                                                        | 39  | ?           |
 | [lightbend/genjavadoc](https://github.com/lightbend/genjavadoc)                                                        | 37  | ?           |
-| [lightbend/lightbend-emoji](https://github.com/lightbend/lightbend-emoji)                                              | 36  | completed   |
+| [lightbend/lightbend-emoji](https://github.com/lightbend/lightbend-emoji)                                              | 36  | done   |
 | [lihaoyi/PPrint](https://github.com/lihaoyi/PPrint)                                                                    | 32  | ?           |
 | [lihaoyi/geny](https://github.com/lihaoyi/geny)                                                                        | 27  | ?           |
 | [ensime/pcplod](https://github.com/ensime/pcplod)                                                                      | 23  | ?           |
 | [marklister/base64](https://github.com/marklister/base64)                                                              | 22  | ?           |
 | [eed3si9n/sjson-new](https://github.com/eed3si9n/sjson-new)                                                            | 21  | ?           |
-| [sbt/io](https://github.com/sbt/io)                                                                                    | 21  | completed   |
-| [circe/circe-config](https://github.com/circe/circe-config)                                                            | 19  | completed   |
+| [sbt/io](https://github.com/sbt/io)                                                                                    | 21  | done   |
+| [circe/circe-config](https://github.com/circe/circe-config)                                                            | 19  | done   |
 | [scalapb/Lenses](https://github.com/scalapb/Lenses)                                                                    | 18  | ?           |
 | [playframework/play-doc](https://github.com/playframework/play-doc)                                                    | 16  | ?           |
 | [http4s/jawn-fs2](https://github.com/http4s/jawn-fs2)                                                                  | 16  | ?           |
-| [sbt/librarymanagement](https://github.com/sbt/librarymanagement)                                                      | 13  | completed   |
+| [sbt/librarymanagement](https://github.com/sbt/librarymanagement)                                                      | 13  | done   |
 | [typelevel/catalysts](https://github.com/typelevel/catalysts)                                                          | 11  | ?           |
 | [scala/scala-partest](https://github.com/scala/scala-partest)                                                          | 9   | ?           |
 | [olafurpg/metaconfig](https://github.com/olafurpg/metaconfig)                                                          | 9   | ?           |
-| [ornicar/scalalib](https://github.com/ornicar/scalalib)                                                                | 8   | completed   |
+| [ornicar/scalalib](https://github.com/ornicar/scalalib)                                                                | 8   | done   |
 | [sbt/sbt-testng](https://github.com/sbt/sbt-testng)                                                                    | 8   | ?           |
 | [typesafehub/conductr-lib](https://github.com/typesafehub/conductr-lib)                                                | 8   | ?           |
-| [sbt/util](https://github.com/sbt/util)                                                                                | 7   | completed   |
+| [sbt/util](https://github.com/sbt/util)                                                                                | 7   | done   |
 | [OlegYch/multibot](https://github.com/OlegYch/multibot)                                                                | 6   | ?           |
 | [typesafehub/akka-contrib-extra](https://github.com/typesafehub/akka-contrib-extra)                                    | 6   | ?           |
 | [playframework/cachecontrol](https://github.com/playframework/cachecontrol)                                            | 5   | ?           |
