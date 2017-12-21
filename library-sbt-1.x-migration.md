@@ -1,11 +1,11 @@
-| GitHub Page                                                                                                            |Stars | Status      |
-|------------------------------------------------------------------------------------------------------------------------|-----:| -----------:|
+| GitHub Page                                                                                                            |Stars | Status      | Details                                                                                                                                                            |
+|------------------------------------------------------------------------------------------------------------------------|-----:| -----------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | [playframework/playframework](https://github.com/playframework/playframework)                                          | 9987 | ?           |
 | [akka/akka](https://github.com/akka/akka)                                                                              | 7980 | completed   |
 | [scalaz/scalaz](https://github.com/scalaz/scalaz)                                                                      | 3477 | completed   |
 | [sbt/sbt](https://github.com/sbt/sbt)                                                                                  | 3379 | completed   |
-| [scala-js/scala-js](https://github.com/scala-js/scala-js)                                                              | 3218 | ?           |
-| [scalanlp/breeze](https://github.com/scalanlp/breeze)                                                                  | 2326 | ?           |
+| [scala-js/scala-js](https://github.com/scala-js/scala-js)                                                              | 3218 | reported    | https://github.com/scala-js/scala-js/issues/3069 |
+| [scalanlp/breeze](https://github.com/scalanlp/breeze)                                                                  | 2326 | completed   |
 | [milessabin/shapeless](https://github.com/milessabin/shapeless)                                                        | 2314 | ?           |
 | [typelevel/cats](https://github.com/typelevel/cats)                                                                    | 2222 | ?           |
 | [twitter/util](https://github.com/twitter/util)                                                                        | 1977 | ?           |
