@@ -31,7 +31,7 @@
 | [nscala-time/nscala-time](https://github.com/nscala-time/nscala-time)                                                  | 735 | ?           |
 | [scalaj/scalaj-http](https://github.com/scalaj/scalaj-http)                                                            | 715 | ?           |
 | [spray/spray-json](https://github.com/spray/spray-json)                                                                | 700 | ?           |
-| [unfiltered/unfiltered](https://github.com/unfiltered/unfiltered)                                                      | 693 | ?           |
+| [unfiltered/unfiltered](https://github.com/unfiltered/unfiltered)                                                      | 693 | completed   |
 | [scalatest/scalatest](https://github.com/scalatest/scalatest)                                                          | 626 | ?           |
 | [etorreborre/specs2](https://github.com/etorreborre/specs2)                                                            | 601 | ?           |
 | [lihaoyi/fastparse](https://github.com/lihaoyi/fastparse)                                                              | 577 | ?           |
