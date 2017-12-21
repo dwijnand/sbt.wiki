@@ -44,7 +44,7 @@
 | [scalastyle/scalastyle](https://github.com/scalastyle/scalastyle)                                                      | 527 | ?           |
 | [scalapb/ScalaPB](https://github.com/scalapb/ScalaPB)                                                                  | 526 | ?           |
 | [scodec/scodec](https://github.com/scodec/scodec)                                                                      | 523 | ?           |
-| [pureconfig/pureconfig][https://github.com/pureconfig/pureconfig)                                                      | 513 | ?           |
+| [pureconfig/pureconfig](https://github.com/pureconfig/pureconfig)                                                      | 513 | ?           |
 | [typesafehub/scala-logging](https://github.com/typesafehub/scala-logging)                                              | 504 | ?           |
 | [scala-ide/scalariform](https://github.com/scala-ide/scalariform)                                                      | 465 | ?           |
 | [non/kind-projector](https://github.com/non/kind-projector)                                                            | 442 | ?           |
