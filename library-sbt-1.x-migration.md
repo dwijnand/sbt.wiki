@@ -39,7 +39,7 @@
 | [scalameta/scalameta](https://github.com/scalameta/scalameta)                                                          | 570 | ?           |
 | [sirthias/parboiled2](https://github.com/sirthias/parboiled2)                                                          | 548 | ?           |
 | [scalameta/scalafmt](https://github.com/scalameta/scalafmt)                                                            | 542 | ?           |
-| [akka/akka-http](https://github.com/akka/akka-http)                                                                    | 540 | ?           |
+| [akka/akka-http](https://github.com/akka/akka-http)                                                                    | 540 | in progress |
 | [lihaoyi/scalatags](https://github.com/lihaoyi/scalatags)                                                              | 534 | ?           |
 | [scalastyle/scalastyle](https://github.com/scalastyle/scalastyle)                                                      | 527 | ?           |
 | [scalapb/ScalaPB](https://github.com/scalapb/ScalaPB)                                                                  | 526 | ?           |
