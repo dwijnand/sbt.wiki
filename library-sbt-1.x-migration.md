@@ -68,7 +68,7 @@
 | [lihaoyi/utest](https://github.com/lihaoyi/utest)                                                                      | 263 | ?           |
 | [lihaoyi/Scalatex](https://github.com/lihaoyi/Scalatex)                                                                | 249 | completed   |
 | [scalacenter/scalafix](https://github.com/scalacenter/scalafix)                                                        | 213 | ?           |
-| [typelevel/cats-effect](https://github.com/typelevel/cats-effect)                                                      | 206 | ?           |
+| [typelevel/cats-effect](https://github.com/typelevel/cats-effect)                                                      | 206 | completed   |
 | [akka/akka-persistence-cassandra](https://github.com/akka/akka-persistence-cassandra)                                  | 202 | ?           |
 | [nbronson/scala-stm](https://github.com/nbronson/scala-stm)                                                            | 197 | ?           |
 | [ornicar/scalachess](https://github.com/ornicar/scalachess)                                                            | 193 | ?           |
