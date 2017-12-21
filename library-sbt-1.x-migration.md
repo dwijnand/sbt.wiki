@@ -8,7 +8,7 @@
 | [scalanlp/breeze](https://github.com/scalanlp/breeze)                                                                  | 2326 | completed   |
 | [milessabin/shapeless](https://github.com/milessabin/shapeless)                                                        | 2314 | ?           |
 | [typelevel/cats](https://github.com/typelevel/cats)                                                                    | 2222 | in progress | https://github.com/typelevel/cats/pull/1919 |
-| [twitter/util](https://github.com/twitter/util)                                                                        | 1977 | ?           |
+| [twitter/util](https://github.com/twitter/util)                                                                        | 1977 | completed   |
 | [slick/slick](https://github.com/slick/slick)                                                                          | 1953 | ?           |
 | [lagom/lagom](https://github.com/lagom/lagom)                                                                          | 1684 | ?           |
 | [lihaoyi/Ammonite](https://github.com/lihaoyi/Ammonite)                                                                | 1500 | ?           |
