@@ -6,7 +6,7 @@
 | [sbt/sbt](https://github.com/sbt/sbt)                                                                                  | 3379 | completed   |
 | [scala-js/scala-js](https://github.com/scala-js/scala-js)                                                              | 3218 | reported    | https://github.com/scala-js/scala-js/issues/3069 |
 | [scalanlp/breeze](https://github.com/scalanlp/breeze)                                                                  | 2326 | completed   |
-| [milessabin/shapeless](https://github.com/milessabin/shapeless)                                                        | 2314 | ?           |
+| [milessabin/shapeless](https://github.com/milessabin/shapeless)                                                        | 2314 | in progress | https://github.com/milessabin/shapeless/pull/744
 | [typelevel/cats](https://github.com/typelevel/cats)                                                                    | 2222 | in progress | https://github.com/typelevel/cats/pull/1919 |
 | [twitter/util](https://github.com/twitter/util)                                                                        | 1977 | completed   |
 | [slick/slick](https://github.com/slick/slick)                                                                          | 1953 | ?           |
