@@ -46,7 +46,7 @@
 | [scodec/scodec](https://github.com/scodec/scodec)                                                                      | 523 | ?           |
 | [pureconfig/pureconfig](https://github.com/pureconfig/pureconfig)                                                      | 513 | ?           |
 | [typesafehub/scala-logging](https://github.com/typesafehub/scala-logging)                                              | 504 | ?           |
-| [scala-ide/scalariform](https://github.com/scala-ide/scalariform)                                                      | 465 | ?           |
+| [scala-ide/scalariform](https://github.com/scala-ide/scalariform)                                                      | 465 | completed   |
 | [non/kind-projector](https://github.com/non/kind-projector)                                                            | 442 | ?           |
 | [argonaut-io/argonaut](https://github.com/argonaut-io/argonaut)                                                        | 429 | ?           |
 | [tpolecat/tut](https://github.com/tpolecat/tut)                                                                        | 427 | ?           |
