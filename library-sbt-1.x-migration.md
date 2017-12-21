@@ -2,8 +2,8 @@
 |------------------------------------------------------------------------------------------------------------------------|-----:| -----------:|
 | [playframework/playframework](https://github.com/playframework/playframework)                                          | 9987 | ?           |
 | [akka/akka](https://github.com/akka/akka)                                                                              | 7980 | completed   |
-| [scalaz/scalaz](https://github.com/scalaz/scalaz)                                                                      | 3477 | ?           |
-| [sbt/sbt](https://github.com/sbt/sbt)                                                                                  | 3379 | ?           |
+| [scalaz/scalaz](https://github.com/scalaz/scalaz)                                                                      | 3477 | completed   |
+| [sbt/sbt](https://github.com/sbt/sbt)                                                                                  | 3379 | completed   |
 | [scala-js/scala-js](https://github.com/scala-js/scala-js)                                                              | 3218 | ?           |
 | [scalanlp/breeze](https://github.com/scalanlp/breeze)                                                                  | 2326 | ?           |
 | [milessabin/shapeless](https://github.com/milessabin/shapeless)                                                        | 2314 | ?           |
