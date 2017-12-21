@@ -25,7 +25,7 @@
 | [monix/monix](https://github.com/monix/monix)                                                                          | 943 | in progress | https://github.com/monix/monix/pull/463 |
 | [http4s/http4s](https://github.com/http4s/http4s)                                                                      | 926 | completed   |
 | [julien-truffaut/Monocle](https://github.com/julien-truffaut/Monocle)                                                  | 868 | ?           |
-| [scalikejdbc/scalikejdbc](https://github.com/scalikejdbc/scalikejdbc)                                                  | 842 | ?           |
+| [scalikejdbc/scalikejdbc](https://github.com/scalikejdbc/scalikejdbc)                                                  | 842 | completed   |
 | [scala/scala-async](https://github.com/scala/scala-async)                                                              | 832 | ?           |
 | [scopt/scopt](https://github.com/scopt/scopt)                                                                          | 823 | ?           |
 | [nscala-time/nscala-time](https://github.com/nscala-time/nscala-time)                                                  | 735 | ?           |
