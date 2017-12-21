@@ -1,7 +1,7 @@
 | GitHub Page                                                                                                            |Stars | Status      |
 |------------------------------------------------------------------------------------------------------------------------|-----:| -----------:|
 | [playframework/playframework](https://github.com/playframework/playframework)                                          | 9987 | ?           |
-| [akka/akka](https://github.com/akka/akka)                                                                              | 7980 | ?           |
+| [akka/akka](https://github.com/akka/akka)                                                                              | 7980 | completed   |
 | [scalaz/scalaz](https://github.com/scalaz/scalaz)                                                                      | 3477 | ?           |
 | [sbt/sbt](https://github.com/sbt/sbt)                                                                                  | 3379 | ?           |
 | [scala-js/scala-js](https://github.com/scala-js/scala-js)                                                              | 3218 | ?           |
