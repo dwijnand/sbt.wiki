@@ -19,7 +19,7 @@
 | [coursier/coursier](https://github.com/coursier/coursier)                                                              | 1114 | in progress | https://github.com/coursier/coursier/pull/629 |
 | [sksamuel/elastic4s](https://github.com/sksamuel/elastic4s)                                                            | 1052 | ?           |
 | [sirthias/parboiled](https://github.com/sirthias/parboiled)                                                            | 1044 | ?           |
-| [json4s/json4s](https://github.com/json4s/json4s)                                                                      | 988 | ?           |
+| [json4s/json4s](https://github.com/json4s/json4s)                                                                      | 988 | completed   |
 | [pathikrit/better-files](https://github.com/pathikrit/better-files)                                                    | 971 | ?           |
 | [functional-streams-for-scala/fs2](https://github.com/functional-streams-for-scala/fs2)                                | 946 | ?           |
 | [monix/monix](https://github.com/monix/monix)                                                                          | 943 | ?           |
