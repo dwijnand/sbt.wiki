@@ -55,7 +55,7 @@
 | [scalameter/scalameter](https://github.com/scalameter/scalameter)                                                      | 370 | ?           |
 | [scallop/scallop](https://github.com/scallop/scallop)                                                                  | 358 | ?           |
 | [FasterXML/jackson-module-scala](https://github.com/FasterXML/jackson-module-scala)                                    | 337 | ?           |
-| [softwaremill/akka-http-session](https://github.com/softwaremill/akka-http-session)                                    | 331 | ?           |
+| [softwaremill/akka-http-session](https://github.com/softwaremill/akka-http-session)                                    | 331 | completed   |
 | [paulbutcher/ScalaMock](https://github.com/paulbutcher/ScalaMock)                                                      | 328 | ?           |
 | [lihaoyi/autowire](https://github.com/lihaoyi/autowire)                                                                | 299 | ?           |
 | [lihaoyi/upickle](https://github.com/lihaoyi/upickle)                                                                  | 292 | ?           |
