@@ -66,7 +66,7 @@
 | [typelevel/algebra](https://github.com/typelevel/algebra)                                                              | 277 | ?           |
 | [scala/scala-java8-compat](https://github.com/scala/scala-java8-compat)                                                | 272 | ?           |
 | [lihaoyi/utest](https://github.com/lihaoyi/utest)                                                                      | 263 | ?           |
-| [lihaoyi/Scalatex](https://github.com/lihaoyi/Scalatex)                                                                | 249 | ?           |
+| [lihaoyi/Scalatex](https://github.com/lihaoyi/Scalatex)                                                                | 249 | completed   |
 | [scalacenter/scalafix](https://github.com/scalacenter/scalafix)                                                        | 213 | ?           |
 | [typelevel/cats-effect](https://github.com/typelevel/cats-effect)                                                      | 206 | ?           |
 | [akka/akka-persistence-cassandra](https://github.com/akka/akka-persistence-cassandra)                                  | 202 | ?           |
