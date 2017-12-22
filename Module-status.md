@@ -18,7 +18,7 @@ https://github.com/sbt/io/releases/tag/v1.1.3
 
 ### stable branch
 
-* 1.1.1
+* 1.1.2
 
 ## [sbt/librarymanagement](https://github.com/sbt/librarymanagement)
 
