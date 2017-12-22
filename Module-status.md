@@ -28,7 +28,7 @@ https://github.com/sbt/io/releases/tag/v1.1.3
 
 ### stable branch 1.1.x
 
-* 1.1.1
+* 1.1.2
 
 ## [sbt/zinc](https://github.com/sbt/zinc)
 
