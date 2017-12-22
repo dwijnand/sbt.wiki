@@ -88,7 +88,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [alexarchambault/case-app](https://github.com/alexarchambault/case-app)                                                | 132 | ?           |
 | [scala-records/scala-records](https://github.com/scala-records/scala-records)                                          | 129 | ?           |
 | [http4s/blaze](https://github.com/http4s/blaze)                                                                        | 129 | ?           |
-| [lightbend/paradox](https://github.com/lightbend/paradox)                                                              | 128 | ?           |
+| [lightbend/paradox](https://github.com/lightbend/paradox)                                                              | 128 | wip         | https://github.com/lightbend/paradox/pull/177
 | [playframework/play-json](https://github.com/playframework/play-json)                                                  | 127 | ?           |
 | [sbt/zinc](https://github.com/sbt/zinc)                                                                                | 126 | done   |
 | [japgolly/nyaya](https://github.com/japgolly/nyaya)                                                                    | 119 | ?           |
