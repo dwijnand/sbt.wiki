@@ -45,7 +45,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [lihaoyi/scalatags](https://github.com/lihaoyi/scalatags)                                                              | 534 | ?           |
 | [scalastyle/scalastyle](https://github.com/scalastyle/scalastyle)                                                      | 527 | ?           |
 | [scalapb/ScalaPB](https://github.com/scalapb/ScalaPB)                                                                  | 526 | ?           |
-| [scodec/scodec](https://github.com/scodec/scodec)                                                                      | 523 | ?           |
+| [scodec/scodec](https://github.com/scodec/scodec)                                                                      | 523 | ?           | https://github.com/scodec/scodec-build/pull/6
 | [pureconfig/pureconfig](https://github.com/pureconfig/pureconfig)                                                      | 513 | ?           |
 | [typesafehub/scala-logging](https://github.com/typesafehub/scala-logging)                                              | 504 | ?           |
 | [scala-ide/scalariform](https://github.com/scala-ide/scalariform)                                                      | 465 | done   |
