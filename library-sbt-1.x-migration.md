@@ -22,7 +22,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [sksamuel/elastic4s](https://github.com/sksamuel/elastic4s)                                                            | 1052 | ?           |
 | [sirthias/parboiled](https://github.com/sirthias/parboiled)                                                            | 1044 | ?           |
 | [json4s/json4s](https://github.com/json4s/json4s)                                                                      | 988 | done   |
-| [pathikrit/better-files](https://github.com/pathikrit/better-files)                                                    | 971 | ?           |
+| [pathikrit/better-files](https://github.com/pathikrit/better-files)                                                    | 971 | done        | https://github.com/pathikrit/better-files/commit/e235722f9
 | [functional-streams-for-scala/fs2](https://github.com/functional-streams-for-scala/fs2)                                | 946 | ?           |
 | [monix/monix](https://github.com/monix/monix)                                                                          | 943 | wip | https://github.com/monix/monix/pull/463 |
 | [http4s/http4s](https://github.com/http4s/http4s)                                                                      | 926 | done   |
