@@ -29,6 +29,7 @@
 | [coursera/courier](https://github.com/coursera/courier)                                                                 |   66 | ?           | ? |
 | [jrudolph/sbt-optimizer](https://github.com/jrudolph/sbt-optimizer)                                                     |   66 | ?           | ? |
 | [pfn/kotlin-plugin](https://github.com/pfn/kotlin-plugin)                                                               |   65 | ?           | ? |
+| [unicredit/sbt-swagger-codegen](https://github.com/unicredit/sbt-swagger-codegen)                                       |   60 | merged           | https://github.com/unicredit/sbt-swagger-codegen/pull/59 |
 | [gilt/sbt-dependency-graph-sugar](https://github.com/gilt/sbt-dependency-graph-sugar)                                   |   58 | reported    | https://github.com/gilt/sbt-dependency-graph-sugar/issues/17 |
 | [saurfang/sbt-spark-submit](https://github.com/saurfang/sbt-spark-submit)                                               |   55 | in progress | https://github.com/saurfang/sbt-spark-submit/pull/9 |
 | [jenkinsci/sbt-plugin](https://github.com/jenkinsci/sbt-plugin)                                                         |   55 | dead           | ? | Not maintained in 2 years
@@ -39,7 +40,6 @@
 | [softprops/sbt-growl-plugin](https://github.com/softprops/sbt-growl-plugin)                                             |   54 | ?           | ? |
 | [sbt/sbt-dirty-money](https://github.com/sbt/sbt-dirty-money)                                                           |   53 | in-progress | https://github.com/sbt/sbt-dirty-money/issues/16 |
 | [ArpNetworking/sbt-typescript](https://github.com/ArpNetworking/sbt-typescript)                                         |   52 | ?           | ? |
-| [unicredit/sbt-swagger-codegen](https://github.com/unicredit/sbt-swagger-codegen)                                       |   50 | ?           | ? |
 | [sbt/sbt-pom-reader](https://github.com/sbt/sbt-pom-reader)                                                             |   50 | in progress | https://github.com/sbt/sbt-pom-reader/pull/43
 | [tototoshi/sbt-musical](https://github.com/tototoshi/sbt-musical)                                                       |   47 | reported    | https://github.com/tototoshi/sbt-musical/issues/6 |
 | [sbt/sbt-man](https://github.com/sbt/sbt-man)                                                                           |   46 | ?           | ? |
