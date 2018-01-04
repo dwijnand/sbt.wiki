@@ -31,7 +31,7 @@
 | [pfn/kotlin-plugin](https://github.com/pfn/kotlin-plugin)                                                               |   65 | ?           | ? |
 | [unicredit/sbt-swagger-codegen](https://github.com/unicredit/sbt-swagger-codegen)                                       |   60 | merged           | https://github.com/unicredit/sbt-swagger-codegen/pull/59 |
 | [gilt/sbt-dependency-graph-sugar](https://github.com/gilt/sbt-dependency-graph-sugar)                                   |   58 | reported    | https://github.com/gilt/sbt-dependency-graph-sugar/issues/17 |
-| [saurfang/sbt-spark-submit](https://github.com/saurfang/sbt-spark-submit)                                               |   55 | in progress | https://github.com/saurfang/sbt-spark-submit/pull/9 |
+| [saurfang/sbt-spark-submit](https://github.com/saurfang/sbt-spark-submit)                                               |   55 | merged | https://github.com/saurfang/sbt-spark-submit/pull/9 |
 | [jenkinsci/sbt-plugin](https://github.com/jenkinsci/sbt-plugin)                                                         |   55 | dead           | ? | Not maintained in 2 years
 | [softprops/coffeescripted-sbt](https://github.com/softprops/coffeescripted-sbt)                                         |   55 | ?           | ? |
 | [dscleaver/sbt-quickfix](https://github.com/dscleaver/sbt-quickfix)                                                     |   54 | ?           | ? |
