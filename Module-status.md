@@ -42,7 +42,7 @@ https://github.com/sbt/io/releases/tag/v1.1.3
 
 ### dev branch 1.x
 
-* 1.1.0-RC4
+* 1.1.0
 
 ## [sbt/sbt](https://github.com/sbt/sbt)
 
@@ -56,7 +56,7 @@ https://github.com/sbt/io/releases/tag/v1.1.3
 
 ### dev branch 1.x
 
-* 1.1.0-RC4
+* 1.1.0
 
 ## Additional links/info
 
