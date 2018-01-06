@@ -26,7 +26,7 @@
 | [coursera/naptime](https://github.com/coursera/naptime)                                                                 |   67 | ?           | |
 | [adamw/xsbt-proguard-plugin](https://github.com/adamw/xsbt-proguard-plugin)                                             |   67 | reported    | https://github.com/adamw/xsbt-proguard-plugin/issues/28 |
 | [coursera/courier](https://github.com/coursera/courier)                                                                 |   66 | ?           | ? |
-| [jrudolph/sbt-optimizer](https://github.com/jrudolph/sbt-optimizer)                                                     |   66 | ?           | ? |
+| [jrudolph/sbt-optimizer](https://github.com/jrudolph/sbt-optimizer)                                                     |   66 | ?           | https://github.com/jrudolph/sbt-optimizer/pull/15 |
 | [pfn/kotlin-plugin](https://github.com/pfn/kotlin-plugin)                                                               |   65 | ?           | ? |
 | [unicredit/sbt-swagger-codegen](https://github.com/unicredit/sbt-swagger-codegen)                                       |   60 | merged           | https://github.com/unicredit/sbt-swagger-codegen/pull/59 |
 | [gilt/sbt-dependency-graph-sugar](https://github.com/gilt/sbt-dependency-graph-sugar)                                   |   58 | reported    | https://github.com/gilt/sbt-dependency-graph-sugar/issues/17 |
