@@ -51,7 +51,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [scala-ide/scalariform](https://github.com/scala-ide/scalariform)                                                      | 465 | done   |
 | [non/kind-projector](https://github.com/non/kind-projector)                                                            | 442 | done         |
 | [argonaut-io/argonaut](https://github.com/argonaut-io/argonaut)                                                        | 429 | ?           |
-| [tpolecat/tut](https://github.com/tpolecat/tut)                                                                        | 427 | ?           |
+| [tpolecat/tut](https://github.com/tpolecat/tut)                                                                        | 427 | done         |
 | [dispatch/reboot](https://github.com/dispatch/reboot)                                                                  | 398 | wip         | https://github.com/dispatch/reboot/pull/186
 | [playframework/twirl](https://github.com/playframework/twirl)                                                          | 378 | ?           |
 | [scalameter/scalameter](https://github.com/scalameter/scalameter)                                                      | 370 | ?           |
