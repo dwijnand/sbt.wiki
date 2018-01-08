@@ -49,7 +49,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [pureconfig/pureconfig](https://github.com/pureconfig/pureconfig)                                                      | 513 | ?           | https://github.com/pureconfig/pureconfig/pull/315
 | [typesafehub/scala-logging](https://github.com/typesafehub/scala-logging)                                              | 504 | ?           |
 | [scala-ide/scalariform](https://github.com/scala-ide/scalariform)                                                      | 465 | done   |
-| [non/kind-projector](https://github.com/non/kind-projector)                                                            | 442 | ?           |
+| [non/kind-projector](https://github.com/non/kind-projector)                                                            | 442 | done         |
 | [argonaut-io/argonaut](https://github.com/argonaut-io/argonaut)                                                        | 429 | ?           |
 | [tpolecat/tut](https://github.com/tpolecat/tut)                                                                        | 427 | ?           |
 | [dispatch/reboot](https://github.com/dispatch/reboot)                                                                  | 398 | wip         | https://github.com/dispatch/reboot/pull/185
