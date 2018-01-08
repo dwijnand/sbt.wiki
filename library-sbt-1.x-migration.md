@@ -117,7 +117,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [lihaoyi/geny](https://github.com/lihaoyi/geny)                                                                        | 27  | ?           |
 | [ensime/pcplod](https://github.com/ensime/pcplod)                                                                      | 23  | ?           |
 | [marklister/base64](https://github.com/marklister/base64)                                                              | 22  | ?           |
-| [eed3si9n/sjson-new](https://github.com/eed3si9n/sjson-new)                                                            | 21  | ?           |
+| [eed3si9n/sjson-new](https://github.com/eed3si9n/sjson-new)                                                            | 21  | ?           | https://github.com/eed3si9n/sjson-new/pull/92
 | [sbt/io](https://github.com/sbt/io)                                                                                    | 21  | done   |
 | [circe/circe-config](https://github.com/circe/circe-config)                                                            | 19  | done   |
 | [scalapb/Lenses](https://github.com/scalapb/Lenses)                                                                    | 18  | ?           |
