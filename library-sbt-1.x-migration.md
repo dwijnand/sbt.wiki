@@ -32,7 +32,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [scopt/scopt](https://github.com/scopt/scopt)                                                                          | 823 | ?           |
 | [nscala-time/nscala-time](https://github.com/nscala-time/nscala-time)                                                  | 735 | ?           |
 | [scalaj/scalaj-http](https://github.com/scalaj/scalaj-http)                                                            | 715 | ?           |
-| [spray/spray-json](https://github.com/spray/spray-json)                                                                | 700 | ?           |
+| [spray/spray-json](https://github.com/spray/spray-json)                                                                | 700 | ?           | https://github.com/spray/spray-json/pull/244
 | [unfiltered/unfiltered](https://github.com/unfiltered/unfiltered)                                                      | 693 | done   |
 | [scalatest/scalatest](https://github.com/scalatest/scalatest)                                                          | 626 | ?           |
 | [etorreborre/specs2](https://github.com/etorreborre/specs2)                                                            | 601 | ?           |
