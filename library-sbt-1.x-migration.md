@@ -84,7 +84,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [typelevel/machinist](https://github.com/typelevel/machinist)                                                          | 145 | ?           |
 | [rssh/scala-gopher](https://github.com/rssh/scala-gopher)                                                              | 143 | ?           |
 | [typelevel/discipline](https://github.com/typelevel/discipline)                                                        | 138 | done   |
-| [alexarchambault/scalacheck-shapeless](https://github.com/alexarchambault/scalacheck-shapeless)                        | 136 | ?           |
+| [alexarchambault/scalacheck-shapeless](https://github.com/alexarchambault/scalacheck-shapeless)                        | 136 | done           | https://github.com/alexarchambault/scalacheck-shapeless/commit/61ba1087a8572c9033c583b
 | [alexarchambault/case-app](https://github.com/alexarchambault/case-app)                                                | 132 | ?           |
 | [scala-records/scala-records](https://github.com/scala-records/scala-records)                                          | 129 | ?           |
 | [http4s/blaze](https://github.com/http4s/blaze)                                                                        | 129 | ?           |
