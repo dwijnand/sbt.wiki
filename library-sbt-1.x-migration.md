@@ -41,7 +41,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [scalameta/scalameta](https://github.com/scalameta/scalameta)                                                          | 570 | ?           |
 | [sirthias/parboiled2](https://github.com/sirthias/parboiled2)                                                          | 548 | ?           |
 | [scalameta/scalafmt](https://github.com/scalameta/scalafmt)                                                            | 542 | ?           |
-| [akka/akka-http](https://github.com/akka/akka-http)                                                                    | 540 | wip |
+| [akka/akka-http](https://github.com/akka/akka-http)                                                                    | 540 | done  | https://github.com/akka/akka-http/commit/9abfde178d99aad8074b25c49
 | [lihaoyi/scalatags](https://github.com/lihaoyi/scalatags)                                                              | 534 | ?           |
 | [scalastyle/scalastyle](https://github.com/scalastyle/scalastyle)                                                      | 527 | ?           |
 | [scalapb/ScalaPB](https://github.com/scalapb/ScalaPB)                                                                  | 526 | ?           |
