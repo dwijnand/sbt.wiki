@@ -72,7 +72,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [scalacenter/scalafix](https://github.com/scalacenter/scalafix)                                                        | 213 | ?           |
 | [typelevel/cats-effect](https://github.com/typelevel/cats-effect)                                                      | 206 | done   |
 | [akka/akka-persistence-cassandra](https://github.com/akka/akka-persistence-cassandra)                                  | 202 | ?           |
-| [nbronson/scala-stm](https://github.com/nbronson/scala-stm)                                                            | 197 | ?           |
+| [nbronson/scala-stm](https://github.com/nbronson/scala-stm)                                                            | 197 | ?           | https://github.com/nbronson/scala-stm/pull/59
 | [ornicar/scalachess](https://github.com/ornicar/scalachess)                                                            | 193 | done   |
 | [scalaprops/scalaprops](https://github.com/scalaprops/scalaprops)                                                      | 191 | ?           |
 | [tpolecat/atto](https://github.com/tpolecat/atto)                                                                      | 182 | done   |
