@@ -60,7 +60,7 @@
 | [sbt/cpd4sbt](https://github.com/sbt/cpd4sbt)                                                                           |   32 | pull request| https://github.com/sbt/sbt-cpd/pull/18 |
 | [kalmanb/sbt-ctags](https://github.com/kalmanb/sbt-ctags)                                                               |   32 | ?           | ? |
 | [backchatio/xsbt-scalate-generate](https://github.com/backchatio/xsbt-scalate-generate)                                 |   30 | ?           | ? |
-| [madoushi/sbt-sass](https://github.com/madoushi/sbt-sass)                                                               |   30 | In Progress | https://github.com/madoushi/sbt-sass/issues/9 (depends on sbt-web) |
+| [madoushi/sbt-sass](https://github.com/madoushi/sbt-sass)                                                               |   30 |  | `addSbtPlugin("org.madoushi.sbt" % "sbt-sass" % "2.0.0")` |
 | [thricejamie/sbt-meow](https://github.com/thricejamie/sbt-meow)                                                         |   29 | reported    | https://github.com/thricejamie/sbt-meow/issues/2 |
 | [alexarchambault/sbt-notebook](https://github.com/alexarchambault/sbt-notebook)                                         |   29 | ?           | ? |
 | [fommil/sbt-big-project](https://github.com/fommil/sbt-big-project)                                                     |   27 | dead link   | ? |
