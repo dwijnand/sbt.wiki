@@ -26,7 +26,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [functional-streams-for-scala/fs2](https://github.com/functional-streams-for-scala/fs2)                                | 946 | ?           |
 | [monix/monix](https://github.com/monix/monix)                                                                          | 943 | wip | https://github.com/monix/monix/pull/463 |
 | [http4s/http4s](https://github.com/http4s/http4s)                                                                      | 926 | done   |
-| [julien-truffaut/Monocle](https://github.com/julien-truffaut/Monocle)                                                  | 868 | ?           |
+| [julien-truffaut/Monocle](https://github.com/julien-truffaut/Monocle)                                                  | 868 | done      | https://github.com/julien-truffaut/Monocle/commit/facb2102e390f6f702a
 | [scalikejdbc/scalikejdbc](https://github.com/scalikejdbc/scalikejdbc)                                                  | 842 | done   |
 | [scala/scala-async](https://github.com/scala/scala-async)                                                              | 832 | ?           |
 | [scopt/scopt](https://github.com/scopt/scopt)                                                                          | 823 | ?           |
