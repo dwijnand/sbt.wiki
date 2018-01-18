@@ -147,7 +147,7 @@
 | [sbt/sbt-javaversioncheck](https://github.com/sbt/sbt-javaversioncheck)                                                 |    3 | ?           | ? |
 | [jpsacha/sbt-install4j](https://github.com/jpsacha/sbt-install4j)                                                       |    3 | ?           | ? |
 | [josephearl/sbt-verify](https://github.com/josephearl/sbt-verify)                                                       |    3 | ?           | ? |
-| [daniel-shuy/scripted-scalatest-sbt-plugin](https://github.com/daniel-shuy/scripted-scalatest-sbt-plugin)               |    3 | ?           | ? |
+| [daniel-shuy/scripted-scalatest-sbt-plugin](https://github.com/daniel-shuy/scripted-scalatest-sbt-plugin)               |    3 | merged      | since version 0.2.0 |
 | [seroperson/sbt-crashlytics](https://github.com/seroperson/sbt-crashlytics)                                             |    2 | ?           | ? |
 | [henders/sbt-pillar-plugin](https://github.com/henders/sbt-pillar-plugin)                                               |    2 | ?           | ? |
 | [aalleexxeeii/sbt-hocon](https://github.com/aalleexxeeii/sbt-hocon)                                                     |    2 | ?           | ? |
