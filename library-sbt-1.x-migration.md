@@ -113,7 +113,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [lightbend/ssl-config](https://github.com/lightbend/ssl-config)                                                        | 39  | ?           |
 | [lightbend/genjavadoc](https://github.com/lightbend/genjavadoc)                                                        | 37  | ?           |
 | [lightbend/lightbend-emoji](https://github.com/lightbend/lightbend-emoji)                                              | 36  | done   |
-| [lihaoyi/PPrint](https://github.com/lihaoyi/PPrint)                                                                    | 32  | ?           |
+| [lihaoyi/PPrint](https://github.com/lihaoyi/PPrint)                                                                    | 32  | ?           | https://github.com/lihaoyi/PPrint/pull/12
 | [lihaoyi/geny](https://github.com/lihaoyi/geny)                                                                        | 27  | ?           |
 | [ensime/pcplod](https://github.com/ensime/pcplod)                                                                      | 23  | ?           |
 | [marklister/base64](https://github.com/marklister/base64)                                                              | 22  | ?           |
