@@ -81,7 +81,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [lomigmegard/akka-http-cors](https://github.com/lomigmegard/akka-http-cors)                                            | 150 | done   |
 | [kxbmap/configs](https://github.com/kxbmap/configs)                                                                    | 147 | ?           |
 | [lightbend/migration-manager](https://github.com/lightbend/migration-manager)                                          | 146 | ?           |
-| [typelevel/machinist](https://github.com/typelevel/machinist)                                                          | 145 | ?           |
+| [typelevel/machinist](https://github.com/typelevel/machinist)                                                          | 145 | ?           | https://github.com/typelevel/machinist/pull/20
 | [rssh/scala-gopher](https://github.com/rssh/scala-gopher)                                                              | 143 | ?           |
 | [typelevel/discipline](https://github.com/typelevel/discipline)                                                        | 138 | done   |
 | [alexarchambault/scalacheck-shapeless](https://github.com/alexarchambault/scalacheck-shapeless)                        | 136 | done           | https://github.com/alexarchambault/scalacheck-shapeless/commit/61ba1087a8572c9033c583b
