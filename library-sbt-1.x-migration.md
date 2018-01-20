@@ -77,7 +77,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [scalaprops/scalaprops](https://github.com/scalaprops/scalaprops)                                                      | 191 | ?           |
 | [tpolecat/atto](https://github.com/tpolecat/atto)                                                                      | 182 | done   |
 | [lihaoyi/acyclic](https://github.com/lihaoyi/acyclic)                                                                  | 181 | ?           |
-| [underscoreio/doodle](https://github.com/underscoreio/doodle)                                                          | 159 | ?           |
+| [underscoreio/doodle](https://github.com/underscoreio/doodle)                                                          | 159 | ?           | https://github.com/underscoreio/doodle/pull/61
 | [lomigmegard/akka-http-cors](https://github.com/lomigmegard/akka-http-cors)                                            | 150 | done   |
 | [kxbmap/configs](https://github.com/kxbmap/configs)                                                                    | 147 | ?           |
 | [lightbend/migration-manager](https://github.com/lightbend/migration-manager)                                          | 146 | ?           |
