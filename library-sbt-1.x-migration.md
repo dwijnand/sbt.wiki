@@ -102,7 +102,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [47deg/github4s](https://github.com/47deg/github4s)                                                                    | 78  | ?           |
 | [harrah/sbinary](https://github.com/harrah/sbinary)                                                                    | 78  | ?           |
 | [milessabin/macro-compat](https://github.com/milessabin/macro-compat)                                                  | 71  | ?           | https://github.com/milessabin/macro-compat/pull/76
-| [wheaties/TwoTails](https://github.com/wheaties/TwoTails)                                                              | 64  | ?           | https://github.com/wheaties/TwoTails/pull/29
+| [wheaties/TwoTails](https://github.com/wheaties/TwoTails)                                                              | 64  | done           | https://github.com/wheaties/TwoTails/pull/29
 | [ensime/scala-debugger](https://github.com/ensime/scala-debugger)                                                      | 63  | ?           |
 | [scodec/scodec-bits](https://github.com/scodec/scodec-bits)                                                            | 62  | ?           |
 | [typelevel/paiges](https://github.com/typelevel/paiges)                                                                | 60  | ?           |
