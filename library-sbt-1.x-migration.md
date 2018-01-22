@@ -9,7 +9,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [scala-js/scala-js](https://github.com/scala-js/scala-js)                                                              | 3218 | reported    | https://github.com/scala-js/scala-js/issues/3069 |
 | [scalanlp/breeze](https://github.com/scalanlp/breeze)                                                                  | 2326 | done   |
 | [milessabin/shapeless](https://github.com/milessabin/shapeless)                                                        | 2314 | wip | https://github.com/milessabin/shapeless/pull/744
-| [typelevel/cats](https://github.com/typelevel/cats)                                                                    | 2222 | wip | https://github.com/typelevel/cats/pull/1919 |
+| [typelevel/cats](https://github.com/typelevel/cats)                                                                    | 2222 | done | https://github.com/typelevel/cats/pull/1919 |
 | [twitter/util](https://github.com/twitter/util)                                                                        | 1977 | done   |
 | [slick/slick](https://github.com/slick/slick)                                                                          | 1953 | ?           |
 | [lagom/lagom](https://github.com/lagom/lagom)                                                                          | 1684 | ?           |
