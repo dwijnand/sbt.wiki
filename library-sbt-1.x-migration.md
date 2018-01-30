@@ -37,7 +37,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [scalatest/scalatest](https://github.com/scalatest/scalatest)                                                          | 626 | ?           |
 | [etorreborre/specs2](https://github.com/etorreborre/specs2)                                                            | 601 | ?           |
 | [lihaoyi/fastparse](https://github.com/lihaoyi/fastparse)                                                              | 577 | ?           |
-| [mpilquist/simulacrum](https://github.com/mpilquist/simulacrum)                                                        | 570 | ?           | https://github.com/mpilquist/simulacrum/pull/98
+| [mpilquist/simulacrum](https://github.com/mpilquist/simulacrum)                                                        | 570 | done           | https://github.com/mpilquist/simulacrum/pull/98
 | [scalameta/scalameta](https://github.com/scalameta/scalameta)                                                          | 570 | ?           |
 | [sirthias/parboiled2](https://github.com/sirthias/parboiled2)                                                          | 548 | ?           |
 | [scalameta/scalafmt](https://github.com/scalameta/scalafmt)                                                            | 542 | ?           |
