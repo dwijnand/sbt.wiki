@@ -133,7 +133,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [sbt/util](https://github.com/sbt/util)                                                                                | 7   | done   |
 | [OlegYch/multibot](https://github.com/OlegYch/multibot)                                                                | 6   | ?           |
 | [typesafehub/akka-contrib-extra](https://github.com/typesafehub/akka-contrib-extra)                                    | 6   | ?           |
-| [playframework/cachecontrol](https://github.com/playframework/cachecontrol)                                            | 5   | ?           |
+| [playframework/cachecontrol](https://github.com/playframework/cachecontrol)                                            | 5   | wip         | https://github.com/playframework/cachecontrol/pull/23
 | [sksamuel/exts](https://github.com/sksamuel/exts)                                                                      | 3   | ?           |
 | [http4s/http4s-websocket](https://github.com/http4s/http4s-websocket)                                                  | 3   | ?           |
 | [Ichoran/scala-collections-laws](https://github.com/Ichoran/scala-collections-laws)                                    | 2   | ?           |
