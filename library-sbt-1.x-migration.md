@@ -97,7 +97,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [scalacenter/scaladex](https://github.com/scalacenter/scaladex)                                                        | 111 | ?           |
 | [Log4s/log4s](https://github.com/Log4s/log4s)                                                                          | 98  | done   |
 | [eed3si9n/gigahorse](https://github.com/eed3si9n/gigahorse)                                                            | 87  | done        | https://github.com/eed3si9n/gigahorse/pull/33
-| [playframework/play-ws](https://github.com/playframework/play-ws)                                                      | 83  | ?           |
+| [playframework/play-ws](https://github.com/playframework/play-ws)                                                      | 83  | done           | https://github.com/playframework/play-ws/pull/210/files?w=1 and https://github.com/playframework/play-ws/pull/223
 | [monix/minitest](https://github.com/monix/minitest)                                                                    | 79  | done   |
 | [47deg/github4s](https://github.com/47deg/github4s)                                                                    | 78  | ?           |
 | [harrah/sbinary](https://github.com/harrah/sbinary)                                                                    | 78  | ?           |
