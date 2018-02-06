@@ -100,7 +100,6 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [playframework/play-ws](https://github.com/playframework/play-ws)                                                      | 83  | done        | https://github.com/playframework/play-ws/pull/210/files?w=1 and https://github.com/playframework/play-ws/pull/223
 | [monix/minitest](https://github.com/monix/minitest)                                                                    | 79  | done        |
 | [47deg/github4s](https://github.com/47deg/github4s)                                                                    | 78  | ?           |
-| [harrah/sbinary](https://github.com/harrah/sbinary)                                                                    | 78  | ?           |
 | [milessabin/macro-compat](https://github.com/milessabin/macro-compat)                                                  | 71  | ?           | https://github.com/milessabin/macro-compat/pull/76
 | [wheaties/TwoTails](https://github.com/wheaties/TwoTails)                                                              | 64  | done        | https://github.com/wheaties/TwoTails/pull/29
 | [ensime/scala-debugger](https://github.com/ensime/scala-debugger)                                                      | 63  | ?           |
@@ -135,6 +134,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [OlegYch/multibot](https://github.com/OlegYch/multibot)                                                                | 6   | ?           |
 | [typesafehub/akka-contrib-extra](https://github.com/typesafehub/akka-contrib-extra)                                    | 6   | ?           |
 | [playframework/cachecontrol](https://github.com/playframework/cachecontrol)                                            | 5   | wip         | https://github.com/playframework/cachecontrol/pull/23
+| [sbt/sbinary](https://github.com/sbt/sbinary)                                                                    | 4  | ?           |
 | [sksamuel/exts](https://github.com/sksamuel/exts)                                                                      | 3   | ?           |
 | [http4s/http4s-websocket](https://github.com/http4s/http4s-websocket)                                                  | 3   | ?           |
 | [Ichoran/scala-collections-laws](https://github.com/Ichoran/scala-collections-laws)                                    | 2   | ?           |
