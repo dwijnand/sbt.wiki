@@ -42,7 +42,7 @@ https://github.com/sbt/io/releases/tag/v1.1.4
 
 ### dev branch 1.x
 
-* 1.1.0
+* 1.1.1
 
 ## [sbt/sbt](https://github.com/sbt/sbt)
 
