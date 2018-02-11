@@ -122,7 +122,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [circe/circe-config](https://github.com/circe/circe-config)                                                            | 19  | done   |
 | [scalapb/Lenses](https://github.com/scalapb/Lenses)                                                                    | 18  | ?           |
 | [playframework/play-doc](https://github.com/playframework/play-doc)                                                    | 16  | ?           |
-| [http4s/jawn-fs2](https://github.com/http4s/jawn-fs2)                                                                  | 16  | ?           | https://github.com/http4s/jawn-fs2/commit/da7a08ebeced962a106
+| [http4s/jawn-fs2](https://github.com/http4s/jawn-fs2)                                                                  | 16  | done        | https://github.com/http4s/jawn-fs2/commit/da7a08ebeced962a106
 | [sbt/librarymanagement](https://github.com/sbt/librarymanagement)                                                      | 13  | done   |
 | [typelevel/catalysts](https://github.com/typelevel/catalysts)                                                          | 11  | ?           |
 | [scala/scala-partest](https://github.com/scala/scala-partest)                                                          | 9   | ?           |
