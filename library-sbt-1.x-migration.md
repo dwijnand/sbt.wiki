@@ -65,7 +65,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [scala/scala-parser-combinators](https://github.com/scala/scala-parser-combinators)                                    | 282 | ?           |
 | [non/jawn](https://github.com/non/jawn)                                                                                | 279 | ?           |
 | [lihaoyi/sourcecode](https://github.com/lihaoyi/sourcecode)                                                            | 278 | ?           |
-| [typelevel/algebra](https://github.com/typelevel/algebra)                                                              | 277 | ?           |
+| [typelevel/algebra](https://github.com/typelevel/algebra)                                                              | 277 | ?           | https://github.com/typelevel/algebra/pull/212
 | [scala/scala-java8-compat](https://github.com/scala/scala-java8-compat)                                                | 272 | ?           |
 | [lihaoyi/utest](https://github.com/lihaoyi/utest)                                                                      | 263 | ?           |
 | [lihaoyi/Scalatex](https://github.com/lihaoyi/Scalatex)                                                                | 249 | done        |
