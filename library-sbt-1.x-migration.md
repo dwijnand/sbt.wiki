@@ -53,7 +53,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [argonaut-io/argonaut](https://github.com/argonaut-io/argonaut)                                                        | 429 | ?           |
 | [tpolecat/tut](https://github.com/tpolecat/tut)                                                                        | 427 | done        |
 | [dispatch/reboot](https://github.com/dispatch/reboot)                                                                  | 398 | done        | https://github.com/dispatch/reboot/pull/186
-| [playframework/twirl](https://github.com/playframework/twirl)                                                          | 378 | ?           |
+| [playframework/twirl](https://github.com/playframework/twirl)                                                          | 378 | ?           | https://github.com/playframework/twirl/pull/165
 | [scalameter/scalameter](https://github.com/scalameter/scalameter)                                                      | 370 | ?           | 
 | [scallop/scallop](https://github.com/scallop/scallop)                                                                  | 358 | ?           | https://github.com/scallop/scallop/pull/152
 | [FasterXML/jackson-module-scala](https://github.com/FasterXML/jackson-module-scala)                                    | 337 | ?           |
