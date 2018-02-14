@@ -106,6 +106,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [scodec/scodec-bits](https://github.com/scodec/scodec-bits)                                                            | 62  | done        | https://github.com/scodec/scodec-bits/commit/637f76402b82e5
 | [typelevel/paiges](https://github.com/typelevel/paiges)                                                                | 60  | done        | https://github.com/typelevel/paiges/pull/82
 | [playframework/play-ebean](https://github.com/playframework/play-ebean)                                                | 60  | wip         | https://github.com/playframework/play-ebean/pull/147
+| [playframework/scalatestplus-play](https://github.com/playframework/scalatestplus-play)                                | 57  | wip         | https://github.com/playframework/scalatestplus-play/pull/110
 | [scala-ide/scala-refactoring](https://github.com/scala-ide/scala-refactoring)                                          | 55  | ?           |
 | [scala/scala-swing](https://github.com/scala/scala-swing)                                                              | 54  | ?           |
 | [mdedetrich/scalajson](https://github.com/mdedetrich/scalajson)                                                        | 45  | ?           |
