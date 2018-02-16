@@ -92,6 +92,7 @@
 | [sbt/sbt-xjc](https://github.com/sbt/sbt-xjc)                                                                           |   15 | reported    | https://github.com/sbt/sbt-xjc/issues/21 |
 | [etsy/sbt-compile-quick-plugin](https://github.com/etsy/sbt-compile-quick-plugin)                                       |   15 | ?           | ? |
 | [sksamuel/sbt-versions](https://github.com/sksamuel/sbt-versions)                                                       |   14 | ?           | ? |
+| [hochgi/sbt-cassandra](https://github.com/hochgi/sbt-cassandra)                                                         |   14 | merged      | since version 0.9.0 |
 | [eamelink/sbt-purescript](https://github.com/eamelink/sbt-purescript)                                                   |   13 | ?           | ? |
 | [gilt/sbt-codedeploy](https://github.com/gilt/sbt-codedeploy)                                                           |   13 | ?           | ? |
 | [stefri/sbt-antlr](https://github.com/stefri/sbt-antlr)                                                                 |   12 | ?           | ? |
@@ -101,7 +102,6 @@
 | [todesking/sbt-conflict-classes](https://github.com/todesking/sbt-conflict-classes)                                     |   11 | ?           | https://github.com/todesking/sbt-conflict-classes/pull/3 |
 | [tptodorov/sbt-cloudformation](https://github.com/tptodorov/sbt-cloudformation)                                         |   11 | ?           | ? |
 | [localytics/sbt-sqs](https://github.com/localytics/sbt-sqs)                                                             |   11 | ?           | ? |
-| [hochgi/sbt-cassandra](https://github.com/hochgi/sbt-cassandra)                                                         |   11 | reported    | https://github.com/hochgi/sbt-cassandra/issues/8 |
 | [hmrc/sbt-bobby](https://github.com/hmrc/sbt-bobby)                                                                     |   10 | ?           | ? |
 | [joescii/sbt-js-test](https://github.com/joescii/sbt-js-test)                                                           |   10 | ?           | ? |
 | [stefri/sbt-emberjs](https://github.com/stefri/sbt-emberjs)                                                             |   10 | ?           | ? |
