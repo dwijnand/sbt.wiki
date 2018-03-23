@@ -36,13 +36,13 @@ https://github.com/sbt/io/releases/tag/v1.1.4
 * https://github.com/sbt/zinc/releases
 * https://bintray.com/sbt/maven-releases/zinc
 
-### stable branch 1.0.x
+### stable branch 1.1.x
 
-* 1.0.5
+* 1.1.2
 
 ### dev branch 1.x
 
-* 1.1.1
+??
 
 ## [sbt/sbt](https://github.com/sbt/sbt)
 
@@ -50,13 +50,11 @@ https://github.com/sbt/io/releases/tag/v1.1.4
 * https://github.com/sbt/sbt/releases
 * https://bintray.com/sbt/maven-releases/sbt/
 
-### stable branch 1.0.x
+### stable branch 1.1.x
 
-* 1.0.4
+* 1.1.1
 
 ### dev branch 1.x
-
-* 1.1.0
 
 ## Additional links/info
 
