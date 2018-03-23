@@ -18,7 +18,7 @@ https://github.com/sbt/io/releases/tag/v1.1.4
 
 ### stable branch
 
-* 1.1.2
+* 1.1.3
 
 ## [sbt/librarymanagement](https://github.com/sbt/librarymanagement)
 
@@ -28,7 +28,7 @@ https://github.com/sbt/io/releases/tag/v1.1.4
 
 ### stable branch 1.1.x
 
-* 1.1.3
+* 1.1.4
 
 ## [sbt/zinc](https://github.com/sbt/zinc)
 
