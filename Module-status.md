@@ -38,7 +38,7 @@ https://github.com/sbt/io/releases/tag/v1.1.4
 
 ### stable branch 1.1.x
 
-* 1.1.2
+* 1.1.3
 
 ### dev branch 1.x
 
