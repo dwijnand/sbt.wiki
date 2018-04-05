@@ -6,7 +6,7 @@
 
 ### stable branch 1.1.x
 
-* 1.1.4
+* 1.1.5
 
 https://github.com/sbt/io/releases/tag/v1.1.4
 
